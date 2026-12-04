@@ -4,6 +4,8 @@
 
 ## 2026-12-04
 
+首次上线：从 23 个公开导航收集 4,570 个链接，逐个检测并经 AI 复核后收录。
+
 - 复查：682 个
 - 新增：6 个
   - [财经资讯7x24](https://alivetg.com/t/livenews_7x24/)
@@ -12,10 +14,18 @@
   - [張嘉軒分析師](https://alivetg.com/t/jia17888/)
   - [彭博中文 股票财经新闻](https://alivetg.com/t/bloombergzh/)
   - [信息推送](https://alivetg.com/t/push_forum/)
-- 下架：6 个
+- 下架：8 个
   - 冰器库（Bing's Toolkit）（@ifanbing）：超过 30 天没有更新
   - 无意识电波配送[确信]（@justAboringchannel）：超过 30 天没有更新
   - 骚音世界（@listentotheworld）：超过 30 天没有更新
   - 🪩TG代理高速网-免费公益高速代理节点VPN（@gaosuwang）：最近内容涉及色情、赌博、诈骗或纯广告
   - 东南亚曝光大事件-聚焦时事（@dsb04）：最近内容涉及色情、赌博、诈骗或纯广告
   - 东南亚大全（@dongnanyadaquan）：最近内容涉及色情、赌博、诈骗或纯广告
+  - 极搜UT钱包（@UTBOT）：钱包官方宣布 12 月 7 日关闭，继续使用有资金风险
+  - 极搜🔍资源推荐@JISOU（@jisou5wssbot）：冒用已注销的「极搜 JiSou」名称和介绍，疑似仿冒
+
+## 2026-12-02
+
+- 新增：0 个
+- 下架：1 个
+  - 极搜 JiSou（@jisou）：机器人已注销，链接打不开
