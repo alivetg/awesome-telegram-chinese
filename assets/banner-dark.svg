@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2233"/><stop offset="1" stop-color="#0e1621"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#3fb5f0"/><stop offset="1" stop-color="#6ccaf7"/></linearGradient>
+<pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1d4664"/></pattern>
+<style>
+.fly{animation:fly 7s ease-in-out infinite}
+@keyframes fly{0%{transform:translate(680px,220px) rotate(-8deg)}50%{transform:translate(830px,80px) rotate(6deg)}100%{transform:translate(680px,220px) rotate(-8deg)}}
+.trail{stroke-dasharray:6 10;animation:dash 2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.in{animation:up .9s ease-out both} .in2{animation:up .9s .25s ease-out both} .in3{animation:up .9s .5s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fly,.trail,.in,.in2,.in3{animation:none} .fly{transform:translate(780px,120px)}}
+</style></defs>
+<rect width="1000" height="320" rx="20" fill="url(#g)"/>
+<rect x="640" y="0" width="360" height="320" fill="url(#p)" opacity=".9"/>
+<circle cx="930" cy="40" r="120" fill="#16334a" opacity=".7"/><circle cx="700" cy="310" r="70" fill="#16334a" opacity=".6"/>
+<path class="trail" d="M640 270 C 720 250, 760 170, 840 120" fill="none" stroke="#6ccaf7" stroke-width="2.5" opacity=".55"/>
+<g class="fly"><g transform="scale(2.2)"><path d="M0 14 L44 0 L34 40 L22 28 L16 38 L15 25 Z M15 25 L44 0" fill="#3fb5f0" stroke="#0e1621" stroke-width="1.2" stroke-linejoin="round"/></g></g>
+<g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif">
+<text class="in" x="56" y="128" font-size="66" font-weight="700" fill="url(#t)">TG 活群导航</text>
+<text class="in2" x="58" y="180" font-size="30" fill="#e7f2fa">AliveTG · 群组 · 频道 · 机器人</text><text class="in2" x="58" y="218" font-size="24" fill="#8fb0c6">每天自动检测，只收还活着的</text>
+<g class="in3"><rect x="56" y="242" width="270" height="46" rx="23" fill="#3fb5f0"/>
+<text x="191" y="272" font-size="20" fill="#ffffff" text-anchor="middle">最后检测 2026-12-04</text>
+<rect x="340" y="242" width="230" height="46" rx="23" fill="none" stroke="#3fb5f0" stroke-width="1.8"/>
+<text x="455" y="272" font-size="20" fill="#3fb5f0" text-anchor="middle">失效第二天自动下架</text></g>
+</g></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<style>.t{animation:up .7s ease-out both} @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s .4s ease-out both} @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.t,.bar{animation:none}}</style>
+<rect width="800" height="450" rx="20" fill="#eaf6fd"/>
+<g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif"><g class="t" style="animation-delay:0.0s"><rect x="32" y="32" width="356" height="170" rx="18" fill="#ffffff" stroke="#cfe6f4"/>
+<text x="60" y="78" font-size="24" fill="#4f6b80">本次检测链接</text>
+<text x="360" y="78" font-size="22" fill="#4f6b80" text-anchor="end">100%</text>
+<text x="60" y="144" font-size="58" font-weight="700" fill="#13324a">4,570</text>
+<rect x="60" y="166" width="300" height="10" rx="5" fill="#d6eefb"/>
+<rect class="bar" x="60" y="166" width="300" height="10" rx="5" fill="#229ed9"/></g><g class="t" style="animation-delay:0.15s"><rect x="412" y="32" width="356" height="170" rx="18" fill="#ffffff" stroke="#cfe6f4"/>
+<text x="440" y="78" font-size="24" fill="#4f6b80">仍然有效</text>
+<text x="740" y="78" font-size="22" fill="#4f6b80" text-anchor="end">59%</text>
+<text x="440" y="144" font-size="58" font-weight="700" fill="#13324a">2,710</text>
+<rect x="440" y="166" width="300" height="10" rx="5" fill="#d6eefb"/>
+<rect class="bar" x="440" y="166" width="178" height="10" rx="5" fill="#229ed9"/></g><g class="t" style="animation-delay:0.3s"><rect x="32" y="226" width="356" height="170" rx="18" fill="#ffffff" stroke="#cfe6f4"/>
+<text x="60" y="272" font-size="24" fill="#4f6b80">规则合格</text>
+<text x="360" y="272" font-size="22" fill="#4f6b80" text-anchor="end">22%</text>
+<text x="60" y="338" font-size="58" font-weight="700" fill="#13324a">1,027</text>
+<rect x="60" y="360" width="300" height="10" rx="5" fill="#d6eefb"/>
+<rect class="bar" x="60" y="360" width="67" height="10" rx="5" fill="#229ed9"/></g><g class="t" style="animation-delay:0.44999999999999996s"><rect x="412" y="226" width="356" height="170" rx="18" fill="#ffffff" stroke="#cfe6f4"/>
+<text x="440" y="272" font-size="24" fill="#4f6b80">复核后展示</text>
+<text x="740" y="272" font-size="22" fill="#4f6b80" text-anchor="end">15%</text>
+<text x="440" y="338" font-size="58" font-weight="700" fill="#229ed9">682</text>
+<rect x="440" y="360" width="300" height="10" rx="5" fill="#d6eefb"/>
+<rect class="bar" x="440" y="360" width="45" height="10" rx="5" fill="#229ed9"/></g>
+<text x="400.0" y="432" font-size="21" fill="#4f6b80" text-anchor="middle">2026-12-04 自动检测 · 今日新增 0 · 今日下架 0</text></g></svg>
