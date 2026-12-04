@@ -1,4 +1,4 @@
 1:"$Sreact.fragment"
 2:I[68640,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"default"]
 3:I[36883,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"default"]
-0:{"buildId":"cH7AXVJZXn4kDalutJ4al","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"K58wsoaKh7CvcwWTkBr55","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
