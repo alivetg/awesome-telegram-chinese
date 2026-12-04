@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[3637,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"ViewportBoundary"]
+4:I[3637,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"MetadataBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"cH7AXVJZXn4kDalutJ4al","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],null]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#229ed9"}]]
+6:[["$","title","0",{"children":"Claude Code中文社区 - Telegram AI人工智能群组｜TG 活群导航 AliveTG"}],["$","meta","1",{"name":"description","content":"中文用户交流Claude Code使用经验的社区，适合用AI写代码的开发者。 Claude Code中文社区（@claudecode_cn）是 AliveTG 收录的 Telegram AI人工智能群组，目前有 5,517 名成员，内容以中文为主，2026-12-04 检测通过。"}],["$","link","2",{"rel":"canonical","href":"https://alivetg.com/t/claudecode_cn/"}],["$","meta","3",{"property":"og:title","content":"Claude Code中文社区 - Telegram AI人工智能群组"}],["$","meta","4",{"property":"og:description","content":"中文用户交流Claude Code使用经验的社区，适合用AI写代码的开发者。"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Claude Code中文社区 - Telegram AI人工智能群组"}],["$","meta","7",{"name":"twitter:description","content":"中文用户交流Claude Code使用经验的社区，适合用AI写代码的开发者。"}]]

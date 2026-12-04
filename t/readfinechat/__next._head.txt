@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[3637,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"ViewportBoundary"]
+4:I[3637,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"MetadataBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"cH7AXVJZXn4kDalutJ4al","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],null]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#229ed9"}]]
+6:[["$","title","0",{"children":"[好读] ReadFine交流总群 - Telegram 读书学习群组｜TG 活群导航 AliveTG"}],["$","meta","1",{"name":"description","content":"好读电子书平台的交流总群，适合找书、聊书和分享阅读心得 [好读] ReadFine交流总群（@ReadfineChat）是 AliveTG 收录的 Telegram 读书学习群组，目前有 5,387 名成员，内容以中文为主，2026-12-04 检测通过。"}],["$","link","2",{"rel":"canonical","href":"https://alivetg.com/t/readfinechat/"}],["$","meta","3",{"property":"og:title","content":"[好读] ReadFine交流总群 - Telegram 读书学习群组"}],["$","meta","4",{"property":"og:description","content":"好读电子书平台的交流总群，适合找书、聊书和分享阅读心得"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"[好读] ReadFine交流总群 - Telegram 读书学习群组"}],["$","meta","7",{"name":"twitter:description","content":"好读电子书平台的交流总群，适合找书、聊书和分享阅读心得"}]]

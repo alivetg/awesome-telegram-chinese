@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[3637,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"ViewportBoundary"]
+4:I[3637,["/_next/static/chunks/63b345f5b0c2e6d3.js","/_next/static/chunks/5dc85880b44b83bf.js"],"MetadataBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"cH7AXVJZXn4kDalutJ4al","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],null]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#229ed9"}]]
+6:[["$","title","0",{"children":"免費資源網 - Telegram 软件工具频道｜TG 活群导航 AliveTG"}],["$","meta","1",{"name":"description","content":"台湾老牌免费资源站的频道，推送限免游戏、免费软件和好用的线上工具 免費資源網（@Free_Group）是 AliveTG 收录的 Telegram 软件工具频道，目前有 5,353 名订阅者，内容以中文为主，2026-12-04 检测通过，近 7 天发布 3 条。"}],["$","link","2",{"rel":"canonical","href":"https://alivetg.com/t/free_group/"}],["$","meta","3",{"property":"og:title","content":"免費資源網 - Telegram 软件工具频道"}],["$","meta","4",{"property":"og:description","content":"台湾老牌免费资源站的频道，推送限免游戏、免费软件和好用的线上工具"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"免費資源網 - Telegram 软件工具频道"}],["$","meta","7",{"name":"twitter:description","content":"台湾老牌免费资源站的频道，推送限免游戏、免费软件和好用的线上工具"}]]

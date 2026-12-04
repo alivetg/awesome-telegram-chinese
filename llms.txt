@@ -1,0 +1,131 @@
+# TG 活群导航 AliveTG
+
+> 只收还活着的中文 Telegram 群组、频道和机器人。每天自动打开每一个链接检测；2026-12-04 检测 4570 个链接，收录 682 个。打不开、一个月不更新、群里没人、被改成色情赌博等内容的第二天下架，并在下架公示中写明原因。
+
+## 主要页面
+- [首页](https://alivetg.com/)
+- [频道](https://alivetg.com/channels/)
+- [群组](https://alivetg.com/groups/)
+- [机器人](https://alivetg.com/bots/)
+- [排行榜](https://alivetg.com/rank/)
+- [新手教程](https://alivetg.com/guide/)
+- [下架公示](https://alivetg.com/removed/)
+- [检测规则](https://alivetg.com/about/)
+
+## 分类
+- 新闻资讯：92 个
+- 软件工具：77 个
+- 翻墙网络：71 个
+- 搜索与机器人：69 个
+- 科技数码：61 个
+- 综合其他：57 个
+- 读书学习：51 个
+- 音乐游戏：48 个
+- 影视资源：47 个
+- 币圈Web3：32 个
+- 生活地区：31 个
+- 编程开发：26 个
+- AI人工智能：14 个
+- 搜索导航：6 个
+
+## 收录（前 100）
+- [SOSO搜搜](https://alivetg.com/t/soso/)：机器人，发关键词搜群组、频道和消息内容，老牌中文搜索。
+- [神马搜索](https://alivetg.com/t/smss/)：机器人，搜群组、频道、视频、音乐、电影、新闻。
+- [极搜 JISO](https://alivetg.com/t/jiso/)：机器人，搜群、频道、视频、音乐、电影、新闻。
+- [超级索引](https://alivetg.com/t/cjsy/)：机器人，发送关键词，搜关联的群组和频道。
+- [快搜](https://alivetg.com/t/kuai/)：机器人，搜群组、频道、视频、音乐、电影、新闻。
+- [海搜](https://alivetg.com/t/haisou/)：机器人，查找公开频道和群组，输入关键词即可。
+- [阿里云盘发布频道](https://alivetg.com/t/sharealiyun/)：频道，阿里云盘影视资源分享频道，持续发布电影、剧集和动漫的网盘链接，适合找片追剧的人。
+- [风向旗参考快讯](https://alivetg.com/t/xhqcankao/)：频道，提供互联网科技快讯，也发布VPS、网盘等虚拟资产的新闻与交易信息，适合关注科技动态的人。
+- [阿里、夸克、百度网盘4K影视资源](https://alivetg.com/t/aliyun_4k_movies/)：频道，分享4K为主的电影、剧集、动漫和短剧网盘资源，支持阿里、夸克、百度，适合追求画质的影迷。
+- [东南亚大事件 东南亚新闻 柬埔寨新闻](https://alivetg.com/t/kk777/)：群组，围绕柬埔寨、菲律宾、缅甸等地的华人动态和生活故事交流群，适合关注东南亚的人。
+- [东南亚大事件](https://alivetg.com/t/bx6666o/)：频道，汇总东南亚华人相关新闻、法规解读和投稿爆料，适合关注柬埔寨、缅甸局势的读者。
+- [东南亚海外新闻曝光](https://alivetg.com/t/dongnanyacctvbg/)：频道，转发东南亚华人动态、政策解读和投稿曝光，适合想了解柬埔寨、缅甸情况的人。
+- [电影频道【SOTV】](https://alivetg.com/t/dianying_a/)：频道，推送电影预告和剧情简介，可配合搜索机器人找片，适合找电影看的人。
+- [黑科技软件资源分享](https://alivetg.com/t/kkaifenxiang/)：频道，每天推荐实用软件和网站，写明功能、平台和标签，偏AI工具与效率软件，适合爱折腾的人。
+- [东南亚大事件-聚焦时事 @TX100](https://alivetg.com/t/dongnanya0027/)：频道，聚焦东南亚华人时事，也转发科技、加密货币等资讯，欢迎投稿爆料，适合关注区域动态的人。
+- [竹新社](https://alivetg.com/t/tnews365/)：频道，编译国内外媒体即时报道，涵盖国际政治新闻，附资料室和联系方式，适合想看多源新闻的人。
+- [全球华人大事件(百事帮)](https://alivetg.com/t/hr99999/)：频道，提供老挝、缅甸等地华人相关资讯，内容简明直接，也接受有偿爆料，适合关注东南亚的人。
+- [免费vpn 免费节点 Clash Verge 破解vpn 高速vpn](https://alivetg.com/t/zh_cno/)：频道，萝卜云代理服务的通知频道，发布节点上新、维护和域名变更，适合它的用户关注
+- [🪩TG代理高速网-免费公益高速代理节点VPN](https://alivetg.com/t/gaosuwang/)：频道，每日更新免费的 Telegram 内置代理链接，也提供付费线路，适合需要连接 Telegram 的用户。
+- [国际新闻-东南亚爆料](https://alivetg.com/t/bx166666/)：频道，转发泰国、马来西亚、新加坡等地新闻，覆盖政策和社会动态，适合了解东南亚时事的读者。
+- [电子书/听书/期刊/课程资源](https://alivetg.com/t/sharebooks4you/)：频道，每日更新电子书、有声书、期刊和课程资源，标注格式分类，适合爱读书的人。
+- [东南亚大事件 | 头条快报 @ue1314](https://alivetg.com/t/ue1314/)：频道，快速推送东南亚突发事件和政策动态，涵盖柬埔寨、缅甸等地，适合想抢先看消息的人。
+- [VPN加速器.免费代理.高速节点](https://alivetg.com/t/ndsss/)：频道，分享免费 Telegram 内置代理和加速器线路，并发布线路维护通知，适合需要连接 TG 的用户。
+- [破解软件分享-百科全书📖](https://alivetg.com/t/ooapk/)：频道，分享安卓破解版应用，以去广告的影视类软件居多，附版本和功能介绍，适合安卓用户。
+- [巨魔商店](https://alivetg.com/t/ios_trollstore/)：频道，面向苹果用户的巨魔商店软件分享，发布第三方客户端和修改版应用，附系统要求。
+- [你不知道的内幕消息🅥](https://alivetg.com/t/inside1024/)：频道，转载时政财经、社会热点和网友爆料类消息，附评论观点，适合爱看八卦内幕的读者。
+- [学习资料分享](https://alivetg.com/t/xuendj1/)：频道，分享中医课程资料，如基础理论和方剂学的完整讲课合集，适合想系统自学中医的人。
+- [柬埔寨今日头条-时事新闻-热点资讯](https://alivetg.com/t/jrtt68/)：频道，柬埔寨和海外华人圈的时事新闻与热点，适合在柬华人或关注当地的读者
+- [柬埔寨东南亚时事播报爆料](https://alivetg.com/t/blxwtma/)：频道，播报柬埔寨各省的执法、民生新闻和东南亚反诈动态，适合当地华人了解近况
+- [国际新闻资讯（柬埔寨-泰国）](https://alivetg.com/t/gjxwzx668/)：频道，聚焦柬埔寨与泰国的政局、外交和社会新闻，适合关注中南半岛局势的人
+- [小七分享社-破解软件VPN交流群](https://alivetg.com/t/xqfxsjlq/)：群组，围绕破解软件和VPN的交流群，可以聊软件使用和资源，隶属小七分享社主频道。
+- [科学上网观察与机场测速](https://alivetg.com/t/jichangtj/)：频道，关注科学上网动态，发布机场测速、评测和封锁情况观察，适合挑选机场、折腾自建节点的人。
+- [电报时报](https://alivetg.com/t/times001/)：频道，转载时政、财经与社会评论类视频文章标题，以中文世界热点话题为主，适合想看评论观点的读者。
+- [TG小树屋｜资源分享&公益代理](https://alivetg.com/t/xiaoshuwu/)：频道，分享热门软件、公益代理和实用网站，每条有标签和简介，适合找新鲜小工具的人。
+- [奥斯卡4K蓝光(精品)影视磁力站🍟](https://alivetg.com/t/oscar_4kmovies/)：频道，分享4K蓝光原盘、Remux影视和磁力、网盘链接，附评分和简介，适合收藏高画质影片的影迷。
+- [树洞🌳群友问❓有点意思🗳](https://alivetg.com/t/shortcutscn/)：频道，用户匿名投稿提问的树洞频道，话题涵盖日常生活、AI 工具使用和网络现象，适合闲逛。
+- [4K影视屋(分屋）-蓝光无损电影](https://alivetg.com/t/dianying4k/)：频道，发布4K高码率蓝光电影和剧集，带中英字幕与豆瓣评分简介，适合找高清影片的人。
+- [A股市论坛 炒股票交流 🅥 中文财经新闻](https://alivetg.com/t/chinastock3000/)：群组，A股炒股交流群，群内会筛选转发每日值得看的财经新闻，适合关注A股行情的投资者。
+- [缅甸 缅北 时事新闻 |头条曝光|](https://alivetg.com/t/baoguang884/)：频道，缅甸、缅北和东南亚的社会新闻与诈骗曝光，适合关注当地安全的华人
+- [资源分享 - 软件|网站|工具|破解](https://alivetg.com/t/lcgfx/)：频道，分享安卓破解版应用和实用软件，如去广告、解锁会员的阅读与短剧类 App，适合找免费软件的人。
+- [LoopDNS资讯播报](https://alivetg.com/t/dnspodt/)：频道，LoopDNS的综合资讯速报，涵盖科技、财经和国际要闻，适合想快速刷新闻的人
+- [黑洞资源笔记](https://alivetg.com/t/piracy6/)：频道，分享实用网站、开源工具和资源线索的笔记频道，适合爱折腾软件和网络资源的人。
+- [资源公社 ｜CXSNS Resource Hub](https://alivetg.com/t/cxsns/)：频道，每日分享安卓、苹果和电脑软件，附带开源项目和热点早报，适合找实用软件的人。
+- [全球：国际新闻、曝光](https://alivetg.com/t/dny302026/)：频道，转发东南亚和国际社会新闻与曝光爆料，适合关注柬泰等地华人动态的读者
+- [东南亚/国际新闻|柬埔寨曝光吃瓜](https://alivetg.com/t/guojixinw56/)：频道，更新泰国、马来西亚、柬埔寨等地的突发事件和社会新闻，适合东南亚华人
+- [飞鱼资源分享|冲浪指南|软件工具](https://alivetg.com/t/feiyu123/)：频道，分享各类实用软件、浏览器插件、网站和开源项目，附带更新介绍，适合爱折腾工具的用户。
+- [极客分享](https://alivetg.com/t/geekshare/)：频道，推荐高质量网站、工具、App 和开源项目，如下载工具、趣味网站，适合喜欢发掘好工具的人。
+- [斯里兰卡头条·俱乐部](https://alivetg.com/t/srilankaclubchat/)：群组，斯里兰卡华人交流群，聊当地新闻、旅游防坑和生活互助，适合在兰卡的华人
+- [Hello GPT 智能翻译 销冠必备 Hello_Gpt168 Hello_GPT Hello_GPT88](https://alivetg.com/t/hello_gpt852/)：频道，Hello GPT 智能翻译软件的官方频道，发布版本更新，可用于聊天软件的实时翻译，适合外贸跨境从业者。
+- [东南亚大事件-聚焦时事](https://alivetg.com/t/pp854/)：频道，东南亚华人动态、网友提醒和政策解读，适合在柬泰缅迪拜生活的华人
+- [Telegram官方社区](https://alivetg.com/t/teierjam/)：群组，Telegram 中文社区交流群，供用户讨论 Telegram 使用问题与日常话题，适合新手入门交流。
+- [TG招聘｜斯里兰卡华人交流群](https://alivetg.com/t/xmhhu/)：群组，斯里兰卡华人交流群，配套求职招聘、租房、签证、美食等本地信息，适合在当地生活的华人。
+- [印尼 越南 泰国 国际新闻](https://alivetg.com/t/dnygj2022/)：频道，马来西亚、印尼、越南、泰国等东南亚国家的时政和社会新闻，读来通俗易懂
+- [小声逼逼](https://alivetg.com/t/me888888888888/)：频道，分享 Apple TV、iOS、Mac 上好用的软件与 Emby 影音玩法，夹带抽奖和数码资讯，适合苹果用户。
+- [百度网盘综合频道](https://alivetg.com/t/bdwpzhpd/)：频道，百度网盘影视综合频道，更新4K剧集、综艺和国漫的网盘链接，适合用度盘追剧的人。
+- [iOS优质应用](https://alivetg.com/t/ioskk/)：频道，每天整理 iOS、macOS 应用限免与高效实用应用，附价格和平台说明，适合想省钱找好软件的苹果用户。
+- [zaobao.sg 早报](https://alivetg.com/t/zaobaosg/)：频道，联合早报官方频道，推送新加坡及国际时事新闻，适合关注新加坡和华语世界动态的读者。
+- [东南亚交流群-华人社区](https://alivetg.com/t/dafu112/)：群组，东南亚华人聊天交流群，禁止黄图暴力和广告，适合在当地的华人闲聊。
+- [科学上网知识交流群](https://alivetg.com/t/kexuetg/)：群组，围绕节点、机场、加速器和代理的交流群，适合想听听大家用法、互相问线路的人。
+- [蓝点网订阅频道](https://alivetg.com/t/landiansub/)：频道，蓝点网的订阅频道，推送安全、软件和硬件方面的科技资讯，适合关注科技动态的读者。
+- [TikTokModCloud 🌤️](https://alivetg.com/t/tiktokmodcloud/)：频道，发布TikTok修改版安装包和更新说明，以俄语为主，适合想用改版TikTok的人
+- [NodeSeek官方频道](https://alivetg.com/t/nodeseekc/)：频道，NodeSeek论坛的官方频道，同步VPS、主机交易和站长讨论帖，适合玩服务器的人
+- [TG东南亚狂人笔记](https://alivetg.com/t/hcbg110/)：频道，关注柬埔寨等东南亚华人圈的大事件、曝光和政策动态，适合想了解当地消息的人。
+- [115网盘资源分享频道](https://alivetg.com/t/lsp115/)：频道，分享115网盘的影视资源，附评分、类型和主演信息，涵盖剧集与动画，适合115网盘用户找片。
+- [资源分享:软件|网站|开源](https://alivetg.com/t/txwl666/)：频道，分享实用软件、本地小工具、在线网站和开源项目，适合想找效率工具的用户。
+- [SCP || 每日免费节点](https://alivetg.com/t/sharecentrepro/)：频道，每天更新免费代理节点，也夹带机场推广，适合想先试用免费线路的新手。
+- [机场列表 机场频道 🆅](https://alivetg.com/t/jichang_list/)：频道，持续收录各家机场的名称、官网、频道和群组，方便按编号查找，不带推广链接。
+- [欧易OKX公告](https://alivetg.com/t/okxannouncements_cn/)：频道，欧易 OKX 官方中文公告频道，发布平台动态，并附每日币市与宏观热点早报。
+- [貼圖群 - 進群閱置頂 Sticker Group Taiwan](https://alivetg.com/t/stickergroup/)：群组，台湾地区的 Telegram 贴图交流群，有新手教学和群规，适合喜欢收集和分享贴图的人。
+- [BDD@Tech](https://alivetg.com/t/bigdongdonggroup/)：群组，面向技术爱好者的中文交流群，可提问求助、分享不带推广的链接，设有明确的群规，适合讨论科技话题。
+- [二手🐴——投稿看简介](https://alivetg.com/t/sechorse/)：频道，二手数码交易投稿频道，常见电脑配件、手机和电子产品出售求购
+- [APPDO 数字生活指南](https://alivetg.com/t/appdodo/)：频道，分享互联网动态、数码产品、App推荐和羊毛信息，适合关注科技的普通用户
+- [财联社VIP文章分享](https://alivetg.com/t/clsvip/)：频道，分享财联社早间信息、盘面解读和研报要点，适合炒A股、关注宏观的投资者
+- [PikPak 官方交流群](https://alivetg.com/t/pikpak_userservice/)：群组，PikPak网盘的官方用户交流群，可交流使用问题和会员相关事项
+- [折腾搞机频道](https://alivetg.com/t/tossichannel/)：频道，分享境外银行卡、U卡、Apple Pay和跨境优惠玩法，适合爱折腾跨境金融的人
+- [Appinn Feed｜小众软件](https://alivetg.com/t/appinnfeed/)：频道，小众软件网站的更新推送，介绍实用小工具和软件资讯，适合爱发掘新软件的人
+- [即刻精选](https://alivetg.com/t/jike_collection/)：频道，搬运即刻上的精选内容，并附每日资讯快读，适合想快速了解热点的人
+- [纽约时报 全文 实时推送](https://alivetg.com/t/niuyueshibao_rss/)：频道，纽约时报中文内容的实时推送，附原文链接，适合想跟进国际时事和深度报道的读者。
+- [财经慢报](https://alivetg.com/t/financial_express/)：频道，简体中文泛财经快讯频道，实时推送外汇、股票、大宗商品和区块链等市场消息，更新频繁。
+- [AI探索指南](https://alivetg.com/t/aigc1024/)：频道，关注 AIGC 领域的新工具、开源项目和行业动态，也会分享思维方式和能力提升的内容。
+- [无损音乐分享频道](https://alivetg.com/t/d_wusun/)：频道，每天分享国内外无损音乐专辑，附专辑介绍和夸克网盘链接，适合追求音质的音乐爱好者。
+- [XP Digital Lab](https://alivetg.com/t/rocchl/)：频道，每天分享数码新机爆料、科技资讯和好玩网页，适合爱看科技新鲜事的人
+- [历史老照片（中文）Timeless Archives](https://alivetg.com/t/discoveryzhongwen/)：频道，发布中文历史老照片与人物、事件小故事，适合喜欢历史和影像资料的读者。
+- [M-Team Unofficial chat - Chinese](https://alivetg.com/t/m_team_chat/)：群组，馒头PT站的中文非官方交流群，适合馒头用户交流账号和使用问题
+- [看鉴中国 OutsightChina](https://alivetg.com/t/outsightchina/)：频道，每天选一则中国新闻，对照中外媒体的不同观点，适合想多角度看时事的人
+- [小声读书 🙈](https://alivetg.com/t/weekly_books/)：频道，围绕阅读、AI 和个人成长写随笔和思考，适合喜欢深度阅读的科技人
+- [演唱會門票自由買賣谷](https://alivetg.com/t/hkticket/)：群组，香港演唱会门票转让交流群，适合找票或转票的乐迷，交易需自行防骗
+- [QuickQ官方频道📣](https://alivetg.com/t/quickqo1/)：群组，QuickQ 加速器的交流群，可以了解线路情况和使用问题，适合 QuickQ 用户
+- [《二手交易🥰》 菲诚社群](https://alivetg.com/t/xianyu01/)：群组，菲律宾华人二手买卖群，按格式发布闲置物品，适合在菲华人换物淘货
+- [币安公告](https://alivetg.com/t/binance_cn/)：频道，币安官方中文公告频道，发布上新币种、交易对、活动和规则变更等平台通知。
+- [ Apple Nuts](https://alivetg.com/t/applenuts/)：频道，专注苹果新品、配色和产品细节解读，适合果粉追踪 Apple 最新动态
+- [Zapro Notice](https://alivetg.com/t/zaproshare/)：频道，每日分享实用软件、4K影视、效率工具，以及海外VPS和网络实测，适合爱折腾工具的用户。
+- [科技&趣闻&杂记](https://alivetg.com/t/kejiqu/)：频道，分享科技新闻、知识与趣闻杂记，内容涵盖AI、互联网和航天等，适合想快速了解科技动态的人。
+- [柬埔寨华人贴吧](https://alivetg.com/t/jshahahahjs/)：频道，以泰国、柬埔寨为主的南洋区域要闻，包含警务、政经和民生简讯。
+- [国产动漫 Chinese Anime](https://alivetg.com/t/guo_man/)：频道，收集国产动漫剧集和动画电影，持续更新新番，适合国漫爱好者追更
+- [电脑单机游戏破解/Steam/CODEX/RUNE/每日游戏更新](https://alivetg.com/t/steampj/)：频道，每天分享电脑单机游戏和介绍，适合喜欢找单机游戏玩的电脑玩家
+- [🍉奶昔的233号永动机🍉](https://alivetg.com/t/nexitallyusers/)：群组，奶昔机场的用户交流群，需经官方机器人验证进群，适合奶昔用户
+- [v2rayN&G](https://alivetg.com/t/v2rayn/)：群组，v2rayN 与 v2rayNG 客户端的使用讨论群，只聊工具使用相关问题，适合排查配置的用户。
+- [BBC中文 全文 实时推送](https://alivetg.com/t/bbczhongwen_rss/)：频道，BBC 中文网文章的实时推送，覆盖国际与社会话题，适合想读海外中文媒体报道的人。
+- [ChatGPT / AI新闻聚合](https://alivetg.com/t/ai_news_cn/)：频道，汇总 ChatGPT 等主流 AI 新闻和服务状态通知，适合每天追 AI 动态的人
