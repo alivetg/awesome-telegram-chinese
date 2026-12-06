@@ -44,19 +44,19 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
-| **SOSO搜搜** | [@soso](https://t.me/soso) | 发关键词搜群组、频道和消息内容，老牌中文搜索 |
-| **神马搜索** | [@smss](https://t.me/smss) | 搜群组、频道、视频、音乐、电影、新闻 |
-| **极搜 JISO** | [@jiso](https://t.me/jiso) | 搜群、频道、视频、音乐、电影、新闻 |
-| **超级索引** | [@CJSY](https://t.me/CJSY) | 发送关键词，搜关联的群组和频道 |
-| **快搜** | [@kuai](https://t.me/kuai) | 搜群组、频道、视频、音乐、电影、新闻 |
-| **海搜** | [@haisou](https://t.me/haisou) | 查找公开频道和群组，输入关键词即可 |
+| **SOSO搜搜** | [@soso](https://t.me/soso?start=a_7279597987) | 发关键词搜群组、频道和消息内容，老牌中文搜索 |
+| **神马搜索** | [@smss](https://t.me/smss?start=spread_7279597987) | 搜群组、频道、视频、音乐、电影、新闻 |
+| **极搜 JISO** | [@jiso](https://t.me/jiso?start=a_7279597987) | 搜群、频道、视频、音乐、电影、新闻 |
+| **超级索引** | [@CJSY](https://t.me/CJSY?start=7279597987) | 发送关键词，搜关联的群组和频道 |
+| **快搜** | [@kuai](https://t.me/kuai?start=a_3CE31UA) | 搜群组、频道、视频、音乐、电影、新闻 |
+| **海搜** | [@haisou](https://t.me/haisou?start=a_7279597987) | 查找公开频道和群组，输入关键词即可 |
 | **i快搜** | [@ikuaisobot](https://t.me/ikuaisobot) | 搜群、频道、视频、音乐、电影、新闻 |
 | **SE-索引秘书** | [@zh_secretary_bot](https://t.me/zh_secretary_bot) | 开源、非盈利的中文群组频道索引 |
 | **TGCN 群组频道狐** | [@zh_groups_bot](https://t.me/zh_groups_bot) | 中文群组索引计划，按分类找群 |
 | **北极星搜索** | [@PolarisseekBot](https://t.me/PolarisseekBot) | 可按分类浏览，也可输入关键词搜群和频道 |
 | **Hao123 搜群** | [@hao1234bot](https://t.me/hao1234bot) | 发现感兴趣的群组和频道 |
-| **中文索引** | [@TeleTop123Bot](https://t.me/TeleTop123Bot) | 找群组、频道和机器人，可拉进群使用 |
-| **速搜** | [@TonCnBot](https://t.me/TonCnBot) | 中文社区索引，找群组、频道和机器人 |
+| **中文索引** | [@TeleTop123Bot](https://t.me/TeleTop?start=7279597987) | 找群组、频道和机器人，可拉进群使用 |
+| **速搜** | [@TonCnBot](https://t.me/ssou?start=7279597987) | 中文社区索引，找群组、频道和机器人 |
 
 [↑ 回到目录](#目录)
 
@@ -109,8 +109,8 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **长消息杀手🥷🏻** | [@LongMessageKillerBot](https://t.me/LongMessageKillerBot) | 自动删除群里的超长消息，防止刷屏炸群，适合经常被长文本骚扰的群管理员。 | ✅ 可用 |
 | **广告杀手 🥷🏻** | [@GuangGaoShaShouBot](https://t.me/GuangGaoShaShouBot) | 拉进群即用的中文广告拦截机器人，自动封禁广告内容和广告号，误封可私信申诉解封。 | ✅ 可用 |
 | **华夏索引** | [@huaxia123_bot](https://t.me/huaxia123_bot) | 中文搜群机器人，用关键词就能找群组、频道和机器人，适合刚用电报找社群的人 | ✅ 可用 |
-| **中文索引** | [@TeleTop123Bot](https://t.me/TeleTop123Bot) | 中文索引机器人，可以搜索群组、频道和机器人，也能拉进群里直接用 | ✅ 可用 |
-| **速搜** | [@TonCnBot](https://t.me/TonCnBot) | 速搜中文社区索引机器人，输入关键词就能找到感兴趣的群组和频道 | ✅ 可用 |
+| **中文索引** | [@TeleTop123Bot](https://t.me/TeleTop?start=7279597987) | 中文索引机器人，可以搜索群组、频道和机器人，也能拉进群里直接用 | ✅ 可用 |
+| **速搜** | [@TonCnBot](https://t.me/ssou?start=7279597987) | 速搜中文社区索引机器人，输入关键词就能找到感兴趣的群组和频道 | ✅ 可用 |
 | **Lottery Bot V2** | [@tgLotteryBot](https://t.me/tgLotteryBot) | 中文公平抽奖机器人，支持在群里发起抽奖并公正开奖，适合做社群福利活动的管理员。 | ✅ 可用 |
 | **抽奖助手** | [@LotteryHelperBot](https://t.me/LotteryHelperBot) | 面向群主的抽奖机器人，可在群里发起抽奖、自动开奖，适合想搞群活动的管理员。 | ✅ 可用 |
 | **fengdrawbot** | [@fengdrawbot](https://t.me/fengdrawbot) | 峰哥开发的抽奖机器人，配有抽奖公告频道和交流群，适合经常办群抽奖的管理员。 | ✅ 可用 |
@@ -162,7 +162,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Bilibili Feed Bot** | [@bilifeedbot](https://t.me/bilifeedbot) | 把B站链接解析成视频、音频、动态、专栏和直播内容的机器人，群组和频道都能用。 | ✅ 可用 |
 | **电报消息提取器(支持公开/私人/群组)** | [@kuaixiaBot](https://t.me/kuaixiaBot) | 电报消息提取机器人，能保存和转发频道、群组里的文件、视频和语音 | ✅ 可用 |
 | **ID查询机器人** | [@nminfobot](https://t.me/nminfobot) | 转发消息就能查到对方的数字 ID，也能查自己和群组的 ID，适合管理员和开发者。 | ✅ 可用 |
-| **区块链助手 - 链上信息查询** | [@QueryTokenBot](https://t.me/QueryTokenBot) | 链上查询助手，可以查地址交易、余额，也能实时监听地址，适合常用 TRX 和 TON 的人 | ✅ 可用 |
+| **区块链助手 - 链上信息查询** | [@QueryTokenBot](https://t.me/QueryTokenBot?start=invite_8388275053) | 链上查询助手，可以查地址交易、余额，也能实时监听地址，适合常用 TRX 和 TON 的人 | ✅ 可用 |
 | **LuckyStar** | [@MyLuckyStar8_Bot](https://t.me/MyLuckyStar8_Bot) | 群组运营机器人，有抽奖、红包、积分和去广告等功能，适合想搞活跃的群主 | ✅ 可用 |
 | **多平台解析下载机器人** | [@freedlvideo_bot](https://t.me/freedlvideo_bot) | 视频解析下载机器人，支持推特、Ins、YouTube、抖音、小红书、快手等十几个平台 | ✅ 可用 |
 | **Let's Music** | [@VmomoVBot](https://t.me/VmomoVBot) | 音乐搜索机器人，输入歌名就能找歌，适合想在电报里听歌的人 | ✅ 可用 |
@@ -247,7 +247,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **transchat_bot** | [@TransChat_bot](https://t.me/TransChat_bot) | 用 AI 在群聊里自动翻译几十种语言，适合多语言交流的群组 | ✅ 可用 |
 | **打卡机器人 免费版** | [@ttjfree_bot](https://t.me/ttjfree_bot) | 免费的群打卡机器人，可做考勤、签到和报备，适合团队日常管理 | ✅ 可用 |
 | **签到机器人** | [@qiandaobot](https://t.me/qiandaobot) | 简单的每日签到机器人，适合想在群里做签到活动的群主 | ✅ 可用 |
-| **🔍 狗狗索引 - 搜索神器** | [@DogeIndexBot](https://t.me/DogeIndexBot) | 搜索 Telegram 频道、群组和机器人的索引工具，也能拉进群里用 | ✅ 可用 |
+| **🔍 狗狗索引 - 搜索神器** | [@DogeIndexBot](https://t.me/DogeIndexBot?start=DGB-dee44cbef88d4c2dac512228e90c7823) | 搜索 Telegram 频道、群组和机器人的索引工具，也能拉进群里用 | ✅ 可用 |
 | **自訂型入群驗證🤖** | [@customize_captcha_bot](https://t.me/customize_captcha_bot) | 可自定义题目的入群验证机器人，帮群主挡住广告号和机器人 | ✅ 可用 |
 | **乐搜 LetsTG** | [@letstgbot](https://t.me/letstgbot) | 收录大量频道和群组的 Telegram 搜索机器人，适合找群找频道 | ✅ 可用 |
 
@@ -1096,4 +1096,4 @@ TG 活群导航、AliveTG、Telegram 群组、Telegram 频道、电报群、电�
 
 ## 推广投放
 
-首页推广横幅、精选推荐、分类页推广位，统一标注“推广”，与自然收录分开：[咨询投放](https://alivetg.com/contact/#ads)。
+首页推广横幅、精选推荐、分类页推广位，统一标注“推广”，与自然收录分开：[咨询投放](https://alivetg.com/contact/#ads)。部分机器人链接带有本站推广参数，不影响收录和排名。
