@@ -2,6 +2,16 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-07
+
+- 复查：679 个
+- 新增：2 个
+  - [PKM - 个人知识管理频道](https://alivetg.com/t/pkm_channel/)
+  - [Telegram 主题美化 (Yiove Theme)](https://alivetg.com/t/yiovetheme/)
+- 下架：2 个
+  - R.O.D.（@read_or_dead）：超过 30 天没有更新
+  - 电影频道【SOTV】（@dianying_a）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 4 条）
+
 ## 2026-12-06
 
 - 复查：677 个
