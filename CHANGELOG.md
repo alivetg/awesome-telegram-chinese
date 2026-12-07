@@ -2,6 +2,78 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-08
+
+- 复查：748 个
+- 新增：62 个
+  - [蚂蚁搜索🔍 TG 资源搜索](https://alivetg.com/t/antseekbot/)
+  - [全网大事件曝光(吃瓜)](https://alivetg.com/t/qwbgxs/)
+  - [东南亚观点](https://alivetg.com/t/huarenxwy/)
+  - [东南亚大事件〖柬察网〗ai 🌀](https://alivetg.com/t/jianchawang/)
+  - [徐胖虎资源社](https://alivetg.com/t/xph_fx/)
+  - [散人影视](https://alivetg.com/t/bsbdbfjfjff/)
+  - [🅥世界TG华人曝光吧吃瓜社🇨🇳](https://alivetg.com/t/bg576/)
+  - [东南亚热点新闻](https://alivetg.com/t/cctx111/)
+  - [今日头条（吃瓜新闻曝光）](https://alivetg.com/t/bg215/)
+  - [台股上市上櫃處置股通知頻道](https://alivetg.com/t/tw_stock_punish/)
+  - [非凡新聞-台股即時動態](https://alivetg.com/t/ustv_stock/)
+  - [破解软件游戏分享](https://alivetg.com/t/ndndn112/)
+  - [安卓/iOS软件资源分享](https://alivetg.com/t/byfxz/)
+  - [gemhai 大海老 💎 room](https://alivetg.com/t/gemhaiwai/)
+  - [ROOT玩机资源库/Magisk/LSPosed模块分享](https://alivetg.com/t/rootadbplaymachine/)
+  - [东南亚DJ太空华人交流群](https://alivetg.com/t/vtv88/)
+  - [Cherry Studio 官方频道](https://alivetg.com/t/cherrystudioai/)
+  - [吃瓜研究所](https://alivetg.com/t/chigua_office/)
+  - [优质信息收藏夹](https://alivetg.com/t/chunse1024/)
+  - [CLIProxyAPI交流群](https://alivetg.com/t/cliproxyapi/)
+  - [CMLiussss 技术交流群](https://alivetg.com/t/cmliussss/)
+  - [焦点](https://alivetg.com/t/cnbbs001/)
+  - [Telegram 抽奖活动索引](https://alivetg.com/t/cnlottery_123/)
+  - [来一点医学科学前沿🤯🤯🥹🥹](https://alivetg.com/t/cnsmydream/)
+  - [时不时来一点医学科学前沿🤯🤯🥹🥹 聊天](https://alivetg.com/t/cnsmydream2/)
+  - [酷安 ℂ𝕠𝕠𝕝𝕒𝕡𝕜 ℂ𝕙𝕒𝕟𝕟𝕖𝕝](https://alivetg.com/t/coolapkchannel/)
+  - [大飞机场通知频道](https://alivetg.com/t/dafeiyun1/)
+  - [每日艺术 DailyArt Magazine](https://alivetg.com/t/dailyart_magazine/)
+  - [热门影视片库](https://alivetg.com/t/dakaxiu_movie/)
+  - [达摩索引](https://alivetg.com/t/damososobot/)
+  - [东南亚大事件-聚焦时事](https://alivetg.com/t/dbaw911/)
+  - [DeJob—Web3招聘求职频道📮](https://alivetg.com/t/dejob_official/)
+  - [DeJob求职交流群](https://alivetg.com/t/dejob_official_group/)
+  - [DeJob｜求职频道 Job Seekers🔍](https://alivetg.com/t/dejob_talent/)
+  - [DevOps CN](https://alivetg.com/t/devops_cn/)
+  - [【友盟】导航机器人·群组搜索](https://alivetg.com/t/dh2345_bot/)
+  - [动漫搜索 Bot](https://alivetg.com/t/dmssrobot/)
+  - [实话频道](https://alivetg.com/t/dollcall/)
+  - [机场测速/推荐/观察](https://alivetg.com/t/duang_speedtest/)
+  - [独角Next <Dujiao-Next>](https://alivetg.com/t/dujiaoshuka/)
+  - [Effer für Wissenschaft](https://alivetg.com/t/efw_inno/)
+  - [Egern](https://alivetg.com/t/egern_app/)
+  - [反集邮俱乐部](https://alivetg.com/t/embyyyds/)
+  - [会员表情🔥Emoji表情😘贴纸包](https://alivetg.com/t/emoji_set/)
+  - [空投大赢家](https://alivetg.com/t/eocdo/)
+  - [damm的eSIM群🌍](https://alivetg.com/t/esim_help/)
+  - [歐洲動態(國際)](https://alivetg.com/t/europechinese/)
+  - [方舟子](https://alivetg.com/t/fangshimin/)
+  - [帆室邻](https://alivetg.com/t/fanketchup/)
+  - [翻译](https://alivetg.com/t/fanyi_bot/)
+  - [肥羊影音数码综合交流群](https://alivetg.com/t/feiyangdigital/)
+  - [飞鱼资源库](https://alivetg.com/t/feiyu4567/)
+  - [财经慢报 读者群](https://alivetg.com/t/financial_express_chat/)
+  - [Ai一线 | 软件 资讯 新闻](https://alivetg.com/t/followbun/)
+  - [Foresight News](https://alivetg.com/t/foresightnews/)
+  - [Foresight News Official](https://alivetg.com/t/foresightnewstalk/)
+  - [臺灣群＊](https://alivetg.com/t/formosataiwan/)
+  - [free347 免费资源分享](https://alivetg.com/t/free347/)
+  - [FREE 中文](https://alivetg.com/t/freechinese/)
+  - [免费节点VPN分享🇨🇳](https://alivetg.com/t/freevpnchina/)
+  - [GeekHub资源分享](https://alivetg.com/t/geekhub23/)
+  - [Geph announcements | 迷雾通通知](https://alivetg.com/t/gephannounce/)
+- 下架：4 个
+  - 你不知道的内幕消息🅥（@inside1024）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - TG小树屋｜资源分享&公益代理（@xiaoshuwu）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 中年人生存报告（@dogdairy）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 缅甸新闻观察｜全境实时资讯｜新闻前线（@myanmarnews89）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-07
 
 - 复查：679 个
