@@ -2,6 +2,98 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-10
+
+- 复查：874 个
+- 新增：78 个
+  - [迪拜大事件🇦🇪【U01.COM实力冠名】](https://alivetg.com/t/dubainews_cn/)
+  - [华人大事件-吃瓜新闻](https://alivetg.com/t/baoguang821/)
+  - [全球华人大事件曝光](https://alivetg.com/t/qqhrdsjbg/)
+  - [东南亚黑暗事件｜爆料吃瓜](https://alivetg.com/t/dny_hasj1/)
+  - [柬埔寨新闻大事件](https://alivetg.com/t/ff7166/)
+  - [安危事件](https://alivetg.com/t/flbhuarenquan/)
+  - [💠联合快讯-@iiZUK](https://alivetg.com/t/iizuk/)
+  - [💠联合要闻-@iiZUO](https://alivetg.com/t/iizuo/)
+  - [东南亚头条新闻](https://alivetg.com/t/pzbg168/)
+  - [西港日记/柬埔寨大事件](https://alivetg.com/t/xgrj66/)
+  - [维咔VikACG通知频道 - 资源、学术讨论与漫画](https://alivetg.com/t/vikacg/)
+  - [企业级欢乐花园](https://alivetg.com/t/materialdesign3/)
+  - [MBot](https://alivetg.com/t/mbot/)
+  - [kMBRjund/0 🧊](https://alivetg.com/t/mbrjundaily/)
+  - [Mdan 信用卡 • 虚拟卡/实体卡](https://alivetg.com/t/mdan_channel/)
+  - [Mdan 交流社区 • 虚拟卡/实体卡](https://alivetg.com/t/mdan_group/)
+  - [优质「资源」收藏夹](https://alivetg.com/t/meiriyishu/)
+  - [APP喵 - 精选软件资源](https://alivetg.com/t/miaoaaaaa/)
+  - [喵喵互推](https://alivetg.com/t/miaomiao333bot/)
+  - [某咕咕机场测评](https://alivetg.com/t/miaomiaoguga/)
+  - [Miao Project](https://alivetg.com/t/miaoproject/)
+  - [Clash Party讨论群(原 Mihomo Party)](https://alivetg.com/t/mihomo_party_group/)
+  - [抽奖机器人 · MiniHub](https://alivetg.com/t/minihubdrawbot/)
+  - [小米玩机资源频道](https://alivetg.com/t/miresources/)
+  - [影视资源交流群](https://alivetg.com/t/mmejo/)
+  - [🎵音乐点播](https://alivetg.com/t/mp3_cn/)
+  - [區塊先生 📕圖書館📘](https://alivetg.com/t/mrblock_info/)
+  - [區塊先生 Mrblock (DeFi Asia)](https://alivetg.com/t/mrblocktw/)
+  - [消息检索](https://alivetg.com/t/msg_index_bot/)
+  - [明星追追追](https://alivetg.com/t/mxzuiz/)
+  - [我的一张大字报](https://alivetg.com/t/mybigcharacterposter/)
+  - [TGBot News](https://alivetg.com/t/mybots/)
+  - [喵子科学站-吹水群](https://alivetg.com/t/mzkxzchat/)
+  - [Nanase的随记](https://alivetg.com/t/nanaselog/)
+  - [群組導航 - 分享/推廣](https://alivetg.com/t/navi_group_share/)
+  - [[Chat] Nekogram](https://alivetg.com/t/nekochat/)
+  - [[讨论] Nekogram](https://alivetg.com/t/nekochatzh/)
+  - [Nekogram](https://alivetg.com/t/nekoupdates/)
+  - [海外影视资源频道(夸克、阿里、百度)](https://alivetg.com/t/netdisk_movies/)
+  - [财经新闻🧿虚拟币新闻-区块链中文消息 @new123](https://alivetg.com/t/new123/)
+  - [Cnlottery V2【公测中】](https://alivetg.com/t/newcnlotterybot/)
+  - [🤖 自留地索引 Bot](https://alivetg.com/t/newlearner_search_bot/)
+  - [6551News](https://alivetg.com/t/news6551/)
+  - [Nextin （星拓）用户交流群](https://alivetg.com/t/nextin_user_chat/)
+  - [NixOS 中文](https://alivetg.com/t/nixos_zhcn/)
+  - [NobyDa Script](https://alivetg.com/t/nobyda_chat/)
+  - [NodeForwardBot](https://alivetg.com/t/nodeforwardbot/)
+  - [NOW 新聞](https://alivetg.com/t/nowtv_news/)
+  - [希特乐乐](https://alivetg.com/t/nyarimew/)
+  - [Odaily资讯速递](https://alivetg.com/t/odaily_news/)
+  - [动察Beating AI News](https://alivetg.com/t/onemillion_ai/)
+  - [OnePlus Chat [EN/ZH]](https://alivetg.com/t/onepluschat/)
+  - [ App Store 限免应用 & ...](https://alivetg.com/t/ooapps/)
+  - [Personal Agent & Harness](https://alivetg.com/t/openclaw1024/)
+  - [乙烷日报读者群](https://alivetg.com/t/overdailychat/)
+  - [Packycode Chat](https://alivetg.com/t/packycode/)
+  - [Genshin PaiHub](https://alivetg.com/t/paihub/)
+  - [聚合解析姬](https://alivetg.com/t/parsehubot/)
+  - [赔钱机场讨论组](https://alivetg.com/t/peiqianjichang1/)
+  - [Petrelgram](https://alivetg.com/t/petrelgram/)
+  - [片荒急救站-115/阿里/百度/夸克/光鸭云盘 影视网盘分享](https://alivetg.com/t/phzvip/)
+  - [Pika喵](https://alivetg.com/t/pikameow/)
+  - [优质频道-互推机器人](https://alivetg.com/t/pindaohutui123bot/)
+  - [PolyBeats](https://alivetg.com/t/polybeats_bot/)
+  - [PriceAI 交流群（禁广）](https://alivetg.com/t/priceaicc/)
+  - [PriceAI 通知频道](https://alivetg.com/t/priceaicc2/)
+  - [1ptba Chat](https://alivetg.com/t/ptbar_chat/)
+  - [PT风向旗情报本部](https://alivetg.com/t/ptfxqgroup/)
+  - [青桔ACG](https://alivetg.com/t/qingjuacg_chat/)
+  - [青鸟影视VIP助手](https://alivetg.com/t/qinniaotvbot/)
+  - [TG高速代理-免费代理公益加速器节点vpn](https://alivetg.com/t/qiuyue2/)
+  - [七喜机场-交流群](https://alivetg.com/t/qixi_group/)
+  - [Quantumult X Community](https://alivetg.com/t/quantumultxcommunity/)
+  - [夸克网盘资源分享](https://alivetg.com/t/quark_tv/)
+  - [夸克网盘资源收藏夹](https://alivetg.com/t/quarkfree/)
+  - [115影视资源分享频道](https://alivetg.com/t/qukanmovie/)
+  - [全球新闻爆料社&娱乐吃瓜❗️](https://alivetg.com/t/r9971nz2/)
+  - [Raisemby-众映](https://alivetg.com/t/raisemby_115/)
+- 下架：8 个
+  - 破解软件分享-百科全书📖（@ooapk）：链接打不开（连续两天）
+  - 胖客十袋（@pankt）：超过 30 天没有更新
+  - 电子书/听书/期刊/课程资源（@sharebooks4you）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 缅甸 缅北 时事新闻 |头条曝光|（@baoguang884）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 资源公社 ｜CXSNS Resource Hub（@cxsns）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 东南亚新闻 聚焦时事（@ssvip011）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 🧸心情文案吧｜素材｜壁纸｜头像（@wenanba）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 华人大事件-吃瓜新闻（@baoguang821）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+
 ## 2026-12-09
 
 - 复查：806 个
