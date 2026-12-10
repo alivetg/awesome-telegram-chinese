@@ -2,6 +2,60 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-11
+
+- 复查：944 个
+- 新增：46 个
+  - [智能講股](https://alivetg.com/t/stockintelligence/)
+  - [Postgrad Offer （Description 有填資料連結）](https://alivetg.com/t/postgraduate_offer/)
+  - [❤️‍🩹爱错❤️‍🩹 一个分享家 🛰](https://alivetg.com/t/aicuo/)
+  - [东南亚华人｜币圈新闻热搜曝光](https://alivetg.com/t/dogokillers/)
+  - [🔥精选值得买❤️](https://alivetg.com/t/jxzdm/)
+  - [真正值得买-频道](https://alivetg.com/t/zzzdm/)
+  - [Ave新币监控Solana](https://alivetg.com/t/avesolanatokenscanner_cn/)
+  - [东南亚大事件 吃瓜爆光【楚天】](https://alivetg.com/t/chutian/)
+  - [PEPE BOOST Solana工具箱🧰](https://alivetg.com/t/pepeboost168/)
+  - [频道索引&推荐](https://alivetg.com/t/recommend3/)
+  - [汇流海外热点资讯🌐](https://alivetg.com/t/redianzixun01/)
+  - [远程工作者](https://alivetg.com/t/remote_cn/)
+  - [RFI 华语 - 法国国际广播电台](https://alivetg.com/t/rfi_cn/)
+  - [XP Chat BB.Call ](https://alivetg.com/t/rocmmbot/)
+  - [XP Chat | Digital & Tech ](https://alivetg.com/t/roctech/)
+  - [Roxi机场 - 招aff/梯子vpn/Clash/Sing-box/小火箭订阅](https://alivetg.com/t/roxifree/)
+  - [夸克、百度、阿里云盘影视资源搜索](https://alivetg.com/t/rvfp5/)
+  - [S5公益代理](https://alivetg.com/t/s5gydl/)
+  - [汇流素材分享📷](https://alivetg.com/t/shucaifenxiang01/)
+  - [书墨资源](https://alivetg.com/t/shumozy/)
+  - [全球Sim卡爱好者交流群](https://alivetg.com/t/simfans/)
+  - [搜书神器 官方频道](https://alivetg.com/t/soshushenqi/)
+  - [SOSO搜索AI](https://alivetg.com/t/sosozhbot/)
+  - [电报中文搜索](https://alivetg.com/t/sougou115/)
+  - [spiritlhl](https://alivetg.com/t/spiritlhl/)
+  - [人均AV卡的AI调教群【先看置顶/频道】](https://alivetg.com/t/stablediffusion_cn/)
+  - [Stash](https://alivetg.com/t/stashfans/)
+  - [Stash Channel](https://alivetg.com/t/stashfeed/)
+  - [聊与追尾游戏热点](https://alivetg.com/t/steamtg/)
+  - [A股股市投研小作文](https://alivetg.com/t/stock_research_cn/)
+  - [Stymei全网综合分享](https://alivetg.com/t/stymei/)
+  - [🧸心情文案吧｜素材｜壁纸｜头像](https://alivetg.com/t/sucai939/)
+  - [索引机器🔍@SYJQ](https://alivetg.com/t/suobot/)
+  - [疗愈小屋 二周目🍡](https://alivetg.com/t/sweetmoepic/)
+  - [TechFlow 深潮 ｜ Crypto & 股市AI 新闻](https://alivetg.com/t/techflowdaily/)
+  - [破解软件中文社群 🅥](https://alivetg.com/t/tfwzclz/)
+  - [TG 公眾索引機器人](https://alivetg.com/t/tg_index_bot/)
+  - [米哈的 Telegram 工具箱](https://alivetg.com/t/tgbotdevelopment/)
+  - [TGbox百宝盒](https://alivetg.com/t/tgboxccbot/)
+  - [抽奖助手](https://alivetg.com/t/tglotteryv2bot/)
+  - [TGQRY - 电报频道群组查询](https://alivetg.com/t/tgqrybot/)
+  - [TGwiki小程序版](https://alivetg.com/t/tgwikiappbot/)
+  - [端傳媒官方頻道 Initium Media](https://alivetg.com/t/theinitiumnews/)
+  - [ThunderVPN](https://alivetg.com/t/thundervpn_official_bot/)
+  - [天涯](https://alivetg.com/t/tianyacn/)
+  - [TikTokModCloud中文](https://alivetg.com/t/tiktokmodchatcn/)
+- 下架：2 个
+  - 热门影视片库（@dakaxiu_movie）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - Lemaned的宝藏书屋（轻小说书库）（@lemaned1314）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-10
 
 - 复查：874 个
