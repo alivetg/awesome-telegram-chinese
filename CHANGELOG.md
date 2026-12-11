@@ -2,6 +2,97 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-12
+
+- 复查：988 个
+- 新增：73 个
+  - [安卓/iOS资源分享](https://alivetg.com/t/zypdfx/)
+  - [猎奇小屋](https://alivetg.com/t/bcdb1010/)
+  - [沙雕微博收集](https://alivetg.com/t/funnyweibo/)
+  - [沙雕日常图鉴](https://alivetg.com/t/moyu2023/)
+  - [平壤卫视](https://alivetg.com/t/pingrangtv/)
+  - [奇趣天下 中文吃瓜热门视频](https://alivetg.com/t/qiqutianxia/)
+  - [迪拜大事件（活跃）](https://alivetg.com/t/du13333/)
+  - [折腾搞机](https://alivetg.com/t/tossiphone/)
+  - [折腾App探索｜推荐](https://alivetg.com/t/tossti/)
+  - [Tgbox](https://alivetg.com/t/tpbox_bot/)
+  - [查U对账助手｜BSC·TRON 到账监控](https://alivetg.com/t/transaction2026_bot/)
+  - [小小溪分享](https://alivetg.com/t/trendesire/)
+  - [TRON China](https://alivetg.com/t/tronnetworkcn/)
+  - [TRON China 03](https://alivetg.com/t/tronnetworkcn03/)
+  - [TronUSDT](https://alivetg.com/t/tronusdt10_bot/)
+  - [TruePillar](https://alivetg.com/t/truepillar_bot/)
+  - [东南亚大事件-聚焦时事 @TX100](https://alivetg.com/t/tx100/)
+  - [风车网盘资源交流反馈群](https://alivetg.com/t/uckuake/)
+  - [夸克百度UC迅雷网盘资源分享](https://alivetg.com/t/ucquark/)
+  - [U盾｜USDT冻结预警](https://alivetg.com/t/ushield1/)
+  - [Ushield U盾](https://alivetg.com/t/ushield2_bot/)
+  - [Cat Ch.](https://alivetg.com/t/usr_bin_cat/)
+  - [V2EX 最热主题](https://alivetg.com/t/v2ex_hot/)
+  - [𝖭𝖯𝖢-𝖢𝗅𝗈𝗎𝖽｜长期招 𝐀𝐅𝐅 𝐌𝐀𝐍](https://alivetg.com/t/v2ray_npc_cloud3/)
+  - [VNKC Public Channel](https://alivetg.com/t/visualgalgame/)
+  - [VitoCard官方-跨境必备](https://alivetg.com/t/vitocard888/)
+  - [杂志｜考研｜考公｜互助群](https://alivetg.com/t/waikan2023/)
+  - [Wakk player播放器研究所](https://alivetg.com/t/wakkplayer/)
+  - [水窝🎈](https://alivetg.com/t/waterchisato/)
+  - [小道消息](https://alivetg.com/t/webnoteslah/)
+  - [𝕎𝔼电报频道精选推荐](https://alivetg.com/t/wechannels/)
+  - [WegramBot](https://alivetg.com/t/wegram_bot/)
+  - [玄学修行丨高维对话丨指导灵](https://alivetg.com/t/weiwo999/)
+  - [AI爱好者中文社区（二群）](https://alivetg.com/t/wen_xiaoshuo_love/)
+  - [观影视界[GyWEB]](https://alivetg.com/t/wfysfx03/)
+  - [winandmachk](https://alivetg.com/t/winandmachk/)
+  - [玩卡教授交流群](https://alivetg.com/t/wkjsgroup/)
+  - [Word Frequency](https://alivetg.com/t/wordfreqbot/)
+  - [微信交流群-WeChat](https://alivetg.com/t/wxcrack/)
+  - [网络技术文章分享](https://alivetg.com/t/wzxylh/)
+  - [新必搜🔍@xbso](https://alivetg.com/t/xbso/)
+  - [极客分享 2.0](https://alivetg.com/t/xgeekshare/)
+  - [抽奖机器人](https://alivetg.com/t/xiaocailotterybot/)
+  - [星盾安全🤖](https://alivetg.com/t/xingdui_bot/)
+  - [星投管家🤖](https://alivetg.com/t/xingtou_bot/)
+  - [小末软件宝库](https://alivetg.com/t/xmresoft/)
+  - [柬埔寨新闻头条](https://alivetg.com/t/xwtt11/)
+  - [吃瓜视频战争头条新闻](https://alivetg.com/t/xy91d/)
+  - [一个朋友 | 免费机场 VPN 推荐](https://alivetg.com/t/ygpy_net/)
+  - [悦耳声阅交流群](https://alivetg.com/t/yueerfm_chat/)
+  - [Yunoc VPN 官方频道](https://alivetg.com/t/yunfans/)
+  - [鱼鱼的教诲](https://alivetg.com/t/yuteaching/)
+  - [🍥多多纯净软件分享🍥](https://alivetg.com/t/yydsys/)
+  - [在花频道投稿&分享📮](https://alivetg.com/t/zaihuabot/)
+  - [主机百科](https://alivetg.com/t/zhujiclub/)
+  - [XXS资源分享](https://alivetg.com/t/zzyyffxx/)
+  - [免费代理🌎Free Proxy🤖¹](https://alivetg.com/t/ah66bot/)
+  - [AI情报局 | 全球 AI 动态简报](https://alivetg.com/t/ai_pulse_zh/)
+  - [小牛VPN官方频道—Official](https://alivetg.com/t/aoxvpnchannel/)
+  - [小牛VPN官方群—Official](https://alivetg.com/t/aoxvpnofficial/)
+  - [🅰️纯粹的 App Store 应用推荐👍](https://alivetg.com/t/app_store/)
+  - [APTV - M3U播放器](https://alivetg.com/t/aptvplayer/)
+  - [劳动新闻备份bot](https://alivetg.com/t/auto_archive_publish_bot/)
+  - [🎬 AI视频制作｜视频分享 shipin](https://alivetg.com/t/banyanasia/)
+  - [Beta Info 中文](https://alivetg.com/t/betainfocn/)
+  - [地心引力](https://alivetg.com/t/bigwalnut/)
+  - [Zhi Zhi](https://alivetg.com/t/bobozhi/)
+  - [Cathy Racing🏎](https://alivetg.com/t/cathyracing/)
+  - [飞鱼资源分享|冲浪指南|软件工具](https://alivetg.com/t/catlucky3/)
+  - [CloudNAS](https://alivetg.com/t/cloud_nas/)
+  - [⁨资源宝盒](https://alivetg.com/t/cxboxbot/)
+  - [AI有点料 · 科技与未来](https://alivetg.com/t/dakaxiu_aizixun/)
+  - [东南亚瓜报局](https://alivetg.com/t/dakaxiu_guabaoju/)
+- 下架：12 个
+  - Leeco-雪花社 ❄️（@xuehuashe）：超过 30 天没有更新
+  - 妮妮羊毛分享🅥（@NiNiShare）：超过 30 天没有更新
+  - 东南亚大事件 东南亚新闻 柬埔寨新闻（@kk777）：群里只剩 1 个号在刷广告链接（近 24 小时 100 条，99% 带链接）
+  - iOS优质应用（@ioskk）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 国产动漫 Chinese Anime（@guo_man）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 全球华人大事件曝光（@qqhrdsjbg）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 东南亚黑暗事件｜爆料吃瓜（@DNY_hasj1）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 柬埔寨新闻大事件（@FF7166）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 安危事件（@flbhuarenquan）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 🧸心情文案吧｜素材｜壁纸｜头像（@sucai939）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 沙雕日常图鉴（@moyu2023）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚大事件-聚焦时事 @TX100（@tx100）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+
 ## 2026-12-11
 
 - 复查：944 个
