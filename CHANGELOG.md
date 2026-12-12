@@ -2,6 +2,89 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-13
+
+- 复查：1049 个
+- 新增：68 个
+  - [Youxiu 影视推介](https://alivetg.com/t/youxiu_movie/)
+  - [🍉 每日吃瓜【人间观察实录】](https://alivetg.com/t/doubannew/)
+  - [快乐柠檬精 | 快柠檬用户群](https://alivetg.com/t/falemon_group/)
+  - [翻翻墙 | 机场评测](https://alivetg.com/t/ffqchannel/)
+  - [⚡️Followin 闪电快讯｜聚合全球币圈大小事](https://alivetg.com/t/followin_zh/)
+  - [小狐狸VPN官方交流群](https://alivetg.com/t/foxie_vpn/)
+  - [Futoon Pay](https://alivetg.com/t/futoonpaychannel/)
+  - [GitHub 每日分享开源项目](https://alivetg.com/t/github1024/)
+  - [公诸同好 | 二次元美图分享 🅥](https://alivetg.com/t/gongzhutonghao/)
+  - [海豚机场测评｜用户侧体验｜行业观察](https://alivetg.com/t/haitun_channel/)
+  - [好软分享·列表频道](https://alivetg.com/t/haoruanfenxianglist/)
+  - [HAT's Public Channel | 🫪](https://alivetg.com/t/hatschannel/)
+  - [[合租通知] Netflix|YouTube|Spotify|office365|Hbo|Surge|美剧|等音乐影视聊天机场电影盒子](https://alivetg.com/t/hezu2/)
+  - [烫手热知识](https://alivetg.com/t/hotmessage/)
+  - [顶流互推机器人](https://alivetg.com/t/hutuiapp/)
+  - [iBeta 尝鲜派 | 官方群](https://alivetg.com/t/ibetame/)
+  - [山外的鸭子哥](https://alivetg.com/t/id7371/)
+  - [橡子里 网盘资源收藏](https://alivetg.com/t/inacorn/)
+  - [iOS优质应用交流群](https://alivetg.com/t/iosappchat/)
+  - [IPADump](https://alivetg.com/t/ipadumpbot/)
+  - [煎蛋无聊图](https://alivetg.com/t/jandan_pic/)
+  - [Jeeyio-频道](https://alivetg.com/t/jeeyio_channel/)
+  - [今日诗词](https://alivetg.com/t/jinrishici/)
+  - [加密货币知识库](https://alivetg.com/t/jmhbzsk/)
+  - [今天装什么逼 高端 朋友圈素材 人设 旅游 海外 国内 人物包装](https://alivetg.com/t/jtzsmb01/)
+  - [绝尘VPN官方—永久免费VPN](https://alivetg.com/t/juechenvpn1/)
+  - [乐趣频道 投稿&搜索](https://alivetg.com/t/kejiqubot/)
+  - [你不知道的冷知识](https://alivetg.com/t/knowledge1024/)
+  - [𝒍𝒊𝒍𝒚的日常](https://alivetg.com/t/lilydedy/)
+  - [lily的邮局](https://alivetg.com/t/lilyemailbot/)
+  - [LilyEmby 公费服账号管理](https://alivetg.com/t/lilyemby_bot/)
+  - [撸猫云魔法](https://alivetg.com/t/merlinclashcat/)
+  - [撸猫云](https://alivetg.com/t/merlinclashfile/)
+  - [说真话的徐某人](https://alivetg.com/t/mountaintalk/)
+  - [潜规则/信息差/内幕消息](https://alivetg.com/t/mxg02/)
+  - [奥斯卡蓝光影视投稿🍟](https://alivetg.com/t/oscar4kbot/)
+  - [开源中国](https://alivetg.com/t/oschina001/)
+  - [PANews AI观察室](https://alivetg.com/t/panewsai/)
+  - [PAI](https://alivetg.com/t/panewscn/)
+  - [Magazine｜期刊杂志｜考公｜中文 | 网课分享](https://alivetg.com/t/qikan2026/)
+  - [浅秋分享社 | 破解软件 |游戏分享](https://alivetg.com/t/qqfxs/)
+  - [树洞🌳群友问❓有点意思🗳](https://alivetg.com/t/qunyouwen/)
+  - [Resetnow.ai 重置动态](https://alivetg.com/t/resetnowai/)
+  - [春都早桜风曼暖](https://alivetg.com/t/sakurato/)
+  - [闪连VPN加速器｜高速节点](https://alivetg.com/t/shanlianvpn/)
+  - [瞬搜 · 中文AI资源搜索](https://alivetg.com/t/shsou/)
+  - [瞬搜 @shsou · 官方公告](https://alivetg.com/t/shsougf/)
+  - [SimonNBA｜胡扯協會🏀](https://alivetg.com/t/simonnba/)
+  - [SOSO搜搜](https://alivetg.com/t/souso/)
+  - [Super 🔍](https://alivetg.com/t/super/)
+  - [中国电信运营商资费观察](https://alivetg.com/t/tariff_watch/)
+  - [中国电信运营商资费观察推送机器人](https://alivetg.com/t/tariff_watch_bot/)
+  - [副业赚钱探索指南](https://alivetg.com/t/text1024/)
+  - [BlockBeats](https://alivetg.com/t/theblockbeats/)
+  - [一个普通的壁纸频道喵～](https://alivetg.com/t/thomasdadw/)
+  - [折腾境外银行合集](https://alivetg.com/t/tossiban/)
+  - [川陀大学图书馆档案室](https://alivetg.com/t/trantor_archive/)
+  - [北美跳槽面经](https://alivetg.com/t/usinterview/)
+  - [vchat闲谈](https://alivetg.com/t/v_chat_channel/)
+  - [懒狗集中营-115/阿里/百度/迅雷/夸克 影视分享 阿里云盘百度网盘115网盘光鸭云盘](https://alivetg.com/t/vip115hot/)
+  - [高速代理VPN丨加速器免费分享](https://alivetg.com/t/vj333/)
+  - [Wilson's Tennis Club🎾](https://alivetg.com/t/wilsontennis/)
+  - [无双资源分享 VPN|mod软件|实用网站|美图分享](https://alivetg.com/t/wsfenxiang/)
+  - [维云云✈️售后](https://alivetg.com/t/wyyshq/)
+  - [小红书一瞥](https://alivetg.com/t/xhsyp/)
+  - [资源分享客栈-Applnn](https://alivetg.com/t/zyfxlnn/)
+  - [闪电猫交流群](https://alivetg.com/t/acemao888/)
+  - [永旺东南亚华人大事件新闻曝光](https://alivetg.com/t/aeon_ff/)
+- 下架：9 个
+  - 波仔分享（@bozai_up）：超过 30 天没有更新
+  - 东南亚大事件-聚焦时事 @TX100（@dongnanya0027）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 东南亚大事件-聚焦时事（@pp854）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 东南亚观点（@huarenxwy）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚大事件-聚焦时事（@dbaw911）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - Youxiu 影视推介（@youxiu_movie）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 加密货币知识库（@jmhbzsk）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 副业赚钱探索指南（@text1024）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 折腾境外银行合集（@tossiban）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-12
 
 - 复查：988 个
