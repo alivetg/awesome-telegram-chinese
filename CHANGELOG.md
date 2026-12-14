@@ -2,6 +2,70 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-14
+
+- 复查：1108 个
+- 新增：49 个
+  - [神秘人(应用投稿版)](https://alivetg.com/t/apps_share_bot/)
+  - [iOS限免&降价 交流群](https://alivetg.com/t/appshare_group/)
+  - [⬇️ 𝘽𝙚𝙩𝙩𝙗𝙤𝙭 𝘾𝙝𝙖𝙣𝙣𝙚𝙡](https://alivetg.com/t/appshub_channel/)
+  - [币圈大世界｜快讯监控助手](https://alivetg.com/t/btc888app/)
+  - [主频道](https://alivetg.com/t/enenhz/)
+  - [9527🌈](https://alivetg.com/t/fku0007/)
+  - [硬核开源智库](https://alivetg.com/t/hardcoreopenai/)
+  - [全港交通消息](https://alivetg.com/t/hk_traffic_news/)
+  - [软件更新提醒](https://alivetg.com/t/ioszake/)
+  - [文案馆投稿机器人](https://alivetg.com/t/jiajiawenan_bot/)
+  - [科技玩家-更新啦👻](https://alivetg.com/t/kejiwanjiarss/)
+  - [扫地僧º笔记](https://alivetg.com/t/lover_links/)
+  - [每天热点新闻|精选全球热点](https://alivetg.com/t/meitianredian/)
+  - [朱颜别镜 | 妹子图 | 美女图](https://alivetg.com/t/meizitu3/)
+  - [ExteraGram/AyuGram系插件中文转载](https://alivetg.com/t/mkataba/)
+  - [自制插件分享](https://alivetg.com/t/norden_9527/)
+  - [Solidot](https://alivetg.com/t/solidot/)
+  - [SOSO搜搜](https://alivetg.com/t/sososo/)
+  - [祂录lze目录群](https://alivetg.com/t/talulze/)
+  - [UHDNOW | 通知频道](https://alivetg.com/t/uhdnow/)
+  - [折腾啥](https://alivetg.com/t/zhetengsha/)
+  - [2.5次元日常 🍉](https://alivetg.com/t/acgdaily/)
+  - [东南亚大事件 @svip](https://alivetg.com/t/bx666/)
+  - [吹雪云官方频道](https://alivetg.com/t/chuixueyun/)
+  - [赛博忏悔室](https://alivetg.com/t/cyber_confessional/)
+  - [前女友们用过的机场—始于机场，不止机场](https://alivetg.com/t/gebaopicloud/)
+  - [Official Geph Users | 迷霧通官方用戶群](https://alivetg.com/t/gephusers/)
+  - [免费代理公益频道](https://alivetg.com/t/gydl6/)
+  - [毒蜘蛛VPN官方群组](https://alivetg.com/t/ingfavip/)
+  - [Lᴜᴄʏ](https://alivetg.com/t/lucychannel_1024/)
+  - [宇宙自然博物馆](https://alivetg.com/t/manhuadao04/)
+  - [中外美文語錄](https://alivetg.com/t/nicequotes123/)
+  - [Nowhere Official Channel](https://alivetg.com/t/nowherenet_channel/)
+  - [Nowhere Group](https://alivetg.com/t/nowherenet_group/)
+  - [OKK能量-波场助手](https://alivetg.com/t/okktrxbot/)
+  - [Q_Cloud Official Channel](https://alivetg.com/t/ping_network_official/)
+  - [Q_Cloud Ltd.](https://alivetg.com/t/ping_network_official_group/)
+  - [SOSO搜搜🔞](https://alivetg.com/t/sosocnbot/)
+  - [打破信息茧房](https://alivetg.com/t/xxjf1024/)
+  - [百度网盘资源频道](https://alivetg.com/t/baidu_netdisk/)
+  - [Cc公益](https://alivetg.com/t/ccemby/)
+  - [叮当猫iOS脚本分享频道](https://alivetg.com/t/ddm1023s/)
+  - [DevelopLab发布频道](https://alivetg.com/t/developlabrelease/)
+  - [影视资源发布频道(百度)](https://alivetg.com/t/djya5/)
+  - [DS One发布会](https://alivetg.com/t/dscloudrelease/)
+  - [Emby终点站的公告栏](https://alivetg.com/t/embypub/)
+  - [GeeTV](https://alivetg.com/t/geetv_bot/)
+  - [开源通报](https://alivetg.com/t/gitguy_bot/)
+  - [谷雨茶话馆](https://alivetg.com/t/guyufamily888/)
+- 下架：9 个
+  - 鹤望兰（@bpsheel）：超过 30 天没有更新
+  - 开源中国（@oschina001）：超过 30 天没有更新
+  - 风车网盘资源交流反馈群（@uckuake）：群里只剩 2 个号在刷广告链接（近 24 小时 30 条，62% 带链接）
+  - 4K影视屋(分屋）-蓝光无损电影（@dianying4K）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 破解软件/VPN/资源/精选分享（@bpapk）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚大事件〖柬察网〗ai 🌀（@jianchawang）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 🍥多多纯净软件分享🍥（@yydsys）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚瓜报局（@dakaxiu_guabaoju）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 东南亚大事件 @svip（@bx666）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-13
 
 - 复查：1049 个
