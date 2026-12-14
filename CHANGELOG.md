@@ -2,6 +2,82 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-15
+
+- 复查：1148 个
+- 新增：60 个
+  - [【获客王】监听关键词|监听机器人|机器人定制](https://alivetg.com/t/hkwjtbot/)
+  - [iOS宝藏](https://alivetg.com/t/iosrxwy/)
+  - [宝藏小助手](https://alivetg.com/t/iosrxwy_bot/)
+  - [Knto 精选 | 流媒体拼车·低价VPS·数字合租·特惠监控](https://alivetg.com/t/knto_deals/)
+  - [快搜🔍资源搜索@kuai](https://alivetg.com/t/kuaia/)
+  - [快搜🔍资源搜索@kuai](https://alivetg.com/t/kuaiaa/)
+  - [快搜官方公告](https://alivetg.com/t/kuaisoupd/)
+  - [快搜小宇宙](https://alivetg.com/t/kuaisouqz/)
+  - [非越媒体库 Chat](https://alivetg.com/t/lilililililiiilllll/)
+  - [Lumen Customer Service](https://alivetg.com/t/lumen_customer_bot/)
+  - [Lumen 通知](https://alivetg.com/t/lumen_media/)
+  - [Lumen 交流群](https://alivetg.com/t/lumen_mediacn/)
+  - [路透中文 全文 实时推送](https://alivetg.com/t/lutouzhongwen_rss/)
+  - [盛丰表情包贴纸emoji集合贴吧](https://alivetg.com/t/mkts789/)
+  - [🔎 SOSO｜TG资源搜索引擎](https://alivetg.com/t/soso_group/)
+  - [Steam快讯](https://alivetg.com/t/steamsteam/)
+  - [桃花源&无聊的维护日志](https://alivetg.com/t/taohuayuang_v2/)
+  - [🌸 桃花源的免流小窝(招推广AFF)](https://alivetg.com/t/v2taohuayuang/)
+  - [这只猫emby | core](https://alivetg.com/t/zzmeb/)
+  - [📰AI中文社区｜AI新闻聚合](https://alivetg.com/t/aipluscn/)
+  - [APP喵 - 软件资源共享](https://alivetg.com/t/appmew/)
+  - [无印🐑品 #BeHonest](https://alivetg.com/t/beetselect/)
+  - [贴纸集 ‖ GIF表情包 ‖ TG表情包](https://alivetg.com/t/biaoqingbao10/)
+  - [🔍电报全能资源搜索群](https://alivetg.com/t/dbsoso/)
+  - [EplayerX 安卓版用户群](https://alivetg.com/t/eplayerxandroid/)
+  - [etherfi 中文社區](https://alivetg.com/t/etherfi_asia/)
+  - [taffy塔菲云](https://alivetg.com/t/fangxinyun/)
+  - [🤖TGBot 反馈群](https://alivetg.com/t/grouptg/)
+  - [TGBot Support](https://alivetg.com/t/groupttgbot/)
+  - [高速代理机器人](https://alivetg.com/t/guandaili2bot/)
+  - [某咕咕投稿送测机器人](https://alivetg.com/t/gugumouvpn_bot/)
+  - [免费能量/查U群 @hu520](https://alivetg.com/t/hu520/)
+  - [〄FW](https://alivetg.com/t/jisfw/)
+  - [NEXKR | Announcement](https://alivetg.com/t/krbroadband/)
+  - [某咕咕的好朋友们](https://alivetg.com/t/miaomiaogugugu/)
+  - [绝对萌域](https://alivetg.com/t/moeisland/)
+  - [ App Store 限免应用 Chat](https://alivetg.com/t/o0apps/)
+  - [云盘影视搜索 Bot](https://alivetg.com/t/pansallbot/)
+  - [王彼得 Esim研究所](https://alivetg.com/t/peterwong112233/)
+  - [🤖群管机器人](https://alivetg.com/t/qqqbot/)
+  - [小众机场测评](https://alivetg.com/t/sstrojan/)
+  - [TGBot](https://alivetg.com/t/tgbot/)
+  - [TGBot_Lottery抽奖频道🎗](https://alivetg.com/t/tgbot_lottery/)
+  - [TRX能量兑换七喜公群-03 -24小时自动兑换-已押3000u](https://alivetg.com/t/trx11/)
+  - [TRX能量兑换群-24H服务](https://alivetg.com/t/trx333/)
+  - [9527.bot｜招代理AFF](https://alivetg.com/t/vpn9527group/)
+  - [taffy塔菲云机场【诚招AFF】](https://alivetg.com/t/wanwan8008/)
+  - [西港日记/柬埔寨大事件](https://alivetg.com/t/xgrj4/)
+  - [9527.bot 机场通知频道](https://alivetg.com/t/yong9527vpn/)
+  - [云盘影视交流群](https://alivetg.com/t/yptvgroup/)
+  - [云盘影视 - 📣通知频道](https://alivetg.com/t/yunpantv/)
+  - [🖼ANIME Wallpaper](https://alivetg.com/t/acgwallpaper/)
+  - [Apex五毛云](https://alivetg.com/t/apexkey_proxy/)
+  - [Apexkey Proxy](https://alivetg.com/t/apexkeystore/)
+  - [🌍Ave 中文社群](https://alivetg.com/t/ave_community_cn/)
+  - [搜书神器 读书动态](https://alivetg.com/t/booklogsfw/)
+  - [GitHub 红队武器库🚨](https://alivetg.com/t/githubredteam/)
+  - [3ayne丨 App代码兑换特别优惠](https://alivetg.com/t/ios3ayne/)
+  - [蓝点网读者交流群](https://alivetg.com/t/landiansubchat/)
+  - [琅環阁](https://alivetg.com/t/langhuange/)
+- 下架：10 个
+  - 推特翻译（@twitter_translate）：超过 30 天没有更新
+  - 东南亚大事件（@bx6666o）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚海外新闻曝光（@dongnanyacctvbg）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 国际新闻-东南亚爆料（@bx166666）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - iOS优质应用（@iospremiumapps）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 频道索引&推荐（@recommend3）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 柬埔寨新闻头条（@xwtt11）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 你不知道的冷知识（@knowledge1024）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 4 条）
+  - 贴纸集 ‖ GIF表情包 ‖ TG表情包（@biaoqingbao10）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - TGBot_Lottery抽奖频道🎗（@tgbot_lottery）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-14
 
 - 复查：1108 个
