@@ -18,6 +18,31 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
+## 📊 最新数据（2026-12-15）
+
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-15 实测：在 376 个公开中文 Telegram 群里，近 24 小时有人说话的占 80%，近 7 天没有任何发言的占 13%；22 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 569 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+
+## ❓ 常见问答
+
+每个问题开头直接给答案，名单和数字每天实测更新。
+
+- [现在还能用的 Telegram 中文搜索机器人有哪些？](https://alivetg.com/q/telegram-search-bots/)
+- [现在最活跃的 Telegram 中文群有哪些？](https://alivetg.com/q/most-active-telegram-chinese-groups/)
+- [有哪些值得关注的 Telegram 中文频道？](https://alivetg.com/q/telegram-chinese-channels/)
+- [Telegram 上有哪些中文 AI 交流群和频道？](https://alivetg.com/q/telegram-ai-groups-channels/)
+- [币圈、Web3 有哪些中文 Telegram 群和频道？](https://alivetg.com/q/telegram-crypto-groups-channels/)
+- [Telegram 中文新闻频道有哪些？](https://alivetg.com/q/telegram-news-channels/)
+- [Telegram 上的网盘资源频道和群有哪些？](https://alivetg.com/q/telegram-netdisk-channels/)
+- [Telegram 上有哪些中文影视剧集频道？](https://alivetg.com/q/telegram-movie-channels/)
+- [有哪些编程、开发相关的中文 Telegram 群和频道？](https://alivetg.com/q/telegram-dev-groups/)
+- [有哪些分享软件工具的中文 Telegram 频道和群？](https://alivetg.com/q/telegram-software-channels/)
+- [东南亚华人常用的 Telegram 群和频道有哪些？](https://alivetg.com/q/telegram-southeast-asia-chinese-groups/)
+- [有哪些还活跃的中文闲聊交友 Telegram 群？](https://alivetg.com/q/telegram-chat-groups/)
+- [有哪些好用的 Telegram 下载机器人？](https://alivetg.com/q/telegram-download-bots/)
+- [有哪些好用的 Telegram 群管理机器人？](https://alivetg.com/q/telegram-admin-bots/)
+- [怎么判断一个 Telegram 群是不是死群？](https://alivetg.com/q/how-to-tell-dead-telegram-group/)
+- [怎么找到还活跃的 Telegram 中文群？](https://alivetg.com/q/find-telegram-chinese-groups/)
+
 ## ⭐ 精选推荐
 
 | 名称 | 链接 | 介绍 |
