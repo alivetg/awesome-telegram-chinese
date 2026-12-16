@@ -2,6 +2,72 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-17
+
+- 复查：1273 个
+- 新增：56 个
+  - [降溫大會](https://alivetg.com/t/hktemperature/)
+  - [Telegram 抽奖活动导航 (Cn lottery)](https://alivetg.com/t/lottery_home/)
+  - [Noctra&mono 通知频道](https://alivetg.com/t/noctramono/)
+  - [布告栏上的贴纸](https://alivetg.com/t/noticeboardthings/)
+  - [ONO CI Builds](https://alivetg.com/t/ono_ci/)
+  - [小皮特聊天群🥳²⁰²⁶](https://alivetg.com/t/petegroup/)
+  - [QAuxiliary](https://alivetg.com/t/qauxiliary/)
+  - [QEdge](https://alivetg.com/t/qedges/)
+  - [QFun Channel](https://alivetg.com/t/qfunchannel/)
+  - [QTModule / MoonHook](https://alivetg.com/t/qtmodupdates/)
+  - [FunProject](https://alivetg.com/t/qtoolci/)
+  - [QWish](https://alivetg.com/t/qwishci/)
+  - [Railux](https://alivetg.com/t/railux_ai/)
+  - [小红薯抽象观察](https://alivetg.com/t/rednote_ob/)
+  - [SenPlayer通知频道](https://alivetg.com/t/senplayernews/)
+  - [Surfing](https://alivetg.com/t/surfingbox/)
+  - [TGAuxiliary](https://alivetg.com/t/tgauxiliary/)
+  - [浮云](https://alivetg.com/t/tkwx123/)
+  - [TSBattery CI Builds](https://alivetg.com/t/tsbattery_ci/)
+  - [TvxEmby](https://alivetg.com/t/tvxemby/)
+  - [Vidora 通知](https://alivetg.com/t/vidora_news/)
+  - [QStory-Release](https://alivetg.com/t/whenflowersareinbloom/)
+  - [WWPlayer发布](https://alivetg.com/t/wwplayer_carrot/)
+  - [XAutoDaily](https://alivetg.com/t/xautodaily/)
+  - [小牛VPN](https://alivetg.com/t/xiaoniuvpn/)
+  - [鱼鱼的教诲-分享](https://alivetg.com/t/yuteaching_share/)
+  - [多多的大秘](https://alivetg.com/t/yydsysbot/)
+  - [纸鸢分享社-破解软件|游戏分享](https://alivetg.com/t/zhiyuanfxs/)
+  - [姿势小王子](https://alivetg.com/t/zsxwz/)
+  - [VPS自留地](https://alivetg.com/t/zx_vps/)
+  - [Mihomo Box 更新频道](https://alivetg.com/t/zxbjfsa/)
+  - [爱加速通知频道](https://alivetg.com/t/aijiasupidao/)
+  - [TG资源全能搜索](https://alivetg.com/t/ajk_jiaoliu/)
+  - [置底机器人🤖@E333Bot](https://alivetg.com/t/e333bot/)
+  - [爱加速官方群组(60%招aff)](https://alivetg.com/t/likeajiasu/)
+  - [Neko Cloud（诚招AFF）](https://alivetg.com/t/nekocloud1/)
+  - [Neko Cloud](https://alivetg.com/t/nekocloud2/)
+  - [红魔馆网络重定向](https://alivetg.com/t/reimlia/)
+  - [机场闪电狐VPN官方频道（官网 sdfox.live）](https://alivetg.com/t/sdfox_cc/)
+  - [机场推荐 闪电狐 节点](https://alivetg.com/t/sdfoxcc/)
+  - [闪连VPN丨交流群](https://alivetg.com/t/shanlian_vpn/)
+  - [瞬搜索引功能 爆料](https://alivetg.com/t/shsoudq/)
+  - [瞬搜 @shsou · 官方动态](https://alivetg.com/t/shsougx/)
+  - [瞬搜® · 官方客服｜双向👉看简介](https://alivetg.com/t/shsoukf/)
+  - [瞬搜 · 中文AI资源搜索](https://alivetg.com/t/shunsou3bot/)
+  - [瞬搜 · 中文AI资源搜索](https://alivetg.com/t/shunsou5bot/)
+  - [瞬搜 · 中文AI资源搜索](https://alivetg.com/t/shunsoubot/)
+  - [瞬搜 · 官方客服中心](https://alivetg.com/t/ssoukfbot/)
+  - [万事屋🗳️有问必答](https://alivetg.com/t/wantanswer/)
+  - [灯塔加速器](https://alivetg.com/t/beacon_link/)
+  - [cnBeta.COM中文业界资讯站 - 总频道(精选新闻)](https://alivetg.com/t/cnbeta_com/)
+  - [TG大学堂/得到课程分享(预览)](https://alivetg.com/t/coursestogether/)
+  - [吹雪云客服](https://alivetg.com/t/cxkefu_bot/)
+  - [大咖秀｜招商合作 · 小智](https://alivetg.com/t/dkx_business_xiaozhi/)
+  - [叮当猫猫－有趣的事](https://alivetg.com/t/interestingthingg/)
+  - [惊蛰_EMBY](https://alivetg.com/t/jingzhe_emby/)
+- 下架：4 个
+  - Odyssey+（@odysseyplus）：超过 30 天没有更新
+  - 闪电猫官方频道（@acemao999）：超过 30 天没有更新
+  - 印尼 越南 泰国 国际新闻（@dnygj2022）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 💬 60秒早间阅读（@newspjapk）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+
 ## 2026-12-16
 
 - 复查：1198 个
