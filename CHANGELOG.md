@@ -2,6 +2,63 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-18
+
+- 复查：1325 个
+- 新增：49 个
+  - [智能講股💸SIForex EA](https://alivetg.com/t/siforex/)
+  - [有線新聞 i-CABLE News](https://alivetg.com/t/icable_news/)
+  - [东南亚大事件｜华人新闻曝光吃瓜](https://alivetg.com/t/hqxwrb/)
+  - [东南亚新闻-全球吃瓜曝光78.com独家冠名](https://alivetg.com/t/dnyxinwen1234/)
+  - [东南亚生存日记](https://alivetg.com/t/xigang138/)
+  - [面条实验室](https://alivetg.com/t/miantiao_chat/)
+  - [Monta HD](https://alivetg.com/t/montahd1/)
+  - [夸克云盘影视资源频道](https://alivetg.com/t/quark_movies/)
+  - [QuickRouteVPN](https://alivetg.com/t/quickroutemm/)
+  - [工具体检站投稿](https://alivetg.com/t/toolchecklab_bot/)
+  - [高速机场:哆啦A梦VPN 官方频道 翻墙梯子 IEPL专线机场 特殊网络跨境电商](https://alivetg.com/t/vpnong/)
+  - [高速机场:哆啦A梦VPN 官方讨论组 翻墙梯子 IEPL专线机场 特殊网络跨境电商](https://alivetg.com/t/vpnongoo/)
+  - [每日沙雕墙](https://alivetg.com/t/woshadiao/)
+  - [章鱼影视](https://alivetg.com/t/zhangyuyingshi/)
+  - [Z搜索](https://alivetg.com/t/zsousuobot/)
+  - [百度网盘资源分享](https://alivetg.com/t/baidu_tv/)
+  - [WIEN 广州天气速报](https://alivetg.com/t/cantonweather/)
+  - [3ayne丨小老虎的股东们](https://alivetg.com/t/chat3ayne/)
+  - [Edge-X 交流群](https://alivetg.com/t/edgex_group/)
+  - [Edge-X 通知频道](https://alivetg.com/t/edgex_notice/)
+  - [nvenix云机场交流群](https://alivetg.com/t/jjfm664/)
+  - [𝒃𝒂𝒃𝒚](https://alivetg.com/t/jsforbaby/)
+  - [看管|Chat Help](https://alivetg.com/t/kanguanbot/)
+  - [快雷加速](https://alivetg.com/t/kuai666666/)
+  - [七仔](https://alivetg.com/t/kuai7/)
+  - [快搜双向机器人|Chat Bridge](https://alivetg.com/t/kuaichatbot/)
+  - [快雷加速运维](https://alivetg.com/t/kuaileigo/)
+  - [快搜客服【牛牛】🔍答疑 广告 Bug反馈](https://alivetg.com/t/kuaip/)
+  - [快搜客服【派派】🔍答疑 广告 Bug反馈](https://alivetg.com/t/kuaipp/)
+  - [【快搜】官方客服号](https://alivetg.com/t/kuaisupportbot/)
+  - [【快搜】个人中心](https://alivetg.com/t/kuaiwallet/)
+  - [🎧琅環阁故事会🎶](https://alivetg.com/t/langhuange_group/)
+  - [药娘云群聊](https://alivetg.com/t/mtfvpn/)
+  - [nvenix云机场通知频道](https://alivetg.com/t/nvenix/)
+  - [盛丰贴纸表情包制作GIF](https://alivetg.com/t/sftiezhibot/)
+  - [搜书神器 读书动态](https://alivetg.com/t/tuishu/)
+  - [VPS信号旗播报](https://alivetg.com/t/vps_xhq/)
+  - [新必搜 xbso 🔍 中文搜索](https://alivetg.com/t/xbso1/)
+  - [交个朋友 VPN](https://alivetg.com/t/befriendsvpn_bot/)
+  - [BieCuiLe & 抱走漫画](https://alivetg.com/t/biecuilechat/)
+  - [泡泡頻道](https://alivetg.com/t/bubble_app_channel/)
+  - [中华娘|汉服|古装|旗袍🍭](https://alivetg.com/t/chinaniang/)
+  - [CoCo_emby](https://alivetg.com/t/cocoemby/)
+  - [Onyra](https://alivetg.com/t/embycat/)
+  - [KFC](https://alivetg.com/t/embykfc/)
+  - [EplayerX官方交流群](https://alivetg.com/t/eplayerxgroup/)
+  - [略略略emby](https://alivetg.com/t/f1xemby/)
+  - [飞喵云通知频道](https://alivetg.com/t/flymeowcloud/)
+  - [Fravo](https://alivetg.com/t/fravoplayer/)
+- 下架：2 个
+  - 频道藏馆（@channelhalls）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚新闻-全球吃瓜曝光78.com独家冠名（@dnyxinwen1234）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 8 条）
+
 ## 2026-12-17
 
 - 复查：1273 个
