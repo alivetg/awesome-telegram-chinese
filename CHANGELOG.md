@@ -2,6 +2,68 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-19
+
+- 复查：1372 个
+- 新增：48 个
+  - [高潮大會](https://alivetg.com/t/hkfloods/)
+  - [缅甸亚太二手交易市场](https://alivetg.com/t/dny825/)
+  - [东南亚新闻|东南亚曝光|缅北悬赏吃瓜](https://alivetg.com/t/dny017/)
+  - [观澜小秘书](https://alivetg.com/t/guanlan_1bot/)
+  - [观澜·GUANLAN丨正式启航](https://alivetg.com/t/guanlan_io/)
+  - [观澜·GUANLAN丨通知频道](https://alivetg.com/t/guanlan_tz/)
+  - [谷雨观察🌍](https://alivetg.com/t/guyuobservation/)
+  - [InstallerX Revived](https://alivetg.com/t/installerx_revived/)
+  - [流影社Emby Notify](https://alivetg.com/t/liuyingshenotify/)
+  - [略略略入库通知](https://alivetg.com/t/lllembyrk/)
+  - [瞎鸡儿发 多角度看世界](https://alivetg.com/t/lqbztmd/)
+  - [LuckyTool](https://alivetg.com/t/luckytool/)
+  - [大肥鱼](https://alivetg.com/t/mangguoaibot/)
+  - [蘑菇 - 硬盘公益服](https://alivetg.com/t/mogujsq/)
+  - [MYGO 公益新番服](https://alivetg.com/t/mygoemby/)
+  - [MyGoolApk Update](https://alivetg.com/t/mygoolapk/)
+  - [NICE（奈斯）-EMBY](https://alivetg.com/t/nicemby/)
+  - [骡马影库频道](https://alivetg.com/t/nomaba_channel/)
+  - [NONMini](https://alivetg.com/t/nonminigroup/)
+  - [Q音助手_New](https://alivetg.com/t/qmhelper_new/)
+  - [探索者频道](https://alivetg.com/t/seeker_channel/)
+  - [探索者交流群](https://alivetg.com/t/seeker_group/)
+  - [Starharn Bot](https://alivetg.com/t/starharndashbot/)
+  - [Starharn-Media（星瀚）](https://alivetg.com/t/starharnuser/)
+  - [Starsho Bot](https://alivetg.com/t/starshodashbot/)
+  - [Starsho-Media（星烁）](https://alivetg.com/t/starshouser/)
+  - [STREAMIX Official BOT](https://alivetg.com/t/streamix_link_bot/)
+  - [STREAMIX News](https://alivetg.com/t/streamix_official_news/)
+  - [TempleSu](https://alivetg.com/t/templesus/)
+  - [WCRefine](https://alivetg.com/t/wcrefine/)
+  - [WeChat Update Log](https://alivetg.com/t/wechat_updatelog/)
+  - [远洋船说 Legend of Ship](https://alivetg.com/t/wind_ward_islands/)
+  - [wechat Quality](https://alivetg.com/t/wxzta/)
+  - [悲伤小鸡](https://alivetg.com/t/beishangxiaoji666/)
+  - [【飞跃】彩虹FYMS](https://alivetg.com/t/caihongemby/)
+  - [得到付费资源（24h自助下单）](https://alivetg.com/t/coursessharebot/)
+  - [Impart_全球稀有奇葩罕见整活地区点亮ing](https://alivetg.com/t/impart_cloud/)
+  - [LxinDev](https://alivetg.com/t/lxindev/)
+  - [Matcha Network](https://alivetg.com/t/matchahk/)
+  - [🍟 MDL麦当劳-公益](https://alivetg.com/t/mdlemby/)
+  - [NS严选 | NodeSelect](https://alivetg.com/t/nodeselect/)
+  - [QAuxiliary CI Builds](https://alivetg.com/t/qauxiliary_ci/)
+  - [Railux](https://alivetg.com/t/railux_player/)
+  - [启映 RISEPLAY | 群聊](https://alivetg.com/t/riseplay2/)
+  - [SenPlayer - 视频播放器](https://alivetg.com/t/senplayerapp/)
+  - [听荼蘼逼逼 | 多打点🤡](https://alivetg.com/t/tomyjan_channel/)
+  - [TVXEmby-Chat](https://alivetg.com/t/tvxemby_chat/)
+  - [Vidora 交流](https://alivetg.com/t/vidora_chat/)
+- 下架：8 个
+  - FT中文网 全文 实时推送（@ftzhongwen_rss）：超过 30 天没有更新
+  - BestVM公告栏（@BestVmCloud）：超过 30 天没有更新
+  - spiritlhl（@spiritlhl）：超过 30 天没有更新
+  - 快雷加速运维（@kuaileigo）：超过 30 天没有更新
+  - 深潮研习社（🐂，🍺）（@techflowpost）：群里只剩 2 个号在刷广告链接（近 24 小时 100 条，100% 带链接）
+  - 全球：国际新闻、曝光（@dny302026）：最近内容涉及赌博、色情或诈骗（近 7 条帖子中 3 条）
+  - 东南亚热点新闻（@CCTX111）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 迪拜大事件（活跃）（@du13333）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-18
 
 - 复查：1325 个
