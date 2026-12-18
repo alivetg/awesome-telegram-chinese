@@ -14,13 +14,13 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 ### [🌐 打开网站版 alivetg.com（可搜索、看排行）](https://alivetg.com)
 
-[📅 每日更新记录](CHANGELOG.md) ｜ [📝 提交收录](https://alivetg.com/contact/#submit) ｜ [💼 推广投放](https://alivetg.com/contact/#ads)
+[📢 官方频道 @alivetg_cn](https://t.me/alivetg_cn) ｜ [📅 每日更新记录](CHANGELOG.md) ｜ [📝 提交收录](https://alivetg.com/contact/#submit) ｜ [💼 推广投放](https://alivetg.com/contact/#ads)
 
 </div>
 
-## 📊 最新数据（2026-12-18）
+## 📊 最新数据（2026-12-17）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-18 实测：在 408 个公开中文 Telegram 群里，近 24 小时有人说话的占 80%，近 7 天没有任何发言的占 13%；16 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 663 个中文频道中，82% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-17 实测：在 424 个公开中文 Telegram 群里，近 24 小时有人说话的占 82%，近 7 天没有任何发言的占 13%；18 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 663 个中文频道中，82% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -66,7 +66,7 @@ AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-18 实测�
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-17 检测可用。
+想找什么直接搜。以下机器人 2026-12-18 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -674,6 +674,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **小牛VPN官方频道—Official** | 频道 | [@aoxvpnchannel](https://t.me/aoxvpnchannel) | 小牛VPN官方频道，发布套餐优惠和使用信息，适合想选购梯子服务的人。 | 794 | 6天前更新 |
 | **快乐柠檬精 ｜ 快柠檬用户群** | 群组 | [@falemon_group](https://t.me/falemon_group) | 快柠檬节点服务的用户交流群，讨论节点使用与网络问题，适合该服务的用户互助答疑。 | 7,036 | 27人在线 |
 | **翻翻墙 ｜ 机场评测** | 频道 | [@ffqchannel](https://t.me/ffqchannel) | 持续发布各家机场的评分、价格和协议评测，涵盖稳定性、速度与性价比，适合挑选机场的用户参考。 | 7.3万 | 今天更新 |
+| **小狐狸VPN官方交流群** | 群组 | [@foxie_vpn](https://t.me/foxie_vpn) | 小狐狸VPN官方用户群，提供使用交流、免费试用与邀请返利信息，适合该服务的用户和想试用的人。 | 1,538 | 29人在线 |
 | **海豚机场测评｜用户侧体验｜行业观察** | 频道 | [@haitun_channel](https://t.me/haitun_channel) | 由用户自发组成的机场测速社区，评测延迟、稳定性和线路表现，也转载科技与网络相关时事，适合选机场的人。 | 4万 | 今天更新 |
 | **Jeeyio-频道** | 频道 | [@jeeyio_channel](https://t.me/jeeyio_channel) | 机油机场的官方通知频道，发布节点、协议配置和域名变更等公告，适合机场用户。 | 3,830 | 20天前更新 |
 | **绝尘VPN官方—永久免费VPN** | 群组 | [@juechenvpn1](https://t.me/juechenvpn1) | 绝尘VPN官方用户群，提供使用说明与客服答疑，适合该加速器用户。 | 1.7万 | 232人在线 |
@@ -749,7 +750,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **SockBoom 咕咕咕交流群** | 群组 | [@sockboom](https://t.me/sockboom) | SockBoom 机场用户交流群，可以咨询使用问题、查看官方公告 | 1.2万 | 不活跃（近7天无人发言） |
 | **机场交流群 ｜ 吃瓜群众** | 群组 | [@jichang_user](https://t.me/jichang_user) | 机场用户闲聊吃瓜的群，适合想打听各家机场口碑的人 | 2.6万 | 不活跃（近7天无人发言） |
 | **小牛VPN官方群—Official** | 群组 | [@aoxvpnofficial](https://t.me/aoxvpnofficial) | 小牛VPN官方交流群，可获取官方消息、反馈问题，适合小牛VPN用户。 | 6,599 | 不活跃（近7天无人发言） |
-| **小狐狸VPN官方交流群** | 群组 | [@foxie_vpn](https://t.me/foxie_vpn) | 小狐狸VPN官方用户群，提供使用交流、免费试用与邀请返利信息，适合该服务的用户和想试用的人。 | 1,538 | 不活跃（近7天无人发言） |
 | **闪电猫交流群** | 群组 | [@acemao888](https://t.me/acemao888) | 闪电猫加速服务的用户交流群，可以问使用问题和交流配置。 | 477 | 不活跃（近7天无人发言） |
 | **Yunoc VPN官方群组** | 群组 | [@tovpn](https://t.me/tovpn) | Yunoc VPN 官方群，提供官网、优惠码和客服入口，适合该服务的用户。 | 7,856 | 不活跃（近7天无人发言） |
 
@@ -819,6 +819,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **SPhard交流群-不谈政治-不吵架** | 群组 | [@sphard](https://t.me/sphard) | 科技博主 SPhard 的粉丝交流群，聊数码产品和视频内容，群规禁谈政治 | 731 | 6人在线 |
 | **Liquid Dress😅** | 群组 | [@AndroidDress](https://t.me/AndroidDress) | 安卓玩家的中文闲聊群，聊玩机和日常，不谈政治、不许发广告。 | 500 | 19人在线 |
 | **[SFW/SFMC] Magisk 吹水 (unofficial)** | 群组 | [@magiskCNshare](https://t.me/magiskCNshare) | Magisk 中文玩家的交流群，讨论安卓获取 Root 和装模块的问题，只聊 Magisk 相关话题。 | 590 | 12人在线 |
+| **科技聚变听众群** | 群组 | [@TechFusionChat](https://t.me/TechFusionChat) | 科技播客《科技聚变》的听众群，节目播完后接着聊科技话题，适合老听众。 | 472 | 4人在线 |
 | **LetITFly News** | 频道 | [@LetITFlyW](https://t.me/LetITFlyW) | 个人科技频道，聊安卓、Windows、网页和数码产品，也有海外卡和支付经验 | 9,843 | 昨天更新 |
 | **AKILE NOTICE** | 频道 | [@akile_notice](https://t.me/akile_notice) | Akile 云服务器的故障与上新公告，也发出国上网 eSIM 套餐，适合其用户关注 | 1.9万 | 今天更新 |
 | **ASVM_Chat** | 群组 | [@ASVM_B](https://t.me/ASVM_B) | ASVM 云服务器的用户交流群，可咨询产品和售后，适合其用户或潜在买家 | 451 | 8人在线 |
@@ -891,7 +892,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **探索号** | 频道 | [@seeker_rc](https://t.me/seeker_rc) | 每天推荐有趣的工具、手机和AI内容，转载V2EX等社区的自荐分享，适合爱折腾的人。 | 4,016 | 今天更新 |
 | **VPS自留地** | 频道 | [@zx_vps](https://t.me/zx_vps) | 分享 VPS 资讯和技术分析,也推送 iOS 脚本、影视应用等折腾内容。 | 619 | 今天更新 |
 | **面条实验室** | 群组 | [@miantiao_chat](https://t.me/miantiao_chat) | 面条实验室的交流群，聊技术、产品和日常，适合喜欢折腾的开发者和爱好者。 | 374 | 8人在线 |
-| **科技聚变听众群** | 群组 | [@TechFusionChat](https://t.me/TechFusionChat) | 科技播客《科技聚变》的听众群，节目播完后接着聊科技话题，适合老听众。 | 472 | 不活跃（近7天无人发言） |
 | **7iNet.Moe** | 群组 | [@seveninet](https://t.me/seveninet) | 云服务器商家 7iNet 的用户交流群，适合正在选购或使用其服务器的人 | 388 | 不活跃（近7天无人发言） |
 | ** Apple 用户社群** | 群组 | [@AppleUserGroup_tg](https://t.me/AppleUserGroup_tg) | 讨论苹果硬件软件、新闻传闻和使用问题，适合果粉交流求助。 | 1,752 | 不活跃（近7天无人发言） |
 
@@ -974,13 +974,13 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **章鱼影视** | 频道 | [@zhangyuyingshi](https://t.me/zhangyuyingshi) | 章鱼影视的更新频道，发布视频内容和软件开发动态，适合关注影视资源工具的人。 | 1,131 | 14天前更新 |
 | **BieCuiLe & 抱走漫画** | 群组 | [@biecuilechat](https://t.me/biecuilechat) | BieCuiLe 影音播放器的用户群，支持 Emby、TVBox 和多种播放内核，可交流使用和更新。 | 1,976 | 47人在线 |
 | **CoCo_emby** | 群组 | [@cocoemby](https://t.me/cocoemby) | CoCo 的 Emby 影视服交流群，附带入库通知频道和开号机器人，适合想追片的用户。 | 530 | 15人在线 |
-| **Onyra** | 群组 | [@embycat](https://t.me/embycat) | Onyra Emby 影视服交流群，提供中高码率片源、商店和求片入口，适合找片的用户。 | 7,303 | 150人在线 |
 | **KFC** | 群组 | [@embykfc](https://t.me/embykfc) | KFC Emby 影视服交流群，主打 115 高码直连、追新快，可求片和购买账号。 | 4,104 | 86人在线 |
 | **EplayerX官方交流群** | 群组 | [@eplayerxgroup](https://t.me/eplayerxgroup) | EplayerX 视频播放器官方交流群，支持多源聚合，可反馈问题和获取软件消息。 | 1.1万 | 218人在线 |
 | **略略略emby** | 频道 | [@f1xemby](https://t.me/f1xemby) | 略略略 Emby 影视服的频道，发布开号名额和使用规则，适合想蹲名额看片的人。 | 4,520 | 今天更新 |
 | **Fravo** | 群组 | [@fravoplayer](https://t.me/fravoplayer) | Fravo Windows 播放器的公测反馈群，支持 Emby 和 Jellyfin，适合想试用的人。 | 3,627 | 72人在线 |
 | **电影爱好者交流** | 群组 | [@Moviemarket_group](https://t.me/Moviemarket_group) | 电影爱好者的交流群，适合想找人聊电影、互相推荐片子的人 | 1,503 | 不活跃（近7天无人发言） |
 | **天天视频【影视资源群】** | 群组 | [@dianying520](https://t.me/dianying520) | 天天视频的影视资源群，发“搜+片名”就能找片，适合爱追剧看电影的人 | 1.3万 | 不活跃（近7天无人发言） |
+| **Onyra** | 群组 | [@embycat](https://t.me/embycat) | Onyra Emby 影视服交流群，提供中高码率片源、商店和求片入口，适合找片的用户。 | 7,303 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1455,14 +1455,13 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **如何巧妙利用 夸克浏览器™** | 群组 | [@quark_share_group](https://t.me/quark_share_group) | 夸克网盘资源分享和使用交流群，适合常用夸克找资源、存文件的人 | 1.1万 | 51人在线 |
 | **LIHAICloud** | 频道 | [@lihaicloud](https://t.me/lihaicloud) | 热门知识类自媒体视频的网盘存档，提供夸克和百度链接，适合想补看节目的人 | 3.4万 | 2天前更新 |
 | **TG全能搜群搜片资源大群** | 群组 | [@zysoso](https://t.me/zysoso) | 输入关键词就能搜群组、频道和影视资源，适合找 TG 资源的人 | 2,747 | 63人在线 |
-| **PikPak 资源分享群** | 群组 | [@pikpak_share_group](https://t.me/pikpak_share_group) | 网友投稿能用 PikPak 秒存的磁力链接，适合用 PikPak 找资源的人 | 6,236 | 34人在线 |
 | **PT风向旗** | 频道 | [@ptfxq](https://t.me/ptfxq) | 汇总各家PT站开放注册、站点动态和NAS安全消息，适合PT玩家 | 1.8万 | 6天前更新 |
+| **网盘资源交流群** | 群组 | [@yunpangroup](https://t.me/yunpangroup) | 夸克、百度、阿里等各家网盘资源的互助交流群，适合找片找资料的人 | 3.5万 | 65人在线 |
 
 <details><summary><b>展开其余 25 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
-| **网盘资源交流群** | 群组 | [@yunpangroup](https://t.me/yunpangroup) | 夸克、百度、阿里等各家网盘资源的互助交流群，适合找片找资料的人 | 3.5万 | 65人在线 |
 | **网盘资源讨论区** | 群组 | [@yunpanchat](https://t.me/yunpanchat) | 各类网盘资源的讨论和求助区，适合交流找资源和网盘用法 | 2.7万 | 57人在线 |
 | **趣搜搜🔍AI搜索@qssqss** | 群组 | [@qssqss](https://t.me/qssqss) | 发关键词就能搜群组、频道、影视和音乐的 AI 搜索群，适合找 TG 资源的人 | 2.1万 | 19人在线 |
 | **阿里云盘资源搜索** | 群组 | [@aliyunshares](https://t.me/aliyunshares) | 围绕阿里云盘资源查找与分享的群组，适合找网盘内容的用户 | 3,657 | 221人在线 |
@@ -1487,6 +1486,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **百度网盘资源分享** | 频道 | [@baidu_tv](https://t.me/baidu_tv) | 分享百度网盘影视综艺资源，带4K标注和提取码，并附阿里、夸克等其他网盘频道入口。 | 372 | 今天更新 |
 | **🎬 阿里云盘交流群 💾** | 群组 | [@yppshare](https://t.me/yppshare) | 阿里云盘用户交流群，可以聊网盘使用和资源分享，适合常用阿里云盘的人 | 1.2万 | 不活跃（近7天无人发言） |
 | **谷歌、微软云盘讨论群** | 群组 | [@google_win](https://t.me/google_win) | 交流谷歌、微软网盘使用的群，适合想了解大容量云盘的人 | 2,073 | 不活跃（近7天无人发言） |
+| **PikPak 资源分享群** | 群组 | [@pikpak_share_group](https://t.me/pikpak_share_group) | 网友投稿能用 PikPak 秒存的磁力链接，适合用 PikPak 找资源的人 | 6,236 | 不活跃（近7天无人发言） |
 
 </details>
 
