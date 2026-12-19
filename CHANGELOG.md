@@ -2,6 +2,55 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-20
+
+- 复查：1412 个
+- 新增：38 个
+  - [三嘻行動哇 Yipee!](https://alivetg.com/t/yipee88/)
+  - [柬埔寨新闻](https://alivetg.com/t/jpz565/)
+  - [Penpay曝光🎆东南亚大事记](https://alivetg.com/t/pentrx/)
+  - [🍉吃瓜搞笑猎奇新闻](https://alivetg.com/t/qiqubaikeh/)
+  - [东南亚新闻网](https://alivetg.com/t/xinwenzix/)
+  - [万事屋📮投稿](https://alivetg.com/t/wantanswerbot/)
+  - [WWPlayer](https://alivetg.com/t/wwplayer_chat/)
+  - [智能群管机器人](https://alivetg.com/t/aiqgbot_bot/)
+  - [AI图片&提示词](https://alivetg.com/t/aitiwen_bot/)
+  - [Aria HR](https://alivetg.com/t/ariawanax/)
+  - [COSV5|COSER|写真|及时发布全网流出🚀](https://alivetg.com/t/cosv5_com/)
+  - [falali交流群](https://alivetg.com/t/falalijiaoliu/)
+  - [飞机助手 • 查ID机器人 • idbot](https://alivetg.com/t/feijiid_bot/)
+  - [极速云机场](https://alivetg.com/t/jisuyun/)
+  - [折腾实验室](https://alivetg.com/t/tosslab/)
+  - [折腾实验室频道](https://alivetg.com/t/tosslabchannel/)
+  - [Shadowrocket免费VPN小火箭节点共享](https://alivetg.com/t/vpn03/)
+  - [哆啦A梦_bot](https://alivetg.com/t/vpnong_bot/)
+  - [VPS信号旗信息技术组](https://alivetg.com/t/vpsxinhaoqi/)
+  - [表情包供应社](https://alivetg.com/t/xdgd20/)
+  - [云之翼专线机场｜招代理AFF](https://alivetg.com/t/yunzhiyi/)
+  - [友善迷因群](https://alivetg.com/t/a948794879487/)
+  - [予初通知频道](https://alivetg.com/t/ahdjd75/)
+  - [热门游戏资源](https://alivetg.com/t/aipojujlb/)
+  - [边界云社区](https://alivetg.com/t/bianjieyun_chat/)
+  - [汇流直播用户群](https://alivetg.com/t/conflux_app_chat/)
+  - [缅甸妙瓦底交流群_不忘初心♨️](https://alivetg.com/t/dny855/)
+  - [404 Not Found Emby](https://alivetg.com/t/emby404/)
+  - [猫猫影视官方频道](https://alivetg.com/t/mmys6/)
+  - [MVision](https://alivetg.com/t/mvisiondesign/)
+  - [MVision MFlow](https://alivetg.com/t/mvisionttt/)
+  - [OwnEMBY高清影视 | 公告频道](https://alivetg.com/t/ownemby_info/)
+  - [树洞投稿🤖](https://alivetg.com/t/qywtgbot/)
+  - [小幻影视 | Rodel Player 讨论群/Chat](https://alivetg.com/t/rodel_player/)
+  - [全能搜书|频道](https://alivetg.com/t/soushu456/)
+  - [🍓文案小商铺](https://alivetg.com/t/wenan422/)
+  - [予初Emby](https://alivetg.com/t/yuchuembyc/)
+  - [珍珠网 官方频道 | Official Channel](https://alivetg.com/t/zhenzhu_net/)
+- 下架：5 个
+  - 文案馆投稿机器人（@jiajiawenan_bot）：链接打不开（连续两天）
+  - 假日飞行家（@holivator）：超过 30 天没有更新
+  - 𝖭𝖯𝖢-𝖢𝗅𝗈𝗎𝖽｜长期招 𝐀𝐅𝐅 𝐌𝐀𝐍（@v2ray_npc_cloud3）：名称和内容已改变：已换成QuickRouteVPN，机场推广，内容正常
+  - Win/Mac/Linux 交流群（@zhucaidan）：群里只剩 2 个号在刷广告链接（近 24 小时 56 条，82% 带链接）
+  - 柬埔寨新闻（@Jpz565）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+
 ## 2026-12-19
 
 - 复查：1372 个
