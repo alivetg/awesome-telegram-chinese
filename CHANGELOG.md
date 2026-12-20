@@ -2,6 +2,33 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-21
+
+- 复查：1445 个
+- 新增：15 个
+  - [敏迪選讀](https://alivetg.com/t/mindiworldnews/)
+  - [BTS中文交流群](https://alivetg.com/t/btsjys/)
+  - [Celestial中文粉丝群](https://alivetg.com/t/celt_game_world/)
+  - [Apex Network 客服](https://alivetg.com/t/apexkeysupport_bot/)
+  - [背包客棧](https://alivetg.com/t/backpackerscomtw/)
+  - [西港日记📔柬埔寨新闻中心](https://alivetg.com/t/dnypgg/)
+  - [douView × 银幕🐷🐷🍿](https://alivetg.com/t/douview/)
+  - [FFQ Cloud 订阅|id分享中心](https://alivetg.com/t/ffqidfx/)
+  - [私聊极速云客服](https://alivetg.com/t/jisu1888_bot/)
+  - [恒汐云 VPN 官方频道](https://alivetg.com/t/litehengxiyun/)
+  - [恒汐云 VPN 交流群](https://alivetg.com/t/litehengyunxi/)
+  - [OWN | 官方交流群](https://alivetg.com/t/ownemby/)
+  - [Penpay记账（免费使用）⭐️](https://alivetg.com/t/penpayjzybot/)
+  - [瞬搜 · 中文AI资源搜索](https://alivetg.com/t/shsouai/)
+  - [瞬搜 · 中文AI资源搜索](https://alivetg.com/t/shsouapp/)
+- 下架：6 个
+  - Roller | Agent Swarms 中文社区（@rollerrolling）：超过 30 天没有更新
+  - 鱼鱼的教诲（@yuteaching）：超过 30 天没有更新
+  - 吃瓜群众12316猎奇新闻视频（@cg12316）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 🍉 每日吃瓜【人间观察实录】（@doubannew）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚新闻|东南亚曝光|缅北悬赏吃瓜（@dny017）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 4 条）
+  - 西港日记📔柬埔寨新闻中心（@dnypgg）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-20
 
 - 复查：1412 个
