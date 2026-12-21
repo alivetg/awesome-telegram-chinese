@@ -2,6 +2,60 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-22
+
+- 复查：1454 个
+- 新增：45 个
+  - [电子书/听书/期刊杂志/课程分享](https://alivetg.com/t/sharing_books4u/)
+  - [少数人TG交流群(新)](https://alivetg.com/t/shaoshuren_new/)
+  - [搬瓦工补货推送](https://alivetg.com/t/bandwagonhostnews/)
+  - [科技爱好者周刊](https://alivetg.com/t/scitech_fans/)
+  - [PIXIV站每日 Top50搬运|动漫|ACG|二次元|每日精选图片|動漫|P站](https://alivetg.com/t/pixiv_top50/)
+  - [RNFW](https://alivetg.com/t/railnewsfw/)
+  - [python 自学交流](https://alivetg.com/t/p_y_t_h_o_n/)
+  - [Telegram 中文频道 🅥](https://alivetg.com/t/tgcn_wiki/)
+  - [京东活动撸豆撸羊毛线报](https://alivetg.com/t/jdjd007/)
+  - [网络安全笔记](https://alivetg.com/t/tsecrecord/)
+  - [Zapro · 2026](https://alivetg.com/t/zaprobest/)
+  - [好棒 🌈 羊毛超级搜](https://alivetg.com/t/dajiajia/)
+  - [kkpay💰](https://alivetg.com/t/kkpay/)
+  - [橘橘橘子汁 & 🍊](https://alivetg.com/t/microblock_pub/)
+  - [Wolley Bot](https://alivetg.com/t/wolley_bot/)
+  - [TG音乐-试听下载海量音乐群🔥🔥🔥](https://alivetg.com/t/mv520/)
+  - [生物医学科技前线](https://alivetg.com/t/sci_feed/)
+  - [ahhhhfs｜A姐分享](https://alivetg.com/t/abskoop/)
+  - [XV520免费音乐频道](https://alivetg.com/t/xv520/)
+  - [中文搜索|私密搜索|SOSO机器人-⚡️20万人群🔍](https://alivetg.com/t/sousou20w/)
+  - [M-Team](https://alivetg.com/t/m_team/)
+  - [RSS屋](https://alivetg.com/t/rsswbot/)
+  - [台灣區塊鏈遊戲社群](https://alivetg.com/t/gbgatw/)
+  - [微搜 🔍 资源搜索@weiso](https://alivetg.com/t/weiso/)
+  - [免费资源](https://alivetg.com/t/freeresource/)
+  - [网络技术文章分享 聊天](https://alivetg.com/t/xytool/)
+  - [豆包资源分享|网课资源|学习资料|考研资源|考公资源|百度网盘|阿里云盘|夸克网盘|同步更新](https://alivetg.com/t/doubaopojie/)
+  - [赚钱项目|灰产项目|骗局解析](https://alivetg.com/t/pangmenzuodao1/)
+  - [R21M Asia電影吹水站](https://alivetg.com/t/m81moviegroup/)
+  - [郑州港区聊天吹水群](https://alivetg.com/t/zzgangqu/)
+  - [全球主流新闻媒体中文速览](https://alivetg.com/t/allzhnews/)
+  - [整点土豆子🥔](https://alivetg.com/t/baran_wang/)
+  - [CMLiussss 技术干货分享](https://alivetg.com/t/cmliussss_channel/)
+  - [Delete🗑](https://alivetg.com/t/delete_tgbot/)
+  - [恒汐云｜官方客服](https://alivetg.com/t/hengxibot/)
+  - [见手青频道](https://alivetg.com/t/jsqdepindao/)
+  - [蓝点网AI验证助手](https://alivetg.com/t/landianautobanbot/)
+  - [恒汐云签到助手](https://alivetg.com/t/litehengyunxi_card_bot/)
+  - [趣味播报](https://alivetg.com/t/quweibb/)
+  - [RonanCat通知频道](https://alivetg.com/t/rc_announce/)
+  - [🌖 RonanCat交流群² [SFW]](https://alivetg.com/t/rncatcc_group/)
+  - [山海-ShanHai-Channel](https://alivetg.com/t/shanhai_1/)
+  - [山海-ShanHai-Group](https://alivetg.com/t/shanhai_2/)
+  - [双向机器人-支持克隆🤖](https://alivetg.com/t/shuangxiang_tgbot/)
+  - [少年歌行观望中](https://alivetg.com/t/sngxpost/)
+- 下架：3 个
+  - o1xhack ☁️ 远上天台（@o1xinsight）：超过 30 天没有更新
+  - 吃瓜大本营（@guabase_tg）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - Penpay曝光🎆东南亚大事记（@pentrx）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-21
 
 - 复查：1445 个
