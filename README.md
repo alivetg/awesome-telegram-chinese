@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2026-12-21）
+## 📊 最新数据（2026-12-20）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-21 实测：在 449 个公开中文 Telegram 群里，近 24 小时有人说话的占 79%，近 7 天没有任何发言的占 11%；23 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 697 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-20 实测：在 453 个公开中文 Telegram 群里，近 24 小时有人说话的占 80%，近 7 天没有任何发言的占 11%；22 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 697 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -66,7 +66,7 @@ AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-21 实测�
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-20 检测可用。
+想找什么直接搜。以下机器人 2026-12-21 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -74,7 +74,7 @@ AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-21 实测�
 | **神马搜索** | [@smss](https://t.me/smss?start=spread_7279597987) | 搜群组、频道、视频、音乐、电影、新闻 |
 | **极搜 JISO** | [@jiso](https://t.me/jiso?start=a_7279597987) | 搜群、频道、视频、音乐、电影、新闻 |
 | **超级索引** | [@CJSY](https://t.me/CJSY?start=7279597987) | 发送关键词，搜关联的群组和频道 |
-| **快搜** | [@kuai](https://t.me/kuai?start=a_3CE31UA) | 搜群组、频道、视频、音乐、电影、新闻 |
+| **快搜** | [@kuai](https://t.me/kuai?start=a_2ZEHL55) | 搜群组、频道、视频、音乐、电影、新闻 |
 | **海搜** | [@haisou](https://t.me/haisou?start=a_7279597987) | 查找公开频道和群组，输入关键词即可 |
 | **i快搜** | [@ikuaisobot](https://t.me/ikuaisobot) | 搜群、频道、视频、音乐、电影、新闻 |
 | **SE-索引秘书** | [@zh_secretary_bot](https://t.me/zh_secretary_bot) | 开源、非盈利的中文群组频道索引 |
@@ -854,7 +854,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **坐和放宽的碎碎念** | 频道 | [@SitandRelaxW](https://t.me/SitandRelaxW) | 坐和放宽的个人碎碎念频道，记录日常想法和科技圈见闻 | 838 | 2天前更新 |
 | **56IDC.Net ｜ 无聊云-公告 🎺** | 频道 | [@Post_56IDC_Net](https://t.me/Post_56IDC_Net) | 无聊云 VPS 服务商的公告频道，发库存、线路故障和维护通知，适合其用户 | 2,090 | 今天更新 |
 | **CstoneCloud 交流群** | 群组 | [@cstonecloud_chat](https://t.me/cstonecloud_chat) | CstoneCloud 云服务器的用户交流群，适合已购或想了解其服务器的人 | 986 | 22人在线 |
-| **Haruka Network 英国香港RETN线路绝赞互联中** | 群组 | [@harukacloud](https://t.me/harukacloud) | Haruka Network 英国香港线路服务器的用户群，适合关注优质线路的站长 | 1,092 | 27人在线 |
 | **SPhard交流群-不谈政治-不吵架** | 群组 | [@sphard](https://t.me/sphard) | 科技博主 SPhard 的粉丝交流群，聊数码产品和视频内容，群规禁谈政治 | 731 | 6人在线 |
 | **Liquid Dress😅** | 群组 | [@AndroidDress](https://t.me/AndroidDress) | 安卓玩家的中文闲聊群，聊玩机和日常，不谈政治、不许发广告。 | 502 | 22人在线 |
 | **[SFW/SFMC] Magisk 吹水 (unofficial)** | 群组 | [@magiskCNshare](https://t.me/magiskCNshare) | Magisk 中文玩家的交流群，讨论安卓获取 Root 和装模块的问题，只聊 Magisk 相关话题。 | 590 | 8人在线 |
@@ -936,6 +935,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **听荼蘼逼逼 ｜ 多打点🤡** | 频道 | [@tomyjan_channel](https://t.me/tomyjan_channel) | 开发者TomyJan的个人频道,聊微信更新、游戏和软件吐槽,适合关注安卓和技术动态的人。 | 3,651 | 今天更新 |
 | **三嘻行動哇 Yipee!** | 频道 | [@yipee88](https://t.me/yipee88) | 繁体中文3C科技资讯，涵盖数码产品新闻、涨价消息、限免游戏和应用推荐，适合关注台湾科技圈的人。 | 2,617 | 今天更新 |
 | **VPS信号旗信息技术组** | 群组 | [@vpsxinhaoqi](https://t.me/vpsxinhaoqi) | 专门讨论VPS和云服务的交流群，也聊互联网话题，不谈时政，适合折腾服务器的人。 | 7,872 | 88人在线 |
+| **Haruka Network 英国香港RETN线路绝赞互联中** | 群组 | [@harukacloud](https://t.me/harukacloud) | Haruka Network 英国香港线路服务器的用户群，适合关注优质线路的站长 | 1,092 | 不活跃（近7天无人发言） |
 | **7iNet.Moe** | 群组 | [@seveninet](https://t.me/seveninet) | 云服务器商家 7iNet 的用户交流群，适合正在选购或使用其服务器的人 | 388 | 不活跃（近7天无人发言） |
 | ** Apple 用户社群** | 群组 | [@AppleUserGroup_tg](https://t.me/AppleUserGroup_tg) | 讨论苹果硬件软件、新闻传闻和使用问题，适合果粉交流求助。 | 1,751 | 不活跃（近7天无人发言） |
 | **面条实验室** | 群组 | [@miantiao_chat](https://t.me/miantiao_chat) | 面条实验室的交流群，聊技术、产品和日常，适合喜欢折腾的开发者和爱好者。 | 373 | 不活跃（近7天无人发言） |
