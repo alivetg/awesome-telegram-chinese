@@ -2,6 +2,38 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-23
+
+- 复查：1496 个
+- 新增：18 个
+  - [巴哈姆特GNN🎮](https://alivetg.com/t/gamer_tw_gnn/)
+  - [財經新聞頻道](https://alivetg.com/t/tw_economic_news/)
+  - [柏立社 GloNews Room](https://alivetg.com/t/glonewsroom/)
+  - [白马日记【柬埔寨】大事件 曝料](https://alivetg.com/t/baimarj/)
+  - [[CN] Ezil.me](https://alivetg.com/t/ezil_me_cn/)
+  - [柬埔寨西港大事件](https://alivetg.com/t/ff7772/)
+  - [APTV - 技术支持](https://alivetg.com/t/aptvsupportbot/)
+  - [🔍狗哥搜索 中文TG搜索|超级搜索|中文导航群️️](https://alivetg.com/t/doogle_search/)
+  - [吃瓜段子 @FLLCG](https://alivetg.com/t/fllcg/)
+  - [黄金外汇市场观察](https://alivetg.com/t/huangjinwaihui1/)
+  - [llovely](https://alivetg.com/t/llovelyapp_bot/)
+  - [BennyThink's Blog](https://alivetg.com/t/mikuri520/)
+  - [澪 • MIO Network](https://alivetg.com/t/mio_network/)
+  - [Telegram Premium](https://alivetg.com/t/prem_user/)
+  - [600不是佬百宝箱](https://alivetg.com/t/six00notlao/)
+  - [折腾App探索｜推荐·频道](https://alivetg.com/t/tosstf/)
+  - [Zouter.io Channel](https://alivetg.com/t/zouter_channel/)
+  - [Zouter.io Chat](https://alivetg.com/t/zouter_chat/)
+- 下架：8 个
+  - ACL4SSR（@ACL4SSR）：超过 30 天没有更新
+  - Wizz Radar（@groupdigest）：超过 30 天没有更新
+  - Wizz 小时情报（@hourintel）：超过 30 天没有更新
+  - 交个朋友VPN 官方频道（@befriendsvpn）：超过 30 天没有更新
+  - 懒狗集中营-115/阿里/百度/迅雷/夸克 影视分享 阿里云盘百度网盘115网盘光鸭云盘（@vip115hot）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 永旺东南亚华人大事件新闻曝光（@aeon_ff）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 赚钱项目|灰产项目|骗局解析（@pangmenzuodao1）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 柬埔寨西港大事件（@FF7772）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+
 ## 2026-12-22
 
 - 复查：1454 个
