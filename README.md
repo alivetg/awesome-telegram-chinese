@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2026-12-23）
+## 📊 最新数据（2026-12-22）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-23 实测：在 466 个公开中文 Telegram 群里，近 24 小时有人说话的占 81%，近 7 天没有任何发言的占 13%；23 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 721 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-22 实测：在 470 个公开中文 Telegram 群里，近 24 小时有人说话的占 80%，近 7 天没有任何发言的占 13%；22 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 721 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -78,7 +78,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-22 检测可用。
+想找什么直接搜。以下机器人 2026-12-23 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -762,7 +762,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **9527.bot 机场通知频道** | 频道 | [@yong9527vpn](https://t.me/yong9527vpn) | 9527 机场的官方通知频道，发布公告、邀请奖励和套餐活动，适合该机场用户关注。 | 526 | 17天前更新 |
 | **Apex五毛云** | 群组 | [@apexkey_proxy](https://t.me/apexkey_proxy) | Apex 五毛云机场的用户群，提供包年流量套餐和邀请返利，使用问题可看官网知识库。 | 1,310 | 42人在线 |
 | **Apexkey Proxy** | 频道 | [@apexkeystore](https://t.me/apexkeystore) | Apexkey 机场的官方频道，发布节点上新、家庭宽带线路、维护通知和套餐优惠。 | 465 | 今天更新 |
-| **Yunoc VPN官方群组** | 群组 | [@tovpn](https://t.me/tovpn) | Yunoc VPN 官方群，提供官网、优惠码和客服入口，适合该服务的用户。 | 7,615 | 133人在线 |
 | **Bronya聊天群（鸭子窝）** | 群组 | [@bronya_02](https://t.me/bronya_02) | 面向机场主和用户的聊天群，设有投稿机器人和关联频道，适合关注机场动态的人。 | 3,823 | 36人在线 |
 | **ClashMi** | 群组 | [@clashmiapp](https://t.me/clashmiapp) | ClashMi 客户端的用户群，提供用户手册、下载和问题反馈入口，适合 iOS、安卓用户。 | 1.4万 | 307人在线 |
 | **狗云~测速开放中** | 群组 | [@dogssr_chat](https://t.me/dogssr_chat) | 狗云机场的用户群，开放测速并提供官网和客服入口，适合该机场的用户和想试用的人。 | 947 | 18人在线 |
@@ -830,6 +829,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **机场交流群 ｜ 吃瓜群众** | 群组 | [@jichang_user](https://t.me/jichang_user) | 机场用户闲聊吃瓜的群，适合想打听各家机场口碑的人 | 2.6万 | 不活跃（近7天无人发言） |
 | **小牛VPN官方群—Official** | 群组 | [@aoxvpnofficial](https://t.me/aoxvpnofficial) | 小牛VPN官方交流群，可获取官方消息、反馈问题，适合小牛VPN用户。 | 6,568 | 不活跃（近7天无人发言） |
 | **闪电猫交流群** | 群组 | [@acemao888](https://t.me/acemao888) | 闪电猫加速服务的用户交流群，可以问使用问题和交流配置。 | 430 | 不活跃（近7天无人发言） |
+| **Yunoc VPN官方群组** | 群组 | [@tovpn](https://t.me/tovpn) | Yunoc VPN 官方群，提供官网、优惠码和客服入口，适合该服务的用户。 | 7,615 | 不活跃（近7天无人发言） |
 | **交个朋友VPN 官方群** | 群组 | [@befriendsgroup](https://t.me/befriendsgroup) | 交个朋友VPN 的官方用户群，用户可在这里交流使用问题，适合该机场的用户。 | 1,804 | 不活跃（近7天无人发言） |
 
 </details>
@@ -1449,10 +1449,10 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **BTS中文交流群** | 群组 | [@btsjys](https://t.me/btsjys) | 新区块联盟旗下的中文币圈交流群，适合关注加密货币行情和项目的玩家。 | 3,988 | 6人在线 |
 | **Celestial中文粉丝群** | 群组 | [@celt_game_world](https://t.me/celt_game_world) | 区块链太空星战游戏Celestial的中文粉丝群，非官方，适合关注链游和NFT的玩家。 | 3,409 | 9人在线 |
 | **台灣區塊鏈遊戲社群** | 群组 | [@GBGATW](https://t.me/GBGATW) | 台湾区块链游戏社群，适合关注链游开发与行业合作的人。 | 1,761 | 3人在线 |
-| **[CN] Ezil.me** | 群组 | [@ezil_me_cn](https://t.me/ezil_me_cn) | Ezil矿池中文群，说明ETC、ETHW、ZIL等币种的矿池接入流程，适合挖矿矿工查阅和交流 | 1,969 | 8人在线 |
 | **加密货币爱好者** | 群组 | [@twittercryptofans](https://t.me/twittercryptofans) | 主张长线价值投资、不碰合约的加密货币讨论群，适合稳健型持币者 | 1,192 | 不活跃（近7天无人发言） |
 | **加密货币与区块链讨论群** | 群组 | [@onBlockchain](https://t.me/onBlockchain) | 加密货币与区块链话题的交流群，适合想和币圈同好讨论行情项目的人 | 2,678 | 不活跃（近7天无人发言） |
 | **PEPE BOOST Solana工具箱🧰** | 群组 | [@pepeboost168](https://t.me/pepeboost168) | Solana 打新交流群，可查合约、讨论新币，配套交易机器人，适合链上短线玩家 | 9,904 | 不活跃（近7天无人发言） |
+| **[CN] Ezil.me** | 群组 | [@ezil_me_cn](https://t.me/ezil_me_cn) | Ezil矿池中文群，说明ETC、ETHW、ZIL等币种的矿池接入流程，适合挖矿矿工查阅和交流 | 1,969 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1602,6 +1602,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **独角Next <Dujiao-Next>** | 频道 | [@dujiaoshuka](https://t.me/dujiaoshuka) | 开源发卡系统独角Next的更新日志与漏洞通知，适合自建站长 | 1.4万 | 5天前更新 |
 | **iGitHub** | 频道 | [@igithub](https://t.me/igithub) | 推荐实用的GitHub开源项目和插件，适合开发者和爱折腾的人 | 7,381 | 5天前更新 |
 | **K4YT3X's Channel** | 频道 | [@k3yt4x](https://t.me/k3yt4x) | 开发者 K4YT3X 的个人频道，聊服务器运维、加密配置和技术见闻。 | 2,514 | 昨天更新 |
+| **Kubernetes CN** | 群组 | [@kubernetes_cn](https://t.me/kubernetes_cn) | Kubernetes 中文技术交流群，适合运维和开发讨论落地实践。 | 1,520 | 9人在线 |
 | **NixOS 中文** | 群组 | [@nixos_zhcn](https://t.me/nixos_zhcn) | NixOS 中文交流群，讨论这个声明式 Linux 发行版的配置与使用，入群先看置顶须知。 | 1,886 | 51人在线 |
 | **希特乐乐** | 频道 | [@nyarimew](https://t.me/nyarimew) | 个人频道，分享网络技术、编程与 AI 开发的见解和翻译文档，也夹杂日常吐槽。 | 6,173 | 今天更新 |
 | **V2EX 最热主题** | 频道 | [@v2ex_hot](https://t.me/v2ex_hot) | 推送 V2EX 社区最热主题和每日热帖汇总，适合关注开发者圈动态的人。 | 5,837 | 今天更新 |
@@ -1621,7 +1622,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **骇客邦** | 群组 | [@hihackers](https://t.me/hihackers) | 崇尚分享与钻研的黑客文化交流群，适合喜欢技术折腾和解决问题的人 | 460 | 不活跃（近7天无人发言） |
 | **SaltyLeo的博客讨论组！** | 群组 | [@SaltyLeo_blog](https://t.me/SaltyLeo_blog) | 技术博客 SaltyLeo 的讨论群，可以交流和学习各类技术问题 | 3,802 | 不活跃（近7天无人发言） |
 | **Leetcode刷题** | 群组 | [@leetcode_discuss](https://t.me/leetcode_discuss) | LeetCode 刷题交流群，讨论算法题解法和面试准备，适合刷题求职的程序员 | 420 | 不活跃（近7天无人发言） |
-| **Kubernetes CN** | 群组 | [@kubernetes_cn](https://t.me/kubernetes_cn) | Kubernetes 中文技术交流群，适合运维和开发讨论落地实践。 | 1,520 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1714,7 +1714,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Alex 投资备忘** | 频道 | [@alex_xu_investment](https://t.me/alex_xu_investment) | 分享美股、加密资产和AI产业链的投资思考与每日简报 | 6,535 | 20天前更新 |
 | **台股上市上櫃處置股通知頻道** | 频道 | [@tw_stock_punish](https://t.me/tw_stock_punish) | 每晚更新台股上市上柜处置股信息，适合做台股的投资者 | 630 | 今天更新 |
 | **非凡新聞-台股即時動態** | 频道 | [@ustv_stock](https://t.me/ustv_stock) | 非凡新闻的台股即时消息，适合盘中跟踪个股和产业动向 | 5,344 | 今天更新 |
-| **财经慢报 读者群** | 群组 | [@financial_express_chat](https://t.me/financial_express_chat) | 财经慢报的读者讨论群，聊黄金、原油、外汇和股市消息 | 616 | 9人在线 |
 | **华尔街日报 股票财经新闻** | 频道 | [@hejrb233](https://t.me/hejrb233) | 推送华尔街日报中文财经报道，适合关注股市和全球经济的人 | 1.1万 | 今天更新 |
 | **A股票交流 炒股市论坛** | 群组 | [@hejzl](https://t.me/hejzl) | 专聊A股行情的股民交流群，禁止无关广告和政治话题 | 1.1万 | 15人在线 |
 | **金十数据** | 频道 | [@jin10data](https://t.me/jin10data) | 实时推送全球财经、能源和政策快讯，适合关注市场的投资者 | 1.2万 | 今天更新 |
@@ -1728,6 +1727,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **智能講股💸SIForex EA** | 频道 | [@siforex](https://t.me/siforex) | 推送比特币、黄金等期货的趋势突破提示，适合想看外汇和期货信号的人。 | 1,432 | 今天更新 |
 | **財經新聞頻道** | 频道 | [@tw_economic_news](https://t.me/tw_economic_news) | 定时转载经济日报等台湾财经新闻，包含产业热点和市场焦点，适合关注台股与产业动向的人 | 1,514 | 今天更新 |
 | **黄金外汇市场观察** | 频道 | [@huangjinwaihui1](https://t.me/huangjinwaihui1) | 每天两次更新黄金和主要外汇对的盘面推演，给出关键价位和仓位纪律，适合短线看盘的交易者 | 792 | 今天更新 |
+| **财经慢报 读者群** | 群组 | [@financial_express_chat](https://t.me/financial_express_chat) | 财经慢报的读者讨论群，聊黄金、原油、外汇和股市消息 | 616 | 不活跃（近7天无人发言） |
 
 </details>
 
