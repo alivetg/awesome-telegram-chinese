@@ -2,6 +2,36 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-24
+
+- 复查：1506 个
+- 新增：22 个
+  - [WeatherSafe 天氣倍安心](https://alivetg.com/t/weathersafe/)
+  - [东南亚华人新闻社](https://alivetg.com/t/hqdsj/)
+  - [羊毛捡漏中心](https://alivetg.com/t/supershop66/)
+  - [暴雪电影制片厂](https://alivetg.com/t/blizzardnewscn/)
+  - [LoveIdol - 版聊/吐槽/发布](https://alivetg.com/t/loveidol/)
+  - [我看你忽悠菜市场吃枣药丸](https://alivetg.com/t/mihoyoshit/)
+  - [新鮮事](https://alivetg.com/t/xinxianshi/)
+  - [柬埔寨｜全民揭光社](https://alivetg.com/t/dnybaoguangg/)
+  - [易搜AI搜索](https://alivetg.com/t/ezsou_bot/)
+  - [海搜大世界](https://alivetg.com/t/haisou2/)
+  - [臻影Ultra hd movie server](https://alivetg.com/t/kingemby/)
+  - [莫妮卡·云加速](https://alivetg.com/t/mnkcloud/)
+  - [Murss频道](https://alivetg.com/t/mursspd/)
+  - [Murss群组|诚招Aff](https://alivetg.com/t/murssqz/)
+  - [怎么个事](https://alivetg.com/t/nzmgs/)
+  - [敏感经济信息分享](https://alivetg.com/t/pelosi3/)
+  - [❖ NIVA Network](https://alivetg.com/t/shioloom/)
+  - [缅甸妙瓦底二手发布员](https://alivetg.com/t/sidayuanqu_bot/)
+  - [Stymei全网综合分享](https://alivetg.com/t/stymei1/)
+  - [光影Ultra hd movie server](https://alivetg.com/t/suishipaolu1/)
+  - [随意【不担保 不借钱 资金往来语音确认】](https://alivetg.com/t/suiyi001/)
+  - [一卷如故-tg群](https://alivetg.com/t/yjrgtg/)
+- 下架：2 个
+  - Noctra反馈交流群（@monoaudio522）：超过 30 天没有更新
+  - 东南亚/国际新闻|柬埔寨曝光吃瓜（@guojixinw56）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-23
 
 - 复查：1496 个
