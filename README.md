@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2026-12-22）
+## 📊 最新数据（2026-12-23）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-22 实测：在 470 个公开中文 Telegram 群里，近 24 小时有人说话的占 80%，近 7 天没有任何发言的占 13%；22 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 721 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-23 实测：在 470 个公开中文 Telegram 群里，近 24 小时有人说话的占 80%，近 7 天没有任何发言的占 13%；21 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 721 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -50,6 +50,8 @@ AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-22 实测�
 ```bash
 claude mcp add --transport http alivetg https://alivetg.com/mcp
 ```
+
+[![AliveTG MCP connector](https://glama.ai/mcp/connectors/com.alivetg/telegram/badges/score.svg)](https://glama.ai/mcp/connectors/com.alivetg/telegram)
 
 功能：按关键词找群组/频道/机器人、查某个群还能不能用、看活跃榜和新收录、看分类。各工具的添加方法见 [在 AI 里使用](https://alivetg.com/ai/)。
 
