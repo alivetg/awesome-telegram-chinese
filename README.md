@@ -1604,7 +1604,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **独角Next <Dujiao-Next>** | 频道 | [@dujiaoshuka](https://t.me/dujiaoshuka) | 开源发卡系统独角Next的更新日志与漏洞通知，适合自建站长 | 1.4万 | 5天前更新 |
 | **iGitHub** | 频道 | [@igithub](https://t.me/igithub) | 推荐实用的GitHub开源项目和插件，适合开发者和爱折腾的人 | 7,381 | 5天前更新 |
 | **K4YT3X's Channel** | 频道 | [@k3yt4x](https://t.me/k3yt4x) | 开发者 K4YT3X 的个人频道，聊服务器运维、加密配置和技术见闻。 | 2,514 | 昨天更新 |
-| **Kubernetes CN** | 群组 | [@kubernetes_cn](https://t.me/kubernetes_cn) | Kubernetes 中文技术交流群，适合运维和开发讨论落地实践。 | 1,520 | 9人在线 |
 | **NixOS 中文** | 群组 | [@nixos_zhcn](https://t.me/nixos_zhcn) | NixOS 中文交流群，讨论这个声明式 Linux 发行版的配置与使用，入群先看置顶须知。 | 1,886 | 51人在线 |
 | **希特乐乐** | 频道 | [@nyarimew](https://t.me/nyarimew) | 个人频道，分享网络技术、编程与 AI 开发的见解和翻译文档，也夹杂日常吐槽。 | 6,173 | 今天更新 |
 | **V2EX 最热主题** | 频道 | [@v2ex_hot](https://t.me/v2ex_hot) | 推送 V2EX 社区最热主题和每日热帖汇总，适合关注开发者圈动态的人。 | 5,837 | 今天更新 |
@@ -1624,6 +1623,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **骇客邦** | 群组 | [@hihackers](https://t.me/hihackers) | 崇尚分享与钻研的黑客文化交流群，适合喜欢技术折腾和解决问题的人 | 460 | 不活跃（近7天无人发言） |
 | **SaltyLeo的博客讨论组！** | 群组 | [@SaltyLeo_blog](https://t.me/SaltyLeo_blog) | 技术博客 SaltyLeo 的讨论群，可以交流和学习各类技术问题 | 3,802 | 不活跃（近7天无人发言） |
 | **Leetcode刷题** | 群组 | [@leetcode_discuss](https://t.me/leetcode_discuss) | LeetCode 刷题交流群，讨论算法题解法和面试准备，适合刷题求职的程序员 | 420 | 不活跃（近7天无人发言） |
+| **Kubernetes CN** | 群组 | [@kubernetes_cn](https://t.me/kubernetes_cn) | Kubernetes 中文技术交流群，适合运维和开发讨论落地实践。 | 1,520 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1921,7 +1921,7 @@ TG 活群导航、AliveTG、Telegram 群组、Telegram 频道、电报群、电�
 连续两天打不开、频道一个月不更新、群里连续 3 周没人发言、群里只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的，会自动下架。
 
 **怎么提交我的群或频道？**  
-按 [提交说明](https://alivetg.com/contact/#submit) 在 Telegram 发给我们链接和一句介绍，下次每日检测通过后自动上架。
+先订阅官方频道 [@alivetg_cn](https://t.me/alivetg_cn)，再私聊机器人 [@alivetg_post_bot](https://t.me/alivetg_post_bot) 发链接。7 天内每天检查，达标自动上架；新开的群和频道先进 [新人推荐](https://alivetg.com/new/) 展示 30 天。详见 [提交说明](https://alivetg.com/contact/#submit)。
 
 ## 关于检测
 
@@ -1936,7 +1936,7 @@ TG 活群导航、AliveTG、Telegram 群组、Telegram 频道、电报群、电�
 
 ## 提交收录
 
-免费提交你的群组、频道或机器人：[打开提交说明](https://alivetg.com/contact/#submit)，按说明在 Telegram 发给我们，下次每日检测通过后自动上架。
+免费提交你的群组、频道或机器人：先订阅官方频道 [@alivetg_cn](https://t.me/alivetg_cn)，再私聊 [@alivetg_post_bot](https://t.me/alivetg_post_bot) 发链接。7 天内每天检查，频道近 7 天发够 3 条且分布在 3 天、群有 3 个以上的人说话就自动上架；新开的先进 [新人推荐](https://alivetg.com/new/) 展示 30 天。[完整说明](https://alivetg.com/contact/#submit)
 
 ## 推广投放
 
