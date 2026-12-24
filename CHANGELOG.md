@@ -2,6 +2,46 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-25
+
+- 复查：1526 个
+- 新增：23 个
+  - [公益破解直装和平精英PUBG三角洲王者荣耀萤火突击香肠派对](https://alivetg.com/t/hhdhhbdv7/)
+  - [东南亚曝光台「悬赏」](https://alivetg.com/t/dnybgt/)
+  - [柬埔寨/木牌头条](https://alivetg.com/t/dny_dsj/)
+  - [柬埔寨大事件（东南亚曝光）](https://alivetg.com/t/dnywww/)
+  - [头像素材文案](https://alivetg.com/t/dnyxw900/)
+  - [魅力东南亚🌇新闻🌃曝光](https://alivetg.com/t/pp666s/)
+  - [安心加速器官方交流群](https://alivetg.com/t/anxinjsq/)
+  - [安心加速器反馈群新](https://alivetg.com/t/anxjsqxin/)
+  - [安心加速器-免费VPN-免费加速器-免费代理](https://alivetg.com/t/axjsq/)
+  - [菠萝包刺猬猫轻小说交流](https://alivetg.com/t/boluobaohezuqun/)
+  - [电报搜索（电搜）DianSou](https://alivetg.com/t/diansou_bot/)
+  - [EmbyPlus 纸片人公告](https://alivetg.com/t/embypluschannel/)
+  - [列车广播站](https://alivetg.com/t/gingaresshabroadcast/)
+  - [临境 Liminal](https://alivetg.com/t/liminal_emby/)
+  - [临境 Liminal Emby 通知频道](https://alivetg.com/t/liminalchannel/)
+  - [临境 Liminal ONE 通知频道](https://alivetg.com/t/liminalone_emby/)
+  - [临境 Liminal ONE](https://alivetg.com/t/liminaloneemby/)
+  - [享境 Luxrealm Emby 官方频道](https://alivetg.com/t/luxrealm_channel/)
+  - [享境 Luxrealm](https://alivetg.com/t/luxrealm_group/)
+  - [𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖’𝙨 𝘾𝙝𝙖𝙣𝙣𝙚𝙡](https://alivetg.com/t/makkapakkaovo/)
+  - [Midjourney 优秀作品分享](https://alivetg.com/t/midjourney_show/)
+  - [Pure x Rex](https://alivetg.com/t/purexrex/)
+  - [Rex 官方频道](https://alivetg.com/t/rexnowplayer/)
+- 下架：11 个
+  - TikTokModCloud 🌤️（@TikTokModCloud）：超过 30 天没有更新
+  - 元吉music🎵吧（@yuanjibot）：链接打不开（连续两天）
+  - 闪连VPN加速器｜高速节点（@shanlianvpn）：超过 30 天没有更新
+  - 东南亚频道（资源共享）（@dnypindao）：超过 30 天没有更新
+  - ONO CI Builds（@ono_ci）：超过 30 天没有更新
+  - QAuxiliary（@qauxiliary）：超过 30 天没有更新
+  - 好棒 🌈 羊毛超级搜（@dajiajia）：群里只剩 1 个号在刷广告链接（近 24 小时 100 条，77% 带链接）
+  - 柬埔寨华人贴吧（@jshahahahjs）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 趣味播报（@quweibb）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 头像素材文案（@dnyxw900）：最近内容涉及赌博、色情或诈骗（近 7 条帖子中 5 条）
+  - 魅力东南亚🌇新闻🌃曝光（@pp666s）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+
 ## 2026-12-24
 
 - 复查：1506 个
