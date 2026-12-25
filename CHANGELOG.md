@@ -2,6 +2,42 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-26
+
+- 复查：1538 个
+- 新增：19 个
+  - [Project 25](https://alivetg.com/t/qna25/)
+  - [老葉的科普天地](https://alivetg.com/t/yehpopsci/)
+  - [宏安资源共享群](https://alivetg.com/t/southeastasian1688/)
+  - [Aptos官方中文社区](https://alivetg.com/t/aptos_cn_official/)
+  - [Polygon官方中文社群](https://alivetg.com/t/maticnetwork_china/)
+  - [TiFi Token 中文社区](https://alivetg.com/t/tifi_token_cn/)
+  - [中英文舞曲DJ 音乐DJ DJ舞曲](https://alivetg.com/t/yinledjdj68/)
+  - [AI卜卦](https://alivetg.com/t/ai_gua_bot/)
+  - [爱游戏分享社](https://alivetg.com/t/aiyouxigongyifuzhu/)
+  - [柬埔寨安全信息@axiaa](https://alivetg.com/t/axiaa/)
+  - [BDL Emby](https://alivetg.com/t/bdl_emby_group/)
+  - [观水谭 A股市日记 🅥](https://alivetg.com/t/guanshuitan/)
+  - [小帽帝国EPO](https://alivetg.com/t/hsumjrqppke5mwu9/)
+  - [Nebula-Media（星云）](https://alivetg.com/t/nebula_media/)
+  - [NextSee Chat](https://alivetg.com/t/nextseechat/)
+  - [星星的 Emby & 机场指南](https://alivetg.com/t/starsnavigation/)
+  - [瞬影EMBY交流群](https://alivetg.com/t/syemby/)
+  - [733 Tech Tips (Public)](https://alivetg.com/t/tech_tips_733/)
+  - [AI工具情报局](https://alivetg.com/t/aitoolsqingbao/)
+- 下架：11 个
+  - 可爱小狗（@keaixiaogou）：名称和内容已改变：由可爱小狗改为萌物基地，范围扩至宠物，内容仍正常
+  - Telegram官方社区（@teierjam）：群里连续 3 周以上没人发言（最后一条发言 2026-12-02）
+  - 🍉奶昔的233号永动机🍉（@nexitallyusers）：群里连续 3 周以上没人发言（最后一条发言 2025-06-14）
+  - Freetrial.store（@FreetrialStore）：群里连续 3 周以上没人发言（最后一条发言 2024-12-22）
+  - Tg攝影社群（@photographyintelegram）：群里连续 3 周以上没人发言（最后一条发言 2026-09-14）
+  - 谷歌、微软云盘讨论群（@google_win）：群里连续 3 周以上没人发言（最后一条发言 2025-10-24）
+  - CubeCloud（@CubeCloud）：群里连续 3 周以上没人发言（最后一条发言 2026-02-26）
+  - 加密货币爱好者（@twittercryptofans）：群里连续 3 周以上没人发言（最后一条发言 2023-03-15）
+  - 博物志听众群（@museelogue）：群里连续 3 周以上没人发言（最后一条发言 2026-11-22）
+  - Pepi（原ShadowRay）（@ShadowRay）：群里连续 3 周以上没人发言（最后一条发言 2023-08-01）
+  - 利器 👨🏻‍💻👩‍💻 🧤（@fun_makers）：群里连续 3 周以上没人发言
+
 ## 2026-12-25
 
 - 复查：1526 个
