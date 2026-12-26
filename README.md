@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2026-12-26）
+## 📊 最新数据（2026-12-25）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-26 实测：在 468 个公开中文 Telegram 群里，近 24 小时有人说话的占 82%，近 7 天没有任何发言的占 10%；26 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 748 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-25 实测：在 477 个公开中文 Telegram 群里，近 24 小时有人说话的占 81%，近 7 天没有任何发言的占 10%；26 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 748 个中文频道中，83% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -80,7 +80,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-25 检测可用。
+想找什么直接搜。以下机器人 2026-12-26 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -1478,11 +1478,11 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Celestial中文粉丝群** | 群组 | [@celt_game_world](https://t.me/celt_game_world) | 区块链太空星战游戏Celestial的中文粉丝群，非官方，适合关注链游和NFT的玩家。 | 3,420 | 7人在线 |
 | **台灣區塊鏈遊戲社群** | 群组 | [@GBGATW](https://t.me/GBGATW) | 台湾区块链游戏社群，适合关注链游开发与行业合作的人。 | 1,743 | 3人在线 |
 | **Aptos官方中文社区** | 群组 | [@aptos_cn_official](https://t.me/aptos_cn_official) | Aptos公链的官方中文社区，可了解项目动态、生态进展并与中文用户交流。 | 1.1万 | 146人在线 |
-| **Polygon官方中文社群** | 群组 | [@maticnetwork_china](https://t.me/maticnetwork_china) | Polygon（Matic）官方中文社群，围绕以太坊扩容与生态项目交流，适合关注该链的用户。 | 3,262 | 28人在线 |
 | **TiFi Token 中文社区** | 群组 | [@tifi_token_cn](https://t.me/tifi_token_cn) | TiFi Token项目的中文社区，提供合约地址和官方渠道，适合想了解该代币的用户。 | 5,607 | 10人在线 |
 | **加密货币与区块链讨论群** | 群组 | [@onBlockchain](https://t.me/onBlockchain) | 加密货币与区块链话题的交流群，适合想和币圈同好讨论行情项目的人 | 2,683 | 不活跃（近7天无人发言） |
 | **PEPE BOOST Solana工具箱🧰** | 群组 | [@pepeboost168](https://t.me/pepeboost168) | Solana 打新交流群，可查合约、讨论新币，配套交易机器人，适合链上短线玩家 | 9,883 | 不活跃（近7天无人发言） |
 | **[CN] Ezil.me** | 群组 | [@ezil_me_cn](https://t.me/ezil_me_cn) | Ezil矿池中文群，说明ETC、ETHW、ZIL等币种的矿池接入流程，适合挖矿矿工查阅和交流 | 1,948 | 不活跃（近7天无人发言） |
+| **Polygon官方中文社群** | 群组 | [@maticnetwork_china](https://t.me/maticnetwork_china) | Polygon（Matic）官方中文社群，围绕以太坊扩容与生态项目交流，适合关注该链的用户。 | 3,262 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1846,7 +1846,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **InfiCheesy「交流群」** | 群组 | [@inficheesychat](https://t.me/inficheesychat) | 無限芝士的公开交流群，可讨论各类资源和技术问题，禁聊时政 | 2.3万 | 49人在线 |
 | **kMBRjund/0 🧊** | 频道 | [@mbrjundaily](https://t.me/mbrjundaily) | 个人日常频道，杂谈、转载和提醒都有，偶有少量擦边内容。 | 2,093 | 5天前更新 |
 | **喵子科学站-吹水群** | 群组 | [@mzkxzchat](https://t.me/mzkxzchat) | 喵子科学站的吹水闲聊群，除过度的国内政治话题外，聊天内容比较随意。 | 2,402 | 4人在线 |
-| **乙烷日报读者群** | 群组 | [@overdailychat](https://t.me/overdailychat) | 乙烷日报读者的交流群，读者可以在这里聊日报内容和日常话题。 | 1,477 | 14人在线 |
 | **水窝🎈** | 频道 | [@waterchisato](https://t.me/waterchisato) | 个人随笔频道，分享日常想法和零散转载，偶有Telegram使用说明，内容偏杂。 | 419 | 今天更新 |
 | **玄学修行丨高维对话丨指导灵** | 群组 | [@weiwo999](https://t.me/weiwo999) | 玄学修行主题群，聊占问、解梦、法事和人生困惑，需先关注配套频道才能发言。 | 3,636 | 52人在线 |
 | **AI爱好者中文社区（二群）** | 群组 | [@wen_xiaoshuo_love](https://t.me/wen_xiaoshuo_love) | AI爱好者的中文聊天社区二群，适合玩AI角色对话、交流使用心得的用户。 | 7.7万 | 1312人在线 |
@@ -1863,6 +1862,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **TG 简中交流（水）群** | 群组 | [@cnpub](https://t.me/cnpub) | TG简体中文社区的非官方水群，可聊Telegram使用和日常话题 | 8,158 | 不活跃（近7天无人发言） |
 | **自由人權研究** | 群组 | [@hefaxing](https://t.me/hefaxing) | 讨论个人自由与权利理论的思想交流群，适合爱好政治哲学的读者 | 1,295 | 不活跃（近7天无人发言） |
 | **群組導航 - 分享/推廣** | 群组 | [@navi_group_share](https://t.me/navi_group_share) | 繁体中文的群组频道推广交流群，优质内容会被收录到导航站，适合想推广群组的人。 | 7,769 | 不活跃（近7天无人发言） |
+| **乙烷日报读者群** | 群组 | [@overdailychat](https://t.me/overdailychat) | 乙烷日报读者的交流群，读者可以在这里聊日报内容和日常话题。 | 1,477 | 不活跃（近7天无人发言） |
 
 </details>
 
