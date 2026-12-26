@@ -460,6 +460,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Hello GPT 智能翻译 销冠必备 Hello_Gpt168 Hello_GPT Hello_GPT88** | 频道 | [@hello_gpt852](https://t.me/hello_gpt852) | Hello GPT 智能翻译软件的官方频道，发布版本更新，可用于聊天软件的实时翻译，适合外贸跨境从业者。 | 6.8万 | 昨天更新 |
 | **小声逼逼** | 频道 | [@me888888888888](https://t.me/me888888888888) | 分享 Apple TV、iOS、Mac 上好用的软件与 Emby 影音玩法，夹带抽奖和数码资讯，适合苹果用户。 | 5.7万 | 今天更新 |
 | **资源分享:软件｜网站｜开源** | 频道 | [@txwl666](https://t.me/txwl666) | 分享实用软件、本地小工具、在线网站和开源项目，适合想找效率工具的用户。 | 5.2万 | 今天更新 |
+| **瞎搜** | 机器人 | [@xiasousouBot](https://t.me/xiasousouBot) | 免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索。落地页 https://xiasousou.pages.dev/ | - | - |
 | **Appinn Feed｜小众软件** | 频道 | [@appinnfeed](https://t.me/appinnfeed) | 小众软件网站的更新推送，介绍实用小工具和软件资讯，适合爱发掘新软件的人 | 3.7万 | 今天更新 |
 
 <details><summary><b>展开其余 185 个</b></summary>
