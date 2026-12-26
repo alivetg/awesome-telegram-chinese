@@ -2,6 +2,84 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-27
+
+- 复查：1546 个
+- 新增：57 个
+  - [AOSC 社区频道](https://alivetg.com/t/aosc_main/)
+  - [Mac电脑用户群](https://alivetg.com/t/mac_osx/)
+  - [甲骨文云非官方讨论群Oracle Cloud Group](https://alivetg.com/t/oracle_cloud_free/)
+  - [东南亚大事件曝光（吃瓜）](https://alivetg.com/t/dny9888/)
+  - [deb+dylib插件收集](https://alivetg.com/t/deb_dylib/)
+  - [越狱插件仓库](https://alivetg.com/t/jailbreakdepot/)
+  - [wordpress网站搭建](https://alivetg.com/t/wordpress21/)
+  - [缅甸缅北东南亚新闻曝光](https://alivetg.com/t/anweitt/)
+  - [亚太新闻|Yataixinwen](https://alivetg.com/t/baoliaofj/)
+  - [泰国新闻大事件](https://alivetg.com/t/bg_1133/)
+  - [柬埔寨大事件 @blj77](https://alivetg.com/t/blj77/)
+  - [大事件新闻爆料](https://alivetg.com/t/dddyyy3332/)
+  - [柬埔寨新闻大事件](https://alivetg.com/t/dny19131/)
+  - [[每日快报]华人新闻](https://alivetg.com/t/dnyxw189/)
+  - [菲律宾大事件](https://alivetg.com/t/dnyzw188/)
+  - [迪拜新闻🇦🇪](https://alivetg.com/t/dnyzx190/)
+  - [骗子曝光](https://alivetg.com/t/dnyzx191/)
+  - [泰国新闻](https://alivetg.com/t/dnyzx192/)
+  - [亚太缅甸新闻](https://alivetg.com/t/dnyzx88/)
+  - [杂物间的一处角落](https://alivetg.com/t/dreamcanovo/)
+  - [缅甸缅北东南亚新闻曝光](https://alivetg.com/t/facai16161616/)
+  - [泰国缅甸迪拜华人曝光](https://alivetg.com/t/facail16888889/)
+  - [菲龙网头条新闻资讯](https://alivetg.com/t/flwph66/)
+  - [菲龙网海外华人新闻资讯](https://alivetg.com/t/flwph99/)
+  - [观水谭 美股市日记](https://alivetg.com/t/guanshuitan20/)
+  - [柬埔寨头条·新闻媒体曝光](https://alivetg.com/t/hjklnf778/)
+  - [泰国-马来西亚-新闻曝光](https://alivetg.com/t/hongyunlin1/)
+  - [🐾东萝东萝教教教🐾](https://alivetg.com/t/loli_file/)
+  - [梦幻西游手游私服](https://alivetg.com/t/mhxy99/)
+  - [梦幻西游手游《久伴西游》全球大服](https://alivetg.com/t/mhxymj/)
+  - [泰国越南马来西亚新闻曝光](https://alivetg.com/t/mlxy1218/)
+  - [墨音-MoYin通知频道](https://alivetg.com/t/moyincc/)
+  - [墨音](https://alivetg.com/t/moyinclub/)
+  - [皮皮虾内涵段子](https://alivetg.com/t/neihanduanziq/)
+  - [Panda CINE ♡ 豆瓣2026](https://alivetg.com/t/pandacine_chat/)
+  - [免费教程下载-网盘资源-VIP付费网课|影视音乐](https://alivetg.com/t/qianxingba1/)
+  - [影视动漫分享|SeedHub|夸克|网盘|🧲](https://alivetg.com/t/seedhub_pro/)
+  - [缅北大事件曝光](https://alivetg.com/t/shenqing882/)
+  - [头像文案语录馆](https://alivetg.com/t/touxiangtg/)
+  - [柬埔寨大事件曝光『西港黑料』](https://alivetg.com/t/ukevjiv6/)
+  - [网红抖音主播](https://alivetg.com/t/wanghong12341/)
+  - [东南亚前线大事件曝光-头条新闻](https://alivetg.com/t/wx_533/)
+  - [东南亚-缅甸新闻「今日头条」](https://alivetg.com/t/xiangshang5562/)
+  - [柬埔寨新闻《柬埔寨曝光》](https://alivetg.com/t/xinwenbg3/)
+  - [东南亚大事件曝光](https://alivetg.com/t/xinwenzixun888/)
+  - [东南亚华人曝光](https://alivetg.com/t/xw_339/)
+  - [叶子影视emby-有声书-音乐频道](https://alivetg.com/t/yezi_emby/)
+  - [柬埔寨大事件曝光(西港吃瓜日记)](https://alivetg.com/t/yichuan61/)
+  - [吃瓜群众请就位](https://alivetg.com/t/yichuan62/)
+  - [吃瓜猎奇大事件丨热点新闻](https://alivetg.com/t/yichuan63/)
+  - [东南亚华人吃瓜曝光新闻](https://alivetg.com/t/yichuan64/)
+  - [泰国新闻曝光](https://alivetg.com/t/yichuan65/)
+  - [海外华人求职招聘频道](https://alivetg.com/t/yichuan66/)
+  - [东南亚安危头条新闻](https://alivetg.com/t/z2mvp/)
+  - [柬埔寨头条·新闻媒体曝光](https://alivetg.com/t/zzyy_6699/)
+  - [种瓜得瓜｜爆料群](https://alivetg.com/t/redianbagua/)
+  - [秒搜](https://alivetg.com/t/miao6bot/)
+- 下架：15 个
+  - 时间的切片（@mactalk）：超过 30 天没有更新
+  - 瞬搜 · 中文AI资源搜索（@shsouai）：链接打不开（连续两天）
+  - M-Team（@M_Team）：超过 30 天没有更新
+  - SaltyLeo的博客讨论组！（@SaltyLeo_blog）：群里连续 3 周以上没人发言（最后一条发言 2022-04-26）
+  - Leetcode刷题（@leetcode_discuss）：群里连续 3 周以上没人发言（最后一条发言 2026-11-21）
+  - TG 简中交流（水）群（@cnpub）：群里连续 3 周以上没人发言（最后一条发言 2023-06-03）
+  - 自由人權研究（@hefaxing）：群里连续 3 周以上没人发言（最后一条发言 2026-11-18）
+  - 看电影 学英语 Learn English（@englishvivid）：群里连续 3 周以上没人发言（最后一条发言 2026-12-01）
+  - SockBoom 咕咕咕交流群（@sockboom）：群里连续 3 周以上没人发言（最后一条发言 2024-01-28）
+  - 读书分享（@dushufenxiang_chat）：群里连续 3 周以上没人发言（最后一条发言 2026-05-11）
+  - Telegram 新手帮助（@newbie_chat）：群里连续 3 周以上没人发言（最后一条发言 2024-06-19）
+  - 天天视频【影视资源群】（@dianying520）：群里连续 3 周以上没人发言（最后一条发言 2024-10-29）
+  - 🐑🐑🐑sssoou🇨🇳羊毛自助搜索（@sssoou_yangmao）：群里连续 3 周以上没人发言（最后一条发言 2026-11-04）
+  - 东南亚大事件 | 头条快报 @ue1314（@ue1314）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 皮皮虾内涵段子（@neihanduanziq）：最近内容涉及赌博、色情或诈骗（近 6 条帖子中 1 条）
+
 ## 2026-12-26
 
 - 复查：1538 个
