@@ -2,6 +2,54 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-28
+
+- 复查：1588 个
+- 新增：24 个
+  - [IngressBeijing](https://alivetg.com/t/ingressbeijing/)
+  - [科技圈 Lynx 🎗· AI 快讯&福利📮](https://alivetg.com/t/lx_groups/)
+  - [瞎搜🔍资源搜索](https://alivetg.com/t/xiasousoubot/)
+  - [于嫣公益](https://alivetg.com/t/yuyannb666/)
+  - [潘多拉公益通知频道](https://alivetg.com/t/pandorakernel/)
+  - [快连VPN官方中文用户群](https://alivetg.com/t/lets_letsvpn/)
+  - [亚太时报](https://alivetg.com/t/vipxw/)
+  - [CN2 机场](https://alivetg.com/t/just_cn2/)
+  - [🦄𝑼𝒏𝒊𝒄𝒐𝒓𝒏丨独角兽（即将弃用）](https://alivetg.com/t/unicorn_cloud/)
+  - [Eruca 火箭｜免费VPN解锁流媒体](https://alivetg.com/t/vpn1931/)
+  - [zh_cn 中文设置 东南亚-柬埔寨 菲律宾 迪拜交流群](https://alivetg.com/t/fanyi8118/)
+  - [金边华人圈🇨🇳](https://alivetg.com/t/jb5888/)
+  - [金三角特区-木棉之星](https://alivetg.com/t/jsj1985/)
+  - [柬埔寨-中情局👮‍♀️](https://alivetg.com/t/tequ55/)
+  - [美食外卖 菲律宾](https://alivetg.com/t/waimai99/)
+  - [吃瓜🍉群众](https://alivetg.com/t/achiguao/)
+  - [全球新闻播报-曝光-头条](https://alivetg.com/t/cgxwqs/)
+  - [打卡机器人](https://alivetg.com/t/dakatgbot/)
+  - [We Emby](https://alivetg.com/t/didiwedg/)
+  - [汇流直播通知频道](https://alivetg.com/t/huiliuzhibo/)
+  - [厘米碎碎念](https://alivetg.com/t/limisay/)
+  - [NookReel Lounge｜星幕社区](https://alivetg.com/t/nookreellounge/)
+  - [西港日记](https://alivetg.com/t/tgbg86/)
+  - [东南亚大事件 @tp111](https://alivetg.com/t/tp111/)
+- 下架：18 个
+  - 瘦瘦的绘画世界（@drawing1024）：超过 30 天没有更新
+  - 单机游戏资源（@wygjmeng）：超过 30 天没有更新
+  - 考研论坛（@kaoyan2024）：群里连续 3 周以上没人发言（最后一条发言 2026-11-12）
+  - 政治观察讨论群（@democratic_watch）：群里连续 3 周以上没人发言（最后一条发言 2026-06-05）
+  - 加密货币与区块链讨论群（@onBlockchain）：群里连续 3 周以上没人发言（最后一条发言 2022-05-01）
+  - 日语讨论（@jp_discuss）：群里连续 3 周以上没人发言（最后一条发言 2025-12-12）
+  - Tg唱吧总站（@changba_tg）：群里连续 3 周以上没人发言（最后一条发言 2026-09-03）
+  - 骇客邦（@hihackers）：群里连续 3 周以上没人发言（最后一条发言 2026-08-22）
+  -  Apple 用户社群（@AppleUserGroup_tg）：群里连续 3 周以上没人发言（最后一条发言 2026-07-12）
+  - ChatGPT AI（@gpt_user）：群里连续 3 周以上没人发言（最后一条发言 2023-03-15）
+  - 机场交流群 | 吃瓜群众（@jichang_user）：群里连续 3 周以上没人发言（最后一条发言 2026-03-07）
+  - 群組導航 - 分享/推廣（@navi_group_share）：群里连续 3 周以上没人发言（最后一条发言 2026-05-16）
+  - 🅥世界TG华人曝光吧吃瓜社🇨🇳（@BG576）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - AI有点料 · 科技与未来（@dakaxiu_aizixun）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 🍉吃瓜搞笑猎奇新闻（@qiqubaikeh）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 亚太新闻|Yataixinwen（@baoliaofj）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 4 条）
+  - 柬埔寨大事件 @blj77（@blj77）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚大事件 @tp111（@tp111）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+
 ## 2026-12-27
 
 - 复查：1546 个
