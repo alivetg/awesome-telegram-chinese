@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2026-12-27）
+## 📊 最新数据（2026-12-26）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-27 实测：在 467 个公开中文 Telegram 群里，近 24 小时有人说话的占 83%，近 7 天没有任何发言的占 8%；31 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 791 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-26 实测：在 473 个公开中文 Telegram 群里，近 24 小时有人说话的占 82%，近 7 天没有任何发言的占 9%；28 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 791 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -80,7 +80,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-26 检测可用。
+想找什么直接搜。以下机器人 2026-12-27 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -478,7 +478,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **广告必须死Ⅱ** | 频道 | [@gitcube](https://t.me/gitcube) | 分享去广告插件和规则，适配Loon等代理工具，适合想清理网页和App广告的人 | 1.2万 | 12天前更新 |
 | **喬苑** | 频道 | [@qiao_blog](https://t.me/qiao_blog) | 个人收集的开源工具、资源搜索站和电报频道合集，适合爱淘工具的人。 | 8,241 | 9天前更新 |
 | **闲蛋面板🥚交流群** | 群组 | [@xdzzmb](https://t.me/xdzzmb) | 闲蛋面板的用户交流群，提供官网、演示站和文档入口，适合使用或了解该面板的人。 | 3,120 | 72人在线 |
-| **Telegram 新手問答區** | 群组 | [@TGQNA](https://t.me/TGQNA) | Telegram 使用问答群，新手遇到设置、功能上的问题可以来这里提问 | 4,491 | 27人在线 |
 | **AppPie** | 频道 | [@AppPie](https://t.me/AppPie) | 推送苹果系统更新和新闻，也推荐好用的 iOS、Mac 应用，适合果粉 | 3,590 | 2天前更新 |
 | **不求甚解** | 频道 | [@fakeye](https://t.me/fakeye) | 博主个人分享频道，常推荐 Mac、iOS、安卓上的好用应用和快捷指令 | 1.9万 | 29天前更新 |
 | **APP喵 - 群聊** | 群组 | [@appmiao](https://t.me/appmiao) | APP喵的用户交流群，聊软件推荐和使用心得，还能在群里点歌 | 2,597 | 90人在线 |
@@ -651,6 +650,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Hello GPT 智能翻译 销冠必备 Hello_GPT88 @Hello_Gpt168** | 群组 | [@hello_gpt888w](https://t.me/hello_gpt888w) | 推广一款收费翻译软件的群，主打销售话术场景，基本是广告 | 7,973 | 不活跃（近7天无人发言） |
 | **美工设计/ui设计/网站设计/美工ps/做图软件** | 群组 | [@shejimeigong1](https://t.me/shejimeigong1) | 以美工设计为名，实际推广人像套图和证件图素材，涉嫌违规用途 | 4,883 | 不活跃（近7天无人发言） |
 | **Telegram 討論區** | 群组 | [@PublicGroupForzh](https://t.me/PublicGroupForzh) | 繁体中文的Telegram使用讨论区，问功能、聊新消息都可以，适合港台用户。 | 3,485 | 不活跃（近7天无人发言） |
+| **Telegram 新手問答區** | 群组 | [@TGQNA](https://t.me/TGQNA) | Telegram 使用问答群，新手遇到设置、功能上的问题可以来这里提问 | 4,491 | 不活跃（近7天无人发言） |
 | **苹果iOS软件交流群** | 群组 | [@iosqaq](https://t.me/iosqaq) | 交流苹果设备软件、巨魔、越狱和小火箭等工具的群，适合果粉玩家 | 1.8万 | 不活跃（近7天无人发言） |
 | **瞬搜索引功能 爆料** | 群组 | [@shsoudq](https://t.me/shsoudq) | 瞬搜搜索机器人的爆料群，同步该中文资源搜索平台的最新功能与变化。 | 799 | 不活跃（近7天无人发言） |
 
@@ -670,16 +670,15 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **科学上网知识交流群** | 群组 | [@kexuetg](https://t.me/kexuetg) | 围绕节点、机场、加速器和代理的交流群，适合想听听大家用法、互相问线路的人。 | 5.3万 | 629人在线 |
 | **SCP ｜｜ 每日免费节点** | 频道 | [@sharecentrepro](https://t.me/sharecentrepro) | 每天更新免费代理节点，也夹带机场推广，适合想先试用免费线路的新手。 | 4.3万 | 今天更新 |
 | **机场列表 机场频道 🆅** | 频道 | [@jichang_list](https://t.me/jichang_list) | 持续收录各家机场的名称、官网、频道和群组，方便按编号查找，不带推广链接。 | 4.3万 | 今天更新 |
-| **QuickQ官方频道📣** | 群组 | [@quickqo1](https://t.me/quickqo1) | QuickQ 加速器的交流群，可以了解线路情况和使用问题，适合 QuickQ 用户 | 3.6万 | 47人在线 |
 | **v2rayN&G** | 群组 | [@v2rayN](https://t.me/v2rayN) | v2rayN 与 v2rayNG 客户端的使用讨论群，只聊工具使用相关问题，适合排查配置的用户。 | 2.6万 | 283人在线 |
 | **轩辕节点分享吧** | 频道 | [@fq521](https://t.me/fq521) | 定期分享免费公益节点和小火箭教程，适合想找免费备用线路的人 | 2.4万 | 今天更新 |
 | **长风分享频道** | 频道 | [@changfengchannel](https://t.me/changfengchannel) | 每天定时发布免费节点汇总，列出协议数量和平均延迟，适合想找免费线路的用户。 | 2.6万 | 今天更新 |
+| **ChinaG（几鸡） v3.0（咨詢问题仅限官网右下角） - ♨️小圈自用公益机场 🅽🅶🅲🆂🆂** | 群组 | [@ngcss](https://t.me/ngcss) | 几鸡 ChinaG 机场的闲聊群，用户可以交流使用体验，问题需到官网反馈 | 2.4万 | 191人在线 |
 
 <details><summary><b>展开其余 166 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
-| **ChinaG（几鸡） v3.0（咨詢问题仅限官网右下角） - ♨️小圈自用公益机场 🅽🅶🅲🆂🆂** | 群组 | [@ngcss](https://t.me/ngcss) | 几鸡 ChinaG 机场的闲聊群，用户可以交流使用体验，问题需到官网反馈 | 2.4万 | 191人在线 |
 | **Project X** | 群组 | [@projectXray](https://t.me/projectXray) | Xray 核心项目 Project X 的用户交流群，可提问配置问题，也有开发者和老用户答疑。 | 1.6万 | 394人在线 |
 | **快连VPN加速器｜官方用户群** | 群组 | [@vpn_letsvpnworld](https://t.me/vpn_letsvpnworld) | 快连VPN的中文用户群，交流使用问题和看官方通知，适合快连用户 | 2.2万 | 2049人在线 |
 | **小汐搬运 免费节点分享** | 频道 | [@byxiaoxi](https://t.me/byxiaoxi) | 每日整理上百个免费节点并附协议统计，另有付费订阅，适合找节点和订阅链接的人。 | 2.3万 | 今天更新 |
@@ -830,13 +829,13 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Zouter.io Chat** | 群组 | [@zouter_chat](https://t.me/zouter_chat) | Zouter.io 用户交流群，聊线路使用和日常问题，售后需走工单，适合该服务的用户。 | 6,657 | 239人在线 |
 | **莫妮卡·云加速** | 频道 | [@mnkcloud](https://t.me/mnkcloud) | 莫妮卡机场的官方频道，发布节点故障、恢复和使用提示，适合现有用户。 | 1,831 | 2天前更新 |
 | **Murss频道** | 频道 | [@mursspd](https://t.me/mursspd) | Murss机场官方频道，通报节点与域名变动，也发布邀请奖励活动。 | 1,006 | 13天前更新 |
-| **Murss群组｜诚招Aff** | 群组 | [@murssqz](https://t.me/murssqz) | Murss机场的用户群，兼招代理，可交流节点使用问题。 | 506 | 10人在线 |
 | **❖ NIVA Network** | 频道 | [@shioloom](https://t.me/shioloom) | NIVA官方频道，发布Clash等代理客户端的更新与使用提醒。 | 3,437 | 昨天更新 |
 | **Stymei全网综合分享** | 频道 | [@stymei1](https://t.me/stymei1) | 综合分享机场推荐和折腾资源，含机场试用与广告位，适合找梯子的人。 | 5.9万 | 昨天更新 |
 | **安心加速器官方交流群** | 群组 | [@anxinjsq](https://t.me/anxinjsq) | 安心加速器官方交流群，提供免费加速器下载和节点使用交流，适合电脑和安卓用户。 | 6,408 | 11人在线 |
 | **安心加速器反馈群新** | 群组 | [@anxjsqxin](https://t.me/anxjsqxin) | 安心加速器的新反馈群，可获取下载链接并反馈使用问题，适合需要科学上网的用户。 | 6,124 | 78人在线 |
 | **安心加速器-免费VPN-免费加速器-免费代理** | 群组 | [@axjsq](https://t.me/axjsq) | 安心加速器的免费代理交流群，附官网和主页入口，适合找免费加速器的用户。 | 4.2万 | 58人在线 |
 | **星星的 Emby & 机场指南** | 频道 | [@starsnavigation](https://t.me/starsnavigation) | 分享Emby影视服务和机场节点资讯的频道，适合想找公益服务和翻墙线路的人。 | 1.7万 | 今天更新 |
+| **QuickQ官方频道📣** | 群组 | [@quickqo1](https://t.me/quickqo1) | QuickQ 加速器的交流群，可以了解线路情况和使用问题，适合 QuickQ 用户 | 3.6万 | 不活跃（近7天无人发言） |
 | **Project V （使用与反馈）** | 群组 | [@projectv2ray](https://t.me/projectv2ray) | V2Ray官方讨论组，专门交流翻墙工具的配置和使用问题，适合自己搭建代理的人 | 1.2万 | 不活跃（近7天无人发言） |
 | **HaloCloud 羡慕隔壁外号狮子头｜Just避雷halocloud｜HaloAI 推广中** | 群组 | [@halocloud](https://t.me/halocloud) | HaloCloud 云服务的用户讨论群，聊产品使用、售后和踩坑经验 | 3,030 | 不活跃（近7天无人发言） |
 | **ShadowsockSR 国际中文社群🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀** | 群组 | [@ShadowsocksRssr](https://t.me/ShadowsocksRssr) | 翻墙交流群，分享免费节点和各平台客户端用法，适合想学科学上网的新手 | 1.7万 | 不活跃（近7天无人发言） |
@@ -845,6 +844,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **机场交流群 ｜ 吃瓜群众** | 群组 | [@jichang_user](https://t.me/jichang_user) | 机场用户闲聊吃瓜的群，适合想打听各家机场口碑的人 | 2.5万 | 不活跃（近7天无人发言） |
 | **闪电猫交流群** | 群组 | [@acemao888](https://t.me/acemao888) | 闪电猫加速服务的用户交流群，可以问使用问题和交流配置。 | 393 | 不活跃（近7天无人发言） |
 | **交个朋友VPN 官方群** | 群组 | [@befriendsgroup](https://t.me/befriendsgroup) | 交个朋友VPN 的官方用户群，用户可在这里交流使用问题，适合该机场的用户。 | 1,797 | 不活跃（近7天无人发言） |
+| **Murss群组｜诚招Aff** | 群组 | [@murssqz](https://t.me/murssqz) | Murss机场的用户群，兼招代理，可交流节点使用问题。 | 506 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1460,7 +1460,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **金色财经交流群** | 群组 | [@jinse2022](https://t.me/jinse2022) | 金色财经的官方交流群，适合讨论区块链行情和行业话题 | 4,270 | 17人在线 |
 | **Jcoin秘密花園** | 群组 | [@kjbkjb123321](https://t.me/kjbkjb123321) | 交流零成本空投和被动收入玩法的群组，适合喜欢薅币圈福利的人。 | 2,608 | 39人在线 |
 | **Knto 福利社 ｜ Web3空投·零撸测试网·币圈前沿研报** | 频道 | [@knto_alpha](https://t.me/knto_alpha) | 整理空投教程、测试网任务、行业动态和远程岗位，适合 Web3 玩家。 | 428 | 今天更新 |
-| **Lighter 中文社區** | 群组 | [@lighter_asia](https://t.me/lighter_asia) | 去中心化永续合约协议 Lighter 的中文社区，适合链上合约用户。 | 2,022 | 8人在线 |
 | **區塊先生 📕圖書館📘** | 频道 | [@mrblock_info](https://t.me/mrblock_info) | 區塊先生的资讯图书馆，每天整理币圈与市场快讯、工具和 alpha，繁体中文。 | 4,177 | 2天前更新 |
 | **區塊先生 Mrblock (DeFi Asia)** | 群组 | [@mrblocktw](https://t.me/mrblocktw) | 區塊先生与 DeFi 亚洲社群的讨论群，繁体中文，适合关注加密市场的人交流。 | 1.1万 | 59人在线 |
 | **财经新闻🧿虚拟币新闻-区块链中文消息 @new123** | 频道 | [@new123](https://t.me/new123) | 中文财经与虚拟币快讯频道，实时推送美联储和区块链消息，也有东南亚新闻。 | 8,588 | 今天更新 |
@@ -1485,6 +1484,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Aptos官方中文社区** | 群组 | [@aptos_cn_official](https://t.me/aptos_cn_official) | Aptos公链的官方中文社区，可了解项目动态、生态进展并与中文用户交流。 | 1.1万 | 146人在线 |
 | **TiFi Token 中文社区** | 群组 | [@tifi_token_cn](https://t.me/tifi_token_cn) | TiFi Token项目的中文社区，提供合约地址和官方渠道，适合想了解该代币的用户。 | 5,601 | 13人在线 |
 | **加密货币与区块链讨论群** | 群组 | [@onBlockchain](https://t.me/onBlockchain) | 加密货币与区块链话题的交流群，适合想和币圈同好讨论行情项目的人 | 2,678 | 不活跃（近7天无人发言） |
+| **Lighter 中文社區** | 群组 | [@lighter_asia](https://t.me/lighter_asia) | 去中心化永续合约协议 Lighter 的中文社区，适合链上合约用户。 | 2,022 | 不活跃（近7天无人发言） |
 | **PEPE BOOST Solana工具箱🧰** | 群组 | [@pepeboost168](https://t.me/pepeboost168) | Solana 打新交流群，可查合约、讨论新币，配套交易机器人，适合链上短线玩家 | 9,883 | 不活跃（近7天无人发言） |
 | **etherfi 中文社區** | 群组 | [@etherfi_asia](https://t.me/etherfi_asia) | etherfi中文社区,围绕以太坊质押与再质押产品交流,适合关注该项目的中文用户。 | 1,305 | 不活跃（近7天无人发言） |
 | **[CN] Ezil.me** | 群组 | [@ezil_me_cn](https://t.me/ezil_me_cn) | Ezil矿池中文群，说明ETC、ETHW、ZIL等币种的矿池接入流程，适合挖矿矿工查阅和交流 | 1,943 | 不活跃（近7天无人发言） |
