@@ -70,7 +70,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 <table>
 <tr><td align="center" width="25%"><a href="#搜索机器人"><b>🔍 搜索机器人</b></a><br><sub>13 个</sub></td><td align="center" width="25%"><a href="#新手教程"><b>📖 新手教程</b></a><br><sub>4 篇</sub></td><td align="center" width="25%"><a href="#常用机器人"><b>🤖 常用机器人</b></a><br><sub>294 个</sub></td><td align="center" width="25%"><a href="#软件工具"><b>🧰 软件工具</b></a><br><sub>189 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>167 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>134 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>112 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>75 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>168 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>134 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>112 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>75 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#生活娱乐"><b>😄 生活娱乐</b></a><br><sub>75 个</sub></td><td align="center" width="25%"><a href="#读书学习"><b>📚 读书学习</b></a><br><sub>70 个</sub></td><td align="center" width="25%"><a href="#东南亚华人"><b>🌏 东南亚华人</b></a><br><sub>66 个</sub></td><td align="center" width="25%"><a href="#币圈Web3"><b>💰 币圈Web3</b></a><br><sub>66 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#游戏动漫"><b>🎮 游戏动漫</b></a><br><sub>55 个</sub></td><td align="center" width="25%"><a href="#财经股票"><b>📈 财经股票</b></a><br><sub>40 个</sub></td><td align="center" width="25%"><a href="#AI人工智能"><b>🧠 AI人工智能</b></a><br><sub>39 个</sub></td><td align="center" width="25%"><a href="#编程开发"><b>👨‍💻 编程开发</b></a><br><sub>37 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#网盘资源"><b>☁️ 网盘资源</b></a><br><sub>33 个</sub></td><td align="center" width="25%"><a href="#闲聊交友"><b>💬 闲聊交友</b></a><br><sub>28 个</sub></td><td align="center" width="25%"><a href="#音乐音频"><b>🎵 音乐音频</b></a><br><sub>22 个</sub></td><td align="center" width="25%"><a href="#地区生活"><b>🏠 地区生活</b></a><br><sub>21 个</sub></td></tr>
@@ -671,7 +671,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **长风分享频道** | 频道 | [@changfengchannel](https://t.me/changfengchannel) | 每天定时发布免费节点汇总，列出协议数量和平均延迟，适合想找免费线路的用户。 | 2.6万 | 今天更新 |
 | **ChinaG（几鸡） v3.0（咨詢问题仅限官网右下角） - ♨️小圈自用公益机场 🅽🅶🅲🆂🆂** | 群组 | [@ngcss](https://t.me/ngcss) | 几鸡 ChinaG 机场的闲聊群，用户可以交流使用体验，问题需到官网反馈 | 2.4万 | 343人在线 |
 
-<details><summary><b>展开其余 157 个</b></summary>
+<details><summary><b>展开其余 158 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -692,6 +692,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Air-Universe 开源后端交流群** | 群组 | [@Air_Universe](https://t.me/Air_Universe) | Air-Universe 开源代理后端的开发和使用交流群，适合自建节点的人请教问题 | 952 | 37人在线 |
 | **不止QuantumultX** | 频道 | [@quantumultxxxx](https://t.me/quantumultxxxx) | 关注 Quantumult X 等代理软件的频道，同步测试版更新和使用资讯。 | 2.3万 | 12天前更新 |
 | **NyanCAT - 1 2 3木头人** | 群组 | [@NyanCaaaat](https://t.me/NyanCaaaat) | NyanCAT 翻墙服务的用户群，用的是专线节点，另附观影服务和使用说明。 | 398 | 10人在线 |
+| **Kitsunebi/Leaf fans** | 群组 | [@Kitsunebi_funs](https://t.me/Kitsunebi_funs) | 代理工具 Kitsunebi 和 Leaf 的用户交流群，适合讨论配置和使用问题。 | 620 | 11人在线 |
 | **𝒍𝒊𝒍𝒚的小窝** | 频道 | [@lily_yaya](https://t.me/lily_yaya) | 博主日常频道，有机场测评、公益订阅、Emby 公益服和科技新闻转发 | 2.7万 | 3天前更新 |
 | **每日分享免费节点** | 频道 | [@xianyuxmpd](https://t.me/xianyuxmpd) | 每天分享免费的 Clash、V2ray 节点订阅链接，适合想试用免费翻墙线路的人 | 551 | 今天更新 |
 | **Wingy Halal Group** | 群组 | [@wingytg](https://t.me/wingytg) | 网络工具 Wingy 的用户交流群，也能聊其他同类应用，群里不谈政治。 | 446 | 8人在线 |
