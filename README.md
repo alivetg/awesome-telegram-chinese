@@ -6,7 +6,7 @@
 
 # TG 活群导航 · AliveTG
 
-Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸飞机群推荐，每天自动打开每一个链接检测，打不开、不更新、没人说话、被改成别的内容的自动下架。
+Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸飞机群推荐，每天自动打开每一个链接检测，打不开、不更新、没人说话、被改成别的内容的自动下架。免费、不用注册。
 
 <sub>AliveTG — a daily-verified directory of active Chinese Telegram groups, channels and bots. Dead or hijacked links are removed automatically.</sub>
 
