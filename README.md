@@ -14,7 +14,7 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 ### [🌐 打开网站版 alivetg.com（可搜索、看排行）](https://alivetg.com)
 
-[📢 官方频道 @alivetg_cn](https://t.me/alivetg_cn) ｜ [🤖 在 AI 里使用](https://alivetg.com/ai/) ｜ [📅 每日更新记录](CHANGELOG.md) ｜ [📝 提交收录](https://alivetg.com/contact/#submit) ｜ [💼 推广投放](https://alivetg.com/contact/#ads)
+[📢 官方频道 @alivetg_cn](https://t.me/alivetg_cn) ｜ [🔍 查群还活着吗](https://alivetg.com/check/) ｜ [🤖 在 AI 里使用](https://alivetg.com/ai/) ｜ [📅 每日更新记录](CHANGELOG.md) ｜ [📝 提交收录](https://alivetg.com/contact/#submit) ｜ [💼 推广投放](https://alivetg.com/contact/#ads)
 
 </div>
 
