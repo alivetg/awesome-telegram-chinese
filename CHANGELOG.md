@@ -2,6 +2,30 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-30
+
+- 复查：1594 个
+- 新增：11 个
+  - [💎AI资源◆大模型💯人工智能◆Github开源资源💥创业创意社*AI智能体Agent](https://alivetg.com/t/goodlearnclub/)
+  - [三角洲行动聊天群](https://alivetg.com/t/sjzltq/)
+  - [东南亚交流群_华人之光🇨🇳](https://alivetg.com/t/dny928/)
+  - [Lumino讨论群组](https://alivetg.com/t/lumino_group/)
+  - [NBCards 官方頻道](https://alivetg.com/t/nbcardszh/)
+  - [搜书神器 · 书友频道](https://alivetg.com/t/sobookchannelbot/)
+  - [保熟瓜棚🍉](https://alivetg.com/t/sureripe/)
+  - [金三角特区二手发布员](https://alivetg.com/t/tequ003_bot/)
+  - [📢 [非官方] 公開資訊觀測站 即時重大訊息 (媒體/報導/澄清/注意交易)](https://alivetg.com/t/unofficial_tw_mpos_clarify/)
+  - [杏九](https://alivetg.com/t/xing9102/)
+  - [海豚岛VPN🐬 官方频道](https://alivetg.com/t/haitundao/)
+- 下架：7 个
+  - 免費資源網（@Free_Group）：超过 30 天没有更新
+  - 实话频道（@dollcall）：超过 30 天没有更新
+  - 电影爱好者交流（@Moviemarket_group）：群里连续 3 周以上没人发言（最后一条发言 2024-01-05）
+  - 苹果iOS软件交流群（@iosqaq）：群里连续 3 周以上没人发言（最后一条发言 2026-10-24）
+  - TG东南亚狂人笔记（@hcbg110）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 缅甸亚太二手交易市场（@dny825）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 吃瓜🍉群众（@achiguao）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-29
 
 - 复查：1594 个
