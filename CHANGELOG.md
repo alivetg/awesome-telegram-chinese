@@ -2,6 +2,28 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-29
+
+- 复查：1594 个
+- 新增：8 个
+  - [🇦🇪迪拜二手物品交易网](https://alivetg.com/t/ais_dubai1818/)
+  - [Tik Tok有趣的靈魂👽](https://alivetg.com/t/dlgat1/)
+  - [咕咕云小助手](https://alivetg.com/t/guguguyun_bot/)
+  - [三叶草公益主频道](https://alivetg.com/t/syc006/)
+  - [东南亚短剧·真实东南亚Ai](https://alivetg.com/t/tv869/)
+  - [东南亚短剧·真实东南亚Ai](https://alivetg.com/t/tx8787/)
+  - [种瓜得瓜](https://alivetg.com/t/vipziyuanfenxiang/)
+  - [环球E收藏夹](https://alivetg.com/t/huanqiue/)
+- 下架：8 个
+  - 不求甚解（@fakeye）：超过 30 天没有更新
+  - AdClose Official（@adclose）：超过 30 天没有更新
+  - 猎奇小屋（@bcdb1010）：群里连续 3 周以上没人发言（最后一条发言 2026-09-09）
+  - 闪电猫交流群（@acemao888）：群里连续 3 周以上没人发言（最后一条发言 2026-11-11）
+  - 白马日记【柬埔寨】大事件 曝料（@baimarj）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 免费教程下载-网盘资源-VIP付费网课|影视音乐（@qianxingba1）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 海外华人求职招聘频道（@yichuan66）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 🇦🇪迪拜二手物品交易网（@ais_dubai1818）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+
 ## 2026-12-28
 
 - 复查：1588 个
