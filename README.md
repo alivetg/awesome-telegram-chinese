@@ -20,7 +20,7 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 ## 📊 最新数据（2026-12-29）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-29 实测：在 472 个公开中文 Telegram 群里，近 24 小时有人说话的占 84%，近 7 天没有任何发言的占 8%；43 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 792 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-29 实测：在 472 个公开中文 Telegram 群里，近 24 小时有人说话的占 85%，近 7 天没有任何发言的占 7%；42 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 792 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -61,19 +61,19 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 | 名称 | 链接 | 介绍 |
 | :--- | :---: | :--- |
-| **中文搜索-快搜一切** | [加入群](https://t.me/+xetz_djfZVs5ZTRl) | AliveTG 官方搜索群：发关键词搜群组、频道和资源，合作投稿找 @tzkr101 |
-| **「转秒到」能量机器人** | [@zmdtrx_bot](https://t.me/zmdtrx_bot) | TRX 能量租赁：7×24 自动下发能量，TRX 转账秒到账，实时报价透明 |
+| **中文搜索-快搜一切** `自营` | [加入群](https://t.me/+xetz_djfZVs5ZTRl) | AliveTG 官方搜索群：发关键词搜群组、频道和资源，合作投稿找 @tzkr101 |
+| **「转秒到」能量机器人** `自营` | [@zmdtrx_bot](https://t.me/zmdtrx_bot) | TRX 能量租赁：7×24 自动下发能量，TRX 转账秒到账，实时报价透明 |
 
 <a id="目录"></a>
 
 ## 目录
 
 <table>
-<tr><td align="center" width="25%"><a href="#搜索机器人"><b>🔍 搜索机器人</b></a><br><sub>13 个</sub></td><td align="center" width="25%"><a href="#新手教程"><b>📖 新手教程</b></a><br><sub>4 篇</sub></td><td align="center" width="25%"><a href="#常用机器人"><b>🤖 常用机器人</b></a><br><sub>294 个</sub></td><td align="center" width="25%"><a href="#软件工具"><b>🧰 软件工具</b></a><br><sub>195 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>178 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>137 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>114 个</sub></td><td align="center" width="25%"><a href="#生活娱乐"><b>😄 生活娱乐</b></a><br><sub>76 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>75 个</sub></td><td align="center" width="25%"><a href="#读书学习"><b>📚 读书学习</b></a><br><sub>72 个</sub></td><td align="center" width="25%"><a href="#币圈Web3"><b>💰 币圈Web3</b></a><br><sub>71 个</sub></td><td align="center" width="25%"><a href="#东南亚华人"><b>🌏 东南亚华人</b></a><br><sub>66 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#游戏动漫"><b>🎮 游戏动漫</b></a><br><sub>55 个</sub></td><td align="center" width="25%"><a href="#财经股票"><b>📈 财经股票</b></a><br><sub>40 个</sub></td><td align="center" width="25%"><a href="#AI人工智能"><b>🧠 AI人工智能</b></a><br><sub>39 个</sub></td><td align="center" width="25%"><a href="#编程开发"><b>👨‍💻 编程开发</b></a><br><sub>38 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#网盘资源"><b>☁️ 网盘资源</b></a><br><sub>35 个</sub></td><td align="center" width="25%"><a href="#闲聊交友"><b>💬 闲聊交友</b></a><br><sub>30 个</sub></td><td align="center" width="25%"><a href="#音乐音频"><b>🎵 音乐音频</b></a><br><sub>22 个</sub></td><td align="center" width="25%"><a href="#地区生活"><b>🏠 地区生活</b></a><br><sub>21 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#搜索机器人"><b>🔍 搜索机器人</b></a><br><sub>13 个</sub></td><td align="center" width="25%"><a href="#新手教程"><b>📖 新手教程</b></a><br><sub>4 篇</sub></td><td align="center" width="25%"><a href="#常用机器人"><b>🤖 常用机器人</b></a><br><sub>294 个</sub></td><td align="center" width="25%"><a href="#软件工具"><b>🧰 软件工具</b></a><br><sub>189 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>167 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>134 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>112 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>75 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#生活娱乐"><b>😄 生活娱乐</b></a><br><sub>75 个</sub></td><td align="center" width="25%"><a href="#读书学习"><b>📚 读书学习</b></a><br><sub>70 个</sub></td><td align="center" width="25%"><a href="#东南亚华人"><b>🌏 东南亚华人</b></a><br><sub>66 个</sub></td><td align="center" width="25%"><a href="#币圈Web3"><b>💰 币圈Web3</b></a><br><sub>66 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#游戏动漫"><b>🎮 游戏动漫</b></a><br><sub>55 个</sub></td><td align="center" width="25%"><a href="#财经股票"><b>📈 财经股票</b></a><br><sub>40 个</sub></td><td align="center" width="25%"><a href="#AI人工智能"><b>🧠 AI人工智能</b></a><br><sub>39 个</sub></td><td align="center" width="25%"><a href="#编程开发"><b>👨‍💻 编程开发</b></a><br><sub>37 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#网盘资源"><b>☁️ 网盘资源</b></a><br><sub>33 个</sub></td><td align="center" width="25%"><a href="#闲聊交友"><b>💬 闲聊交友</b></a><br><sub>28 个</sub></td><td align="center" width="25%"><a href="#音乐音频"><b>🎵 音乐音频</b></a><br><sub>22 个</sub></td><td align="center" width="25%"><a href="#地区生活"><b>🏠 地区生活</b></a><br><sub>21 个</sub></td></tr>
 </table>
 
 <a id="搜索机器人"></a>
@@ -466,7 +466,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **资源分享:软件｜网站｜开源** | 频道 | [@txwl666](https://t.me/txwl666) | 分享实用软件、本地小工具、在线网站和开源项目，适合想找效率工具的用户。 | 5.2万 | 今天更新 |
 | **Appinn Feed｜小众软件** | 频道 | [@appinnfeed](https://t.me/appinnfeed) | 小众软件网站的更新推送，介绍实用小工具和软件资讯，适合爱发掘新软件的人 | 3.7万 | 今天更新 |
 
-<details><summary><b>展开其余 185 个</b></summary>
+<details><summary><b>展开其余 179 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -649,12 +649,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **deb+dylib插件收集** | 频道 | [@deb_dylib](https://t.me/deb_dylib) | 收集推送 iOS 越狱用的 deb 与 dylib 插件，适合越狱玩家下载 | 2.2万 | 28天前更新 |
 | **越狱插件仓库** | 频道 | [@jailbreakdepot](https://t.me/jailbreakdepot) | 分享 iOS 越狱插件 deb 文件，含各类应用增强插件，适合越狱玩家 | 1.4万 | 3天前更新 |
 | **汇流直播通知频道** | 频道 | [@huiliuzhibo](https://t.me/huiliuzhibo) | 汇流及 Krill 应用的通知频道，发版本更新、测试链接和折扣码，适合苹果用户。 | 3,000 | 今天更新 |
-| **Hello GPT 智能翻译 销冠必备 Hello_GPT88 @Hello_Gpt168** | 群组 | [@hello_gpt888w](https://t.me/hello_gpt888w) | 推广一款收费翻译软件的群，主打销售话术场景，基本是广告 | 7,971 | 不活跃（近7天无人发言） |
-| **美工设计/ui设计/网站设计/美工ps/做图软件** | 群组 | [@shejimeigong1](https://t.me/shejimeigong1) | 以美工设计为名，实际推广人像套图和证件图素材，涉嫌违规用途 | 4,808 | 不活跃（近7天无人发言） |
-| **Telegram 討論區** | 群组 | [@PublicGroupForzh](https://t.me/PublicGroupForzh) | 繁体中文的Telegram使用讨论区，问功能、聊新消息都可以，适合港台用户。 | 3,482 | 不活跃（近7天无人发言） |
-| **苹果iOS软件交流群** | 群组 | [@iosqaq](https://t.me/iosqaq) | 交流苹果设备软件、巨魔、越狱和小火箭等工具的群，适合果粉玩家 | 1.8万 | 不活跃（近7天无人发言） |
-| **MacApp交流讨论群** | 群组 | [@macapp_chat_new](https://t.me/macapp_chat_new) | MacApp 分享频道的交流群，适合苹果电脑用户讨论软件使用 | 6,834 | 不活跃（近7天无人发言） |
-| **瞬搜索引功能 爆料** | 群组 | [@shsoudq](https://t.me/shsoudq) | 瞬搜搜索机器人的爆料群，同步该中文资源搜索平台的最新功能与变化。 | 800 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -677,7 +671,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **长风分享频道** | 频道 | [@changfengchannel](https://t.me/changfengchannel) | 每天定时发布免费节点汇总，列出协议数量和平均延迟，适合想找免费线路的用户。 | 2.6万 | 今天更新 |
 | **ChinaG（几鸡） v3.0（咨詢问题仅限官网右下角） - ♨️小圈自用公益机场 🅽🅶🅲🆂🆂** | 群组 | [@ngcss](https://t.me/ngcss) | 几鸡 ChinaG 机场的闲聊群，用户可以交流使用体验，问题需到官网反馈 | 2.4万 | 343人在线 |
 
-<details><summary><b>展开其余 168 个</b></summary>
+<details><summary><b>展开其余 157 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -690,6 +684,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **TGCN 机场联盟** | 群组 | [@SSUnion](https://t.me/SSUnion) | 机场主和用户的交流群，有广告合作和交易担保，适合同行沟通和了解机场行情。 | 8,389 | 208人在线 |
 | **年轻人按摩中心** | 群组 | [@amytelecomgroup](https://t.me/amytelecomgroup) | AmyTelecom机场的旧用户群，官方已标注弃用，不再提供服务交流 | 6,624 | 177人在线 |
 | **嘿嘿嘿** | 群组 | [@hellcell321](https://t.me/hellcell321) | 讨论Quantumult X、Surge、Loon等工具配置和脚本的交流群，适合iOS代理玩家 | 5,609 | 243人在线 |
+| **#v2fly** | 群组 | [@v2fly_chat](https://t.me/v2fly_chat) | V2Fly项目的官方讨论群，交流V2Ray核心的部署配置和使用问题，适合技术用户 | 6,691 | 215人在线 |
 | **Pharos Pro For Apple** | 群组 | [@Shadow_x_user_support](https://t.me/Shadow_x_user_support) | 苹果端代理工具 Pharos Pro 的用户支持群，提供通知频道、规则库和使用文档入口。 | 3,430 | 154人在线 |
 | **Clash for Windows 汉化公告板** | 频道 | [@ClashR_for_Windows_Channel](https://t.me/ClashR_for_Windows_Channel) | Clash for Windows 汉化补丁的公告频道，也转发 FlClash 等更新，帖子夹有 API 推广链接。 | 1.9万 | 3天前更新 |
 | **Churros & Breze ｜ 稳 + 摆烂~~** | 群组 | [@churroscloud](https://t.me/churroscloud) | Churros 机场的用户交流群，主打大带宽和流媒体解锁，适合找便宜梯子的人 | 2,088 | 48人在线 |
@@ -837,18 +832,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **安心加速器-免费VPN-免费加速器-免费代理** | 群组 | [@axjsq](https://t.me/axjsq) | 安心加速器的免费代理交流群，附官网和主页入口，适合找免费加速器的用户。 | 4.2万 | 96人在线 |
 | **星星的 Emby & 机场指南** | 频道 | [@starsnavigation](https://t.me/starsnavigation) | 分享Emby影视服务和机场节点资讯的频道，适合想找公益服务和翻墙线路的人。 | 1.7万 | 昨天更新 |
 | **CN2 机场** | 群组 | [@just_cn2](https://t.me/just_cn2) | 新加坡 CN2 线路机场的用户群，提供联通电信免流相关信息，适合找机场的人。 | 5,075 | 77人在线 |
-| **QuickQ官方频道📣** | 群组 | [@quickqo1](https://t.me/quickqo1) | QuickQ 加速器的交流群，可以了解线路情况和使用问题，适合 QuickQ 用户 | 3.5万 | 不活跃（近7天无人发言） |
-| **#v2fly** | 群组 | [@v2fly_chat](https://t.me/v2fly_chat) | V2Fly项目的官方讨论群，交流V2Ray核心的部署配置和使用问题，适合技术用户 | 6,691 | 不活跃（近7天无人发言） |
-| **HaloCloud 羡慕隔壁外号狮子头｜Just避雷halocloud｜HaloAI 推广中** | 群组 | [@halocloud](https://t.me/halocloud) | HaloCloud 云服务的用户讨论群，聊产品使用、售后和踩坑经验 | 3,028 | 不活跃（近7天无人发言） |
-| **Kitsunebi/Leaf fans** | 群组 | [@Kitsunebi_funs](https://t.me/Kitsunebi_funs) | 代理工具 Kitsunebi 和 Leaf 的用户交流群，适合讨论配置和使用问题。 | 620 | 不活跃（近7天无人发言） |
-| **ShadowsockSR 国际中文社群🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀** | 群组 | [@ShadowsocksRssr](https://t.me/ShadowsocksRssr) | 翻墙交流群，分享免费节点和各平台客户端用法，适合想学科学上网的新手 | 1.7万 | 不活跃（近7天无人发言） |
-| **QuickQ VPN 官方公告群📣高速节点 梯子 翻墙 加速器** | 群组 | [@vpnquickq_quickq](https://t.me/vpnquickq_quickq) | QuickQ 加速器的官方公告群，适合正在用 QuickQ 的用户接收通知 | 1.4万 | 不活跃（近7天无人发言） |
-| **保护动物（番墙学习群）** | 群组 | [@protectanimals101](https://t.me/protectanimals101) | 翻墙学习交流群，发关键词就能拿到软件、节点和教程，适合翻墙新手入门 | 779 | 不活跃（近7天无人发言） |
-| **小狐狸VPN官方交流群** | 群组 | [@foxie_vpn](https://t.me/foxie_vpn) | 小狐狸VPN官方用户群，提供使用交流、免费试用与邀请返利信息，适合该服务的用户和想试用的人。 | 1,594 | 不活跃（近7天无人发言） |
-| **交个朋友VPN 官方群** | 群组 | [@befriendsgroup](https://t.me/befriendsgroup) | 交个朋友VPN 的官方用户群，用户可在这里交流使用问题，适合该机场的用户。 | 1,795 | 不活跃（近7天无人发言） |
-| **快连VPN官方中文用户群** | 群组 | [@Lets_letsvpn](https://t.me/Lets_letsvpn) | 快连 VPN 的中文用户交流群，可交流使用问题，客服信息在群简介里。 | 3.8万 | 不活跃（近7天无人发言） |
-| **🦄𝑼𝒏𝒊𝒄𝒐𝒓𝒏丨独角兽（即将弃用）** | 群组 | [@unicorn_cloud](https://t.me/unicorn_cloud) | 独角兽机场用户群，主打专线线路和流媒体解锁，群简介里有官网和频道入口。 | 3,919 | 不活跃（近7天无人发言） |
-| **Eruca 火箭｜免费VPN解锁流媒体** | 群组 | [@vpn1931](https://t.me/vpn1931) | Eruca 火箭 VPN 的用户群，介绍翻墙工具和流媒体解锁，官网在简介里。 | 2,077 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -871,7 +854,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **科技&趣闻&杂记** | 频道 | [@kejiqu](https://t.me/kejiqu) | 分享科技新闻、知识与趣闻杂记，内容涵盖AI、互联网和航天等，适合想快速了解科技动态的人。 | 3.7万 | 今天更新 |
 | **如有乐享** | 频道 | [@ruyoblog](https://t.me/ruyoblog) | 同步博客更新，分享云服务器优惠、羊毛活动和软件动态，适合爱薅羊毛的站长 | 2.5万 | 今天更新 |
 
-<details><summary><b>展开其余 127 个</b></summary>
+<details><summary><b>展开其余 124 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -999,9 +982,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **BennyThink's Blog** | 频道 | [@mikuri520](https://t.me/mikuri520) | BennyThink个人博客频道，分享服务器、网络安全等技术博文和日常，适合关注技术折腾的人 | 1.2万 | 6天前更新 |
 | **Mac电脑用户群** | 群组 | [@mac_osx](https://t.me/mac_osx) | 苹果 Mac 电脑用户交流群，分享软件和使用经验，适合 Mac 新手与老用户 | 2,345 | 40人在线 |
 | **甲骨文云非官方讨论群Oracle Cloud Group** | 群组 | [@oracle_cloud_free](https://t.me/oracle_cloud_free) | 讨论甲骨文云免费服务器及各类 VPS、云平台的使用经验，适合折腾服务器的人 | 5,517 | 147人在线 |
-| **腾讯云VS阿里云** | 群组 | [@TencentAliyun](https://t.me/TencentAliyun) | 交流腾讯云、阿里云服务器使用和优惠的群组，适合买云主机的站长。 | 3,364 | 不活跃（近7天无人发言） |
-| **恒创科技官方频道** | 群组 | [@sondercloud](https://t.me/sondercloud) | 恒创科技服务器业务的官方交流群，适合想了解或已在用其主机服务的人 | 1,531 | 不活跃（近7天无人发言） |
-| **科技聚变听众群** | 群组 | [@TechFusionChat](https://t.me/TechFusionChat) | 科技播客《科技聚变》的听众群，节目播完后接着聊科技话题，适合老听众。 | 473 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1024,7 +1004,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **阿里云高清视频** | 频道 | [@aliyungaoqingshipin](https://t.me/aliyungaoqingshipin) | 分享阿里云盘的电影、剧集资源，附简介，适合找片看的人 | 4,039 | 今天更新 |
 | **Netflix 影片介绍** | 频道 | [@NetflixFirst](https://t.me/NetflixFirst) | 播报 Netflix 新片的上线时间和地区，适合想及时追新剧新片的人 | 2,410 | 今天更新 |
 
-<details><summary><b>展开其余 104 个</b></summary>
+<details><summary><b>展开其余 102 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -1130,100 +1110,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **We Emby** | 群组 | [@didiwedg](https://t.me/didiwedg) | 国内直连的 Emby 影视服务器交流群，有面板机器人和求片网站，适合想看片的人。 | 8,523 | 604人在线 |
 | **NookReel Lounge｜星幕社区** | 群组 | [@nookreellounge](https://t.me/nookreellounge) | 星幕影库成员的交流社区,可以讨论使用方法、反馈问题和推荐资源,适合影库用户。 | 721 | 110人在线 |
 | **东南亚短剧·真实东南亚Ai** | 频道 | [@tv869](https://t.me/tv869) | 用AI演绎东南亚园区与灰产题材的原创短剧连载，适合爱看猎奇剧情的人 | 492 | 今天更新 |
-| **电影爱好者交流** | 群组 | [@Moviemarket_group](https://t.me/Moviemarket_group) | 电影爱好者的交流群，适合想找人聊电影、互相推荐片子的人 | 1,492 | 不活跃（近7天无人发言） |
-| **Onyra** | 群组 | [@embycat](https://t.me/embycat) | Onyra Emby 影视服交流群，提供中高码率片源、商店和求片入口，适合找片的用户。 | 7,250 | 不活跃（近7天无人发言） |
-
-</details>
-
-[↑ 回到目录](#目录)
-
-<a id="生活娱乐"></a>
-
-## 😄 生活娱乐
-
-| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
-| :--- | :---: | :---: | :--- | ---: | :---: |
-| **貼圖群 - 進群閱置頂 Sticker Group Taiwan** | 群组 | [@StickerGroup](https://t.me/StickerGroup) | 台湾地区的 Telegram 贴图交流群，有新手教学和群规，适合喜欢收集和分享贴图的人。 | 3.9万 | 1923人在线 |
-| **表情包广场 ｜ 贴纸包广场 ｜ 发现有趣 ｜ 带来快乐** | 频道 | [@kysticker](https://t.me/kysticker) | 收集分享各类静态和动态贴纸包，附添加链接，适合想找有趣表情包的用户。 | 2.1万 | 今天更新 |
-| **每日无数猫** | 频道 | [@miaowu](https://t.me/miaowu) | 每天更新各种猫咪图片和视频，接受投稿，适合爱猫和想放松一下的人 | 2万 | 今天更新 |
-| **上班划水之无聊图** | 频道 | [@goworkbitch](https://t.me/goworkbitch) | 发布轻松搞笑的无聊图和段子，适合上班摸鱼时随手刷一刷。 | 2.5万 | 今天更新 |
-| **Foolish TraceWind** | 频道 | [@FoolishTraceWind](https://t.me/FoolishTraceWind) | 从2018年更新至今的沙雕搞笑图频道，接受投稿，适合想解压找乐子的人 | 1.7万 | 今天更新 |
-| **润润Go away !** | 频道 | [@runrungoaway](https://t.me/runrungoaway) | 分享签证、护照、投资移民和永居政策动态，还有外语学习资源，适合打算出海的人 | 1.3万 | 7天前更新 |
-| **Telegram频道群组推荐** | 频道 | [@tgtuijian](https://t.me/tgtuijian) | 逐个介绍值得加入的TG频道和群组，附上内容概要和理由，适合想找好频道的人 | 8,990 | 今天更新 |
-| **全网最大街拍交流群** | 群组 | [@jiepaijiaoliu1234](https://t.me/jiepaijiaoliu1234) | 名为街拍交流的群，没有简介，内容看不出是什么，疑似偷拍类 | 9,759 | 253人在线 |
-| **中文搜索｜群组导航｜全能搜索** | 群组 | [@jisou20w](https://t.me/jisou20w) | 在群里发关键词就能搜索Telegram上的群组、频道和资源，适合找群新手 | 7,172 | 106人在线 |
-| **jiso中文搜索｜群组导航｜全能搜索** | 群组 | [@jiso5173](https://t.me/jiso5173) | 发关键词即可搜索TG上的群组、频道和各类内容，适合想找群找资源的用户 | 6,102 | 74人在线 |
-
-<details><summary><b>展开其余 66 个</b></summary>
-
-| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
-| :--- | :---: | :---: | :--- | ---: | :---: |
-| **JIKE社区** | 频道 | [@jikeinfo](https://t.me/jikeinfo) | 每天发早报，再整理银行、运营商的小额红包和立减活动，适合爱薅小羊毛的人。 | 6,263 | 今天更新 |
-| **&'a ::rynco::UntitledChannel** | 频道 | [@rynif](https://t.me/rynif) | 管理员个人的杂谈频道，转发有趣的内容和技术话题，偶有二次元图片，风格随性。 | 4,635 | 今天更新 |
-| **rvalue的生草日常** | 频道 | [@rvalue_daily](https://t.me/rvalue_daily) | 个人日常频道，发趣图、游戏见闻、技术小玩意和生活碎碎念，风格随性，适合喜欢沙雕日常的人。 | 9,115 | 今天更新 |
-| **有故事的女同学** | 频道 | [@WenAnGuan_botjihuo](https://t.me/WenAnGuan_botjihuo) | 每天发网易云热评和治愈系短句，适合找文案、喜欢走心句子的人。 | 8,733 | 18天前更新 |
-| **树洞** | 频道 | [@atreehole](https://t.me/atreehole) | 匿名树洞频道，通过机器人发布心事和秘密，适合想倾诉或看看别人故事的人。 | 5,038 | 今天更新 |
-| **螺莉莉的黑板报** | 频道 | [@im_RORIRI](https://t.me/im_RORIRI) | 博主随手转发的网络趣闻、推文和段子，适合闲时翻翻解闷 | 4,145 | 今天更新 |
-| **笔记本：Lin's 文字世界 : 个人见闻/B站视频/网络见闻** | 频道 | [@LinsBookA](https://t.me/LinsBookA) | 个人文字频道，记录生活见闻，并摘录B站视频和网络上的有趣内容。 | 8,138 | 昨天更新 |
-| **撸猫社** | 频道 | [@lumaoshe](https://t.me/lumaoshe) | 每天分享搞笑可爱的猫咪短视频和趣事，适合爱猫人士云吸猫解压 | 5,449 | 4天前更新 |
-| **青鸟的频道** | 频道 | [@bluebird_channel](https://t.me/bluebird_channel) | 个人随笔频道，记录日常、段子和对 AI 与技术的思考，适合爱看博主杂谈的人 | 7,907 | 今天更新 |
-| **[肥肥软软 amigo] 摄影** | 群组 | [@cnphotog](https://t.me/cnphotog) | 摄影爱好者交流群，讨论作品、拍摄技巧和器材，适合想提高摄影水平的人 | 1,822 | 72人在线 |
-| **每日無數汪** | 频道 | [@wushuwang](https://t.me/wushuwang) | 每天搬运狗狗的趣图和视频，附网友评论，适合爱狗人士放松解压 | 2,183 | 3天前更新 |
-| **审美TV** | 频道 | [@aestheticctv](https://t.me/aestheticctv) | 以审美鉴赏和理性讨论为主的频道，分享视频、图片和社区活动，可投稿。 | 4,374 | 今天更新 |
-| **Soha 的日常** | 频道 | [@sohadays](https://t.me/sohadays) | 博主 Soha 的生活碎碎念，偶尔聊软件优惠和出游见闻，适合随便翻翻 | 8,150 | 昨天更新 |
-| **猫咪都是天使！** | 频道 | [@mastemeow](https://t.me/mastemeow) | 三只猫咪的日常照片和小视频，适合想在刷频道时放松一下的猫奴 | 683 | 今天更新 |
-| **Justf News** | 频道 | [@justfNew](https://t.me/justfNew) | 博主的原创碎碎念和游戏视频分享，适合喜欢看个人随笔频道的人 | 1,579 | 2天前更新 |
-| **羊毛党--TG支部 (薅死羊不偿命系列)🐑🐑🐑** | 群组 | [@cn_coupon](https://t.me/cn_coupon) | 羊毛党交流群，互相分享各类优惠活动和薅羊毛线报，适合爱省钱的人 | 4,221 | 54人在线 |
-| **Rachel 碎碎念** | 频道 | [@RachelBlahblah](https://t.me/RachelBlahblah) | 博主Rachel的个人碎碎念，聊生活情绪、演出和网络热点，适合爱看日常的人 | 2,123 | 昨天更新 |
-| **素材头像壁纸🌃** | 群组 | [@sucailli45](https://t.me/sucailli45) | 分享头像、壁纸等图片素材的交流群，适合想换头像或找手机壁纸的人 | 3,724 | 20人在线 |
-| **每天趣事** | 频道 | [@meitian](https://t.me/meitian) | 发布冷笑话、趣闻和沙雕图片，适合闲暇时随手看看解闷。 | 2.8万 | 19天前更新 |
-| **🐱MiaoTony's Box ｜ 困困困 zzz** | 频道 | [@miaotonychannel](https://t.me/miaotonychannel) | MiaoTony的个人频道，记录饮食、出行和日常见闻，适合看个人分享。 | 2,016 | 今天更新 |
-| **Naruto 频道推荐 👍👍👍** | 频道 | [@achansp](https://t.me/achansp) | 按话题标签推荐各类中文频道和机器人，适合想发现新内容的人 | 2.5万 | 今天更新 |
-| **吃瓜研究所** | 频道 | [@chigua_office](https://t.me/chigua_office) | 每日精选搞笑、猎奇和可爱内容，适合闲时刷着解闷。 | 4,049 | 23天前更新 |
-| **Effer für Wissenschaft** | 频道 | [@efw_inno](https://t.me/efw_inno) | 个人随笔频道，聊动画、游戏和人文话题，适合喜欢长文的读者 | 1,671 | 今天更新 |
-| **会员表情🔥Emoji表情😘贴纸包** | 频道 | [@emoji_set](https://t.me/emoji_set) | 分享会员动态表情和贴纸包，适合喜欢收集表情的用户 | 5,625 | 29天前更新 |
-| **帆室邻** | 频道 | [@fanketchup](https://t.me/fanketchup) | 个人频道，分享各类奇趣资讯、网站和随想，适合闲时翻看 | 2,711 | 昨天更新 |
-| **free347 免费资源分享** | 频道 | [@free347](https://t.me/free347) | 收集免费游戏、网站和各类羊毛信息，适合喜欢薅福利的人 | 2.8万 | 今天更新 |
-| **柯柯活动羊毛好物群** | 频道 | [@getwool](https://t.me/getwool) | 每天推送电商折扣、红包补贴等优惠线报，适合网购省钱党 | 1,027 | 今天更新 |
-| **今日有羊毛🦙** | 频道 | [@jdbroo](https://t.me/jdbroo) | 人工整理外卖、咖啡等平台的优惠活动，适合爱薅羊毛的人 | 3.4万 | 今天更新 |
-| **LIHAI买买买&收藏夹** | 频道 | [@lihai](https://t.me/lihai) | 收集数码好价、会员优惠和线报信息，适合网购前想省钱的人。 | 5,485 | 3天前更新 |
-| **🎏彼岸羊毛薅到底捡漏优惠组🛒** | 频道 | [@lycorisstore](https://t.me/lycorisstore) | 汇集淘宝低价好物、优惠口令和薅羊毛信息，适合爱捡漏的网购党 | 4,761 | 今天更新 |
-| **明星追追追** | 频道 | [@mxzuiz](https://t.me/mxzuiz) | 搬运国内外女明星活动现场、红毯路透和高清图片视频，可按明星标签查找。 | 2.1万 | 今天更新 |
-| **🔥精选值得买❤️** | 频道 | [@jxzdm](https://t.me/jxzdm) | 整理淘宝、京东上的特价和淘礼金免单信息，附淘口令，适合爱薅羊毛的网购党 | 9,425 | 今天更新 |
-| **真正值得买-频道** | 频道 | [@zzzdm](https://t.me/zzzdm) | 筛选评分高的京东、天猫好价和历史低价，还能用机器人按关键词订阅，适合精打细算的网购党 | 1.2万 | 今天更新 |
-| **远程工作者** | 频道 | [@remote_cn](https://t.me/remote_cn) | 分享国内远程工作机会和相关文章，适合想在家办公或做自由职业的人 | 2.6万 | 今天更新 |
-| **汇流素材分享📷** | 频道 | [@shucaifenxiang01](https://t.me/shucaifenxiang01) | 分享各地风景摄影、壁纸和设计素材，按地点打标签，适合找配图和灵感的人 | 1,700 | 3天前更新 |
-| **沙雕微博收集** | 频道 | [@funnyweibo](https://t.me/funnyweibo) | 收集微博上的沙雕段子和有趣图文，适合想轻松一笑的网友。 | 4,837 | 今天更新 |
-| **平壤卫视** | 频道 | [@pingrangtv](https://t.me/pingrangtv) | 推送热点资讯、沙雕动态和猫猫狗狗内容，适合日常消遣放松。 | 2.9万 | 今天更新 |
-| **奇趣天下 中文吃瓜热门视频** | 频道 | [@qiqutianxia](https://t.me/qiqutianxia) | 分享吃瓜、搞笑和美食旅行类短视频，适合想看热门视频解压的人。 | 6.8万 | 昨天更新 |
-| **煎蛋无聊图** | 频道 | [@jandan_pic](https://t.me/jandan_pic) | 自动抓取煎蛋首页无聊图及热门评论，每小时更新，适合刷图看乐子。 | 2.6万 | 今天更新 |
-| **今天装什么逼 高端 朋友圈素材 人设 旅游 海外 国内 人物包装** | 频道 | [@jtzsmb01](https://t.me/jtzsmb01) | 提供旅行、美食、穿搭等朋友圈图文素材，适合想美化社交动态的人。 | 1,479 | 16天前更新 |
-| **小红书一瞥** | 频道 | [@xhsyp](https://t.me/xhsyp) | 搬运小红书热门内容，包含萌娃日常、就业话题和趣味短帖，附原文链接。 | 3.1万 | 2天前更新 |
-| **朱颜别镜 ｜ 妹子图 ｜ 美女图** | 频道 | [@meizitu3](https://t.me/meizitu3) | 收集汉服、写真、清冷风等美女图片的频道，按标签整理，适合喜欢看美图写真的人。 | 5.2万 | 今天更新 |
-| **Lᴜᴄʏ** | 频道 | [@lucychannel_1024](https://t.me/lucychannel_1024) | 个人朋友圈式频道，分享游戏资讯、影视片源链接和App更新，内容零散随性。 | 7,989 | 今天更新 |
-| **盛丰表情包贴纸emoji集合贴吧** | 频道 | [@mkts789](https://t.me/mkts789) | 收集各类表情包与贴纸,附带贴纸制作机器人,适合爱玩聊天表情的人 | 764 | 2天前更新 |
-| **🤖TGBot 反馈群** | 群组 | [@grouptg](https://t.me/grouptg) | TGBot群管机器人的用户反馈群,可咨询使用问题,适合群主和管理员。 | 2万 | 131人在线 |
-| **〄FW** | 频道 | [@jisfw](https://t.me/jisfw) | For Work 系列主频道，转发网络梗图、插画和推特趣闻，适合爱看轻松内容的人。 | 1.3万 | 昨天更新 |
-| **明星追追追｜女明星红毯·路透·生图交流群** | 群组 | [@mxzuizzg](https://t.me/mxzuizzg) | 女明星红毯、路透、写真图片视频分享交流群，可按明星名搜索。 | 1,355 | 50人在线 |
-| **今日猫瘾发作** | 频道 | [@onlycatssssss](https://t.me/onlycatssssss) | 分享猫咪搞笑图片和短内容的频道，适合爱猫人士解闷。 | 381 | 今天更新 |
-| **叮当猫猫－有趣的事** | 频道 | [@interestingthingg](https://t.me/interestingthingg) | 分享猫咪、动漫梗图和生活小趣事的轻松频道，适合睡前随手刷一刷。 | 545 | 今天更新 |
-| **每日沙雕墙** | 频道 | [@woshadiao](https://t.me/woshadiao) | 每日更新沙雕图文和搞笑内容，附投稿机器人和吹水群，适合刷着解闷的人。 | 11.4万 | 今天更新 |
-| **中华娘｜汉服｜古装｜旗袍🍭** | 频道 | [@chinaniang](https://t.me/chinaniang) | 分享汉服、旗袍、古装类 coser 写真套图的频道，适合喜欢国风写真的人。 | 1.7万 | 21天前更新 |
-| **瞎鸡儿发 多角度看世界** | 频道 | [@lqbztmd](https://t.me/lqbztmd) | 个人杂谈频道，随手转发影视片名、机器人推荐等零散内容，适合随便逛逛。 | 424 | 6天前更新 |
-| **远洋船说 Legend of Ship** | 频道 | [@wind_ward_islands](https://t.me/wind_ward_islands) | 远洋船长的个人频道,记录海上航行、工作生活和日常思考,适合爱看航海见闻的人。 | 833 | 今天更新 |
-| **COSV5｜COSER｜写真｜及时发布全网流出🚀** | 频道 | [@cosv5_com](https://t.me/cosv5_com) | 发布 Coser 写真和 cosplay 图集，标注张数和体积，主要面向二次元爱好者。 | 5万 | 今天更新 |
-| **表情包供应社** | 频道 | [@xdgd20](https://t.me/xdgd20) | 搬运各类表情包的频道，点击即可添加贴纸，适合爱用表情包聊天的人。 | 668 | 10天前更新 |
-| **友善迷因群** | 频道 | [@a948794879487](https://t.me/a948794879487) | 分享搞笑迷因图的频道，尽量不放声音图、不带政治立场，好笑就贴。 | 520 | 今天更新 |
-| **🍓文案小商铺** | 频道 | [@wenan422](https://t.me/wenan422) | 分享情感文案和壁纸的频道，多为伤感、治愈的短句，适合找发圈素材的人。 | 9,353 | 22天前更新 |
-| **京东活动撸豆撸羊毛线报** | 频道 | [@jdjd007](https://t.me/jdjd007) | 分享京东优惠券和好价活动，适合常在京东购物、爱省钱的人。 | 6,557 | 3天前更新 |
-| **🔍狗哥搜索 中文TG搜索｜超级搜索｜中文导航群️️** | 群组 | [@doogle_search](https://t.me/doogle_search) | 狗哥搜索中文群，可交流查找电报群组、频道、电影、音乐和视频的方法，适合找资源的用户 | 5,995 | 166人在线 |
-| **吃瓜段子 @FLLCG** | 频道 | [@fllcg](https://t.me/fllcg) | 每日精选网络趣闻、搞笑视频和吃瓜段子，以娱乐为主，适合打发时间随手刷 | 4.1万 | 今天更新 |
-| **羊毛捡漏中心** | 频道 | [@supershop66](https://t.me/supershop66) | 分享电商薅羊毛线报和低价捡漏，含补贴与优惠券凑单信息，适合爱省钱的人。 | 811 | 今天更新 |
-| **杂物间的一处角落** | 频道 | [@dreamcanovo](https://t.me/dreamcanovo) | 个人树洞式频道，分享支付宝隐私设置、闲鱼防坑等日常小经验，内容琐碎随性。 | 2,028 | 今天更新 |
-| **头像文案语录馆** | 频道 | [@touxiangtg](https://t.me/touxiangtg) | 分享头像素材、文案语录和生活美学图文，内容偏茶室、空间与心境，适合找头像和文案灵感的人。 | 6.4万 | 今天更新 |
-| **吃瓜🍉群众** | 频道 | [@achiguao](https://t.me/achiguao) | 转发各类热门八卦和网络吃瓜事件的频道，适合爱看热闹的人。 | 8万 | 今天更新 |
-| **Tik Tok有趣的靈魂👽** | 频道 | [@dlgat1](https://t.me/dlgat1) | 转载短视频式搞笑内容、冷知识和奇闻趣事的频道，适合打发时间看乐子 | 2.1万 | 今天更新 |
-| **Telegram 抽奖活动索引** | 群组 | [@cnlottery_123](https://t.me/cnlottery_123) | 汇总Telegram各群抽奖活动，适合喜欢参与抽奖碰运气的人。 | 7,281 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1320,6 +1206,97 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 
 [↑ 回到目录](#目录)
 
+<a id="生活娱乐"></a>
+
+## 😄 生活娱乐
+
+| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
+| :--- | :---: | :---: | :--- | ---: | :---: |
+| **貼圖群 - 進群閱置頂 Sticker Group Taiwan** | 群组 | [@StickerGroup](https://t.me/StickerGroup) | 台湾地区的 Telegram 贴图交流群，有新手教学和群规，适合喜欢收集和分享贴图的人。 | 3.9万 | 1923人在线 |
+| **表情包广场 ｜ 贴纸包广场 ｜ 发现有趣 ｜ 带来快乐** | 频道 | [@kysticker](https://t.me/kysticker) | 收集分享各类静态和动态贴纸包，附添加链接，适合想找有趣表情包的用户。 | 2.1万 | 今天更新 |
+| **每日无数猫** | 频道 | [@miaowu](https://t.me/miaowu) | 每天更新各种猫咪图片和视频，接受投稿，适合爱猫和想放松一下的人 | 2万 | 今天更新 |
+| **上班划水之无聊图** | 频道 | [@goworkbitch](https://t.me/goworkbitch) | 发布轻松搞笑的无聊图和段子，适合上班摸鱼时随手刷一刷。 | 2.5万 | 今天更新 |
+| **Foolish TraceWind** | 频道 | [@FoolishTraceWind](https://t.me/FoolishTraceWind) | 从2018年更新至今的沙雕搞笑图频道，接受投稿，适合想解压找乐子的人 | 1.7万 | 今天更新 |
+| **润润Go away !** | 频道 | [@runrungoaway](https://t.me/runrungoaway) | 分享签证、护照、投资移民和永居政策动态，还有外语学习资源，适合打算出海的人 | 1.3万 | 7天前更新 |
+| **Telegram频道群组推荐** | 频道 | [@tgtuijian](https://t.me/tgtuijian) | 逐个介绍值得加入的TG频道和群组，附上内容概要和理由，适合想找好频道的人 | 8,990 | 今天更新 |
+| **全网最大街拍交流群** | 群组 | [@jiepaijiaoliu1234](https://t.me/jiepaijiaoliu1234) | 名为街拍交流的群，没有简介，内容看不出是什么，疑似偷拍类 | 9,759 | 253人在线 |
+| **中文搜索｜群组导航｜全能搜索** | 群组 | [@jisou20w](https://t.me/jisou20w) | 在群里发关键词就能搜索Telegram上的群组、频道和资源，适合找群新手 | 7,172 | 106人在线 |
+| **jiso中文搜索｜群组导航｜全能搜索** | 群组 | [@jiso5173](https://t.me/jiso5173) | 发关键词即可搜索TG上的群组、频道和各类内容，适合想找群找资源的用户 | 6,102 | 74人在线 |
+
+<details><summary><b>展开其余 65 个</b></summary>
+
+| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
+| :--- | :---: | :---: | :--- | ---: | :---: |
+| **JIKE社区** | 频道 | [@jikeinfo](https://t.me/jikeinfo) | 每天发早报，再整理银行、运营商的小额红包和立减活动，适合爱薅小羊毛的人。 | 6,263 | 今天更新 |
+| **&'a ::rynco::UntitledChannel** | 频道 | [@rynif](https://t.me/rynif) | 管理员个人的杂谈频道，转发有趣的内容和技术话题，偶有二次元图片，风格随性。 | 4,635 | 今天更新 |
+| **rvalue的生草日常** | 频道 | [@rvalue_daily](https://t.me/rvalue_daily) | 个人日常频道，发趣图、游戏见闻、技术小玩意和生活碎碎念，风格随性，适合喜欢沙雕日常的人。 | 9,115 | 今天更新 |
+| **有故事的女同学** | 频道 | [@WenAnGuan_botjihuo](https://t.me/WenAnGuan_botjihuo) | 每天发网易云热评和治愈系短句，适合找文案、喜欢走心句子的人。 | 8,733 | 18天前更新 |
+| **树洞** | 频道 | [@atreehole](https://t.me/atreehole) | 匿名树洞频道，通过机器人发布心事和秘密，适合想倾诉或看看别人故事的人。 | 5,038 | 今天更新 |
+| **螺莉莉的黑板报** | 频道 | [@im_RORIRI](https://t.me/im_RORIRI) | 博主随手转发的网络趣闻、推文和段子，适合闲时翻翻解闷 | 4,145 | 今天更新 |
+| **笔记本：Lin's 文字世界 : 个人见闻/B站视频/网络见闻** | 频道 | [@LinsBookA](https://t.me/LinsBookA) | 个人文字频道，记录生活见闻，并摘录B站视频和网络上的有趣内容。 | 8,138 | 昨天更新 |
+| **撸猫社** | 频道 | [@lumaoshe](https://t.me/lumaoshe) | 每天分享搞笑可爱的猫咪短视频和趣事，适合爱猫人士云吸猫解压 | 5,449 | 4天前更新 |
+| **青鸟的频道** | 频道 | [@bluebird_channel](https://t.me/bluebird_channel) | 个人随笔频道，记录日常、段子和对 AI 与技术的思考，适合爱看博主杂谈的人 | 7,907 | 今天更新 |
+| **[肥肥软软 amigo] 摄影** | 群组 | [@cnphotog](https://t.me/cnphotog) | 摄影爱好者交流群，讨论作品、拍摄技巧和器材，适合想提高摄影水平的人 | 1,822 | 72人在线 |
+| **每日無數汪** | 频道 | [@wushuwang](https://t.me/wushuwang) | 每天搬运狗狗的趣图和视频，附网友评论，适合爱狗人士放松解压 | 2,183 | 3天前更新 |
+| **审美TV** | 频道 | [@aestheticctv](https://t.me/aestheticctv) | 以审美鉴赏和理性讨论为主的频道，分享视频、图片和社区活动，可投稿。 | 4,374 | 今天更新 |
+| **Soha 的日常** | 频道 | [@sohadays](https://t.me/sohadays) | 博主 Soha 的生活碎碎念，偶尔聊软件优惠和出游见闻，适合随便翻翻 | 8,150 | 昨天更新 |
+| **猫咪都是天使！** | 频道 | [@mastemeow](https://t.me/mastemeow) | 三只猫咪的日常照片和小视频，适合想在刷频道时放松一下的猫奴 | 683 | 今天更新 |
+| **Justf News** | 频道 | [@justfNew](https://t.me/justfNew) | 博主的原创碎碎念和游戏视频分享，适合喜欢看个人随笔频道的人 | 1,579 | 2天前更新 |
+| **羊毛党--TG支部 (薅死羊不偿命系列)🐑🐑🐑** | 群组 | [@cn_coupon](https://t.me/cn_coupon) | 羊毛党交流群，互相分享各类优惠活动和薅羊毛线报，适合爱省钱的人 | 4,221 | 54人在线 |
+| **Rachel 碎碎念** | 频道 | [@RachelBlahblah](https://t.me/RachelBlahblah) | 博主Rachel的个人碎碎念，聊生活情绪、演出和网络热点，适合爱看日常的人 | 2,123 | 昨天更新 |
+| **素材头像壁纸🌃** | 群组 | [@sucailli45](https://t.me/sucailli45) | 分享头像、壁纸等图片素材的交流群，适合想换头像或找手机壁纸的人 | 3,724 | 20人在线 |
+| **每天趣事** | 频道 | [@meitian](https://t.me/meitian) | 发布冷笑话、趣闻和沙雕图片，适合闲暇时随手看看解闷。 | 2.8万 | 19天前更新 |
+| **🐱MiaoTony's Box ｜ 困困困 zzz** | 频道 | [@miaotonychannel](https://t.me/miaotonychannel) | MiaoTony的个人频道，记录饮食、出行和日常见闻，适合看个人分享。 | 2,016 | 今天更新 |
+| **Naruto 频道推荐 👍👍👍** | 频道 | [@achansp](https://t.me/achansp) | 按话题标签推荐各类中文频道和机器人，适合想发现新内容的人 | 2.5万 | 今天更新 |
+| **吃瓜研究所** | 频道 | [@chigua_office](https://t.me/chigua_office) | 每日精选搞笑、猎奇和可爱内容，适合闲时刷着解闷。 | 4,049 | 23天前更新 |
+| **Effer für Wissenschaft** | 频道 | [@efw_inno](https://t.me/efw_inno) | 个人随笔频道，聊动画、游戏和人文话题，适合喜欢长文的读者 | 1,671 | 今天更新 |
+| **会员表情🔥Emoji表情😘贴纸包** | 频道 | [@emoji_set](https://t.me/emoji_set) | 分享会员动态表情和贴纸包，适合喜欢收集表情的用户 | 5,625 | 29天前更新 |
+| **帆室邻** | 频道 | [@fanketchup](https://t.me/fanketchup) | 个人频道，分享各类奇趣资讯、网站和随想，适合闲时翻看 | 2,711 | 昨天更新 |
+| **free347 免费资源分享** | 频道 | [@free347](https://t.me/free347) | 收集免费游戏、网站和各类羊毛信息，适合喜欢薅福利的人 | 2.8万 | 今天更新 |
+| **柯柯活动羊毛好物群** | 频道 | [@getwool](https://t.me/getwool) | 每天推送电商折扣、红包补贴等优惠线报，适合网购省钱党 | 1,027 | 今天更新 |
+| **今日有羊毛🦙** | 频道 | [@jdbroo](https://t.me/jdbroo) | 人工整理外卖、咖啡等平台的优惠活动，适合爱薅羊毛的人 | 3.4万 | 今天更新 |
+| **LIHAI买买买&收藏夹** | 频道 | [@lihai](https://t.me/lihai) | 收集数码好价、会员优惠和线报信息，适合网购前想省钱的人。 | 5,485 | 3天前更新 |
+| **🎏彼岸羊毛薅到底捡漏优惠组🛒** | 频道 | [@lycorisstore](https://t.me/lycorisstore) | 汇集淘宝低价好物、优惠口令和薅羊毛信息，适合爱捡漏的网购党 | 4,761 | 今天更新 |
+| **明星追追追** | 频道 | [@mxzuiz](https://t.me/mxzuiz) | 搬运国内外女明星活动现场、红毯路透和高清图片视频，可按明星标签查找。 | 2.1万 | 今天更新 |
+| **🔥精选值得买❤️** | 频道 | [@jxzdm](https://t.me/jxzdm) | 整理淘宝、京东上的特价和淘礼金免单信息，附淘口令，适合爱薅羊毛的网购党 | 9,425 | 今天更新 |
+| **真正值得买-频道** | 频道 | [@zzzdm](https://t.me/zzzdm) | 筛选评分高的京东、天猫好价和历史低价，还能用机器人按关键词订阅，适合精打细算的网购党 | 1.2万 | 今天更新 |
+| **远程工作者** | 频道 | [@remote_cn](https://t.me/remote_cn) | 分享国内远程工作机会和相关文章，适合想在家办公或做自由职业的人 | 2.6万 | 今天更新 |
+| **汇流素材分享📷** | 频道 | [@shucaifenxiang01](https://t.me/shucaifenxiang01) | 分享各地风景摄影、壁纸和设计素材，按地点打标签，适合找配图和灵感的人 | 1,700 | 3天前更新 |
+| **沙雕微博收集** | 频道 | [@funnyweibo](https://t.me/funnyweibo) | 收集微博上的沙雕段子和有趣图文，适合想轻松一笑的网友。 | 4,837 | 今天更新 |
+| **平壤卫视** | 频道 | [@pingrangtv](https://t.me/pingrangtv) | 推送热点资讯、沙雕动态和猫猫狗狗内容，适合日常消遣放松。 | 2.9万 | 今天更新 |
+| **奇趣天下 中文吃瓜热门视频** | 频道 | [@qiqutianxia](https://t.me/qiqutianxia) | 分享吃瓜、搞笑和美食旅行类短视频，适合想看热门视频解压的人。 | 6.8万 | 昨天更新 |
+| **煎蛋无聊图** | 频道 | [@jandan_pic](https://t.me/jandan_pic) | 自动抓取煎蛋首页无聊图及热门评论，每小时更新，适合刷图看乐子。 | 2.6万 | 今天更新 |
+| **今天装什么逼 高端 朋友圈素材 人设 旅游 海外 国内 人物包装** | 频道 | [@jtzsmb01](https://t.me/jtzsmb01) | 提供旅行、美食、穿搭等朋友圈图文素材，适合想美化社交动态的人。 | 1,479 | 16天前更新 |
+| **小红书一瞥** | 频道 | [@xhsyp](https://t.me/xhsyp) | 搬运小红书热门内容，包含萌娃日常、就业话题和趣味短帖，附原文链接。 | 3.1万 | 2天前更新 |
+| **朱颜别镜 ｜ 妹子图 ｜ 美女图** | 频道 | [@meizitu3](https://t.me/meizitu3) | 收集汉服、写真、清冷风等美女图片的频道，按标签整理，适合喜欢看美图写真的人。 | 5.2万 | 今天更新 |
+| **Lᴜᴄʏ** | 频道 | [@lucychannel_1024](https://t.me/lucychannel_1024) | 个人朋友圈式频道，分享游戏资讯、影视片源链接和App更新，内容零散随性。 | 7,989 | 今天更新 |
+| **盛丰表情包贴纸emoji集合贴吧** | 频道 | [@mkts789](https://t.me/mkts789) | 收集各类表情包与贴纸,附带贴纸制作机器人,适合爱玩聊天表情的人 | 764 | 2天前更新 |
+| **🤖TGBot 反馈群** | 群组 | [@grouptg](https://t.me/grouptg) | TGBot群管机器人的用户反馈群,可咨询使用问题,适合群主和管理员。 | 2万 | 131人在线 |
+| **〄FW** | 频道 | [@jisfw](https://t.me/jisfw) | For Work 系列主频道，转发网络梗图、插画和推特趣闻，适合爱看轻松内容的人。 | 1.3万 | 昨天更新 |
+| **明星追追追｜女明星红毯·路透·生图交流群** | 群组 | [@mxzuizzg](https://t.me/mxzuizzg) | 女明星红毯、路透、写真图片视频分享交流群，可按明星名搜索。 | 1,355 | 50人在线 |
+| **今日猫瘾发作** | 频道 | [@onlycatssssss](https://t.me/onlycatssssss) | 分享猫咪搞笑图片和短内容的频道，适合爱猫人士解闷。 | 381 | 今天更新 |
+| **叮当猫猫－有趣的事** | 频道 | [@interestingthingg](https://t.me/interestingthingg) | 分享猫咪、动漫梗图和生活小趣事的轻松频道，适合睡前随手刷一刷。 | 545 | 今天更新 |
+| **每日沙雕墙** | 频道 | [@woshadiao](https://t.me/woshadiao) | 每日更新沙雕图文和搞笑内容，附投稿机器人和吹水群，适合刷着解闷的人。 | 11.4万 | 今天更新 |
+| **中华娘｜汉服｜古装｜旗袍🍭** | 频道 | [@chinaniang](https://t.me/chinaniang) | 分享汉服、旗袍、古装类 coser 写真套图的频道，适合喜欢国风写真的人。 | 1.7万 | 21天前更新 |
+| **瞎鸡儿发 多角度看世界** | 频道 | [@lqbztmd](https://t.me/lqbztmd) | 个人杂谈频道，随手转发影视片名、机器人推荐等零散内容，适合随便逛逛。 | 424 | 6天前更新 |
+| **远洋船说 Legend of Ship** | 频道 | [@wind_ward_islands](https://t.me/wind_ward_islands) | 远洋船长的个人频道,记录海上航行、工作生活和日常思考,适合爱看航海见闻的人。 | 833 | 今天更新 |
+| **COSV5｜COSER｜写真｜及时发布全网流出🚀** | 频道 | [@cosv5_com](https://t.me/cosv5_com) | 发布 Coser 写真和 cosplay 图集，标注张数和体积，主要面向二次元爱好者。 | 5万 | 今天更新 |
+| **表情包供应社** | 频道 | [@xdgd20](https://t.me/xdgd20) | 搬运各类表情包的频道，点击即可添加贴纸，适合爱用表情包聊天的人。 | 668 | 10天前更新 |
+| **友善迷因群** | 频道 | [@a948794879487](https://t.me/a948794879487) | 分享搞笑迷因图的频道，尽量不放声音图、不带政治立场，好笑就贴。 | 520 | 今天更新 |
+| **🍓文案小商铺** | 频道 | [@wenan422](https://t.me/wenan422) | 分享情感文案和壁纸的频道，多为伤感、治愈的短句，适合找发圈素材的人。 | 9,353 | 22天前更新 |
+| **京东活动撸豆撸羊毛线报** | 频道 | [@jdjd007](https://t.me/jdjd007) | 分享京东优惠券和好价活动，适合常在京东购物、爱省钱的人。 | 6,557 | 3天前更新 |
+| **🔍狗哥搜索 中文TG搜索｜超级搜索｜中文导航群️️** | 群组 | [@doogle_search](https://t.me/doogle_search) | 狗哥搜索中文群，可交流查找电报群组、频道、电影、音乐和视频的方法，适合找资源的用户 | 5,995 | 166人在线 |
+| **吃瓜段子 @FLLCG** | 频道 | [@fllcg](https://t.me/fllcg) | 每日精选网络趣闻、搞笑视频和吃瓜段子，以娱乐为主，适合打发时间随手刷 | 4.1万 | 今天更新 |
+| **羊毛捡漏中心** | 频道 | [@supershop66](https://t.me/supershop66) | 分享电商薅羊毛线报和低价捡漏，含补贴与优惠券凑单信息，适合爱省钱的人。 | 811 | 今天更新 |
+| **杂物间的一处角落** | 频道 | [@dreamcanovo](https://t.me/dreamcanovo) | 个人树洞式频道，分享支付宝隐私设置、闲鱼防坑等日常小经验，内容琐碎随性。 | 2,028 | 今天更新 |
+| **头像文案语录馆** | 频道 | [@touxiangtg](https://t.me/touxiangtg) | 分享头像素材、文案语录和生活美学图文，内容偏茶室、空间与心境，适合找头像和文案灵感的人。 | 6.4万 | 今天更新 |
+| **吃瓜🍉群众** | 频道 | [@achiguao](https://t.me/achiguao) | 转发各类热门八卦和网络吃瓜事件的频道，适合爱看热闹的人。 | 8万 | 今天更新 |
+| **Tik Tok有趣的靈魂👽** | 频道 | [@dlgat1](https://t.me/dlgat1) | 转载短视频式搞笑内容、冷知识和奇闻趣事的频道，适合打发时间看乐子 | 2.1万 | 今天更新 |
+
+</details>
+
+[↑ 回到目录](#目录)
+
 <a id="读书学习"></a>
 
 ## 📚 读书学习
@@ -1337,7 +1314,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **wikipedia-zh-computer-science** | 群组 | [@wikipedia_zh_cs](https://t.me/wikipedia_zh_cs) | 讨论中文维基百科计算机科学条目的编辑，也聊相关理论知识，适合愿意参与编辑的人。 | 3,095 | 67人在线 |
 | **wikipedia-zh-science&technology** | 群组 | [@wikipedia_zh_science_and_tech](https://t.me/wikipedia_zh_science_and_tech) | 维基百科中文编者的科技科学讨论群，聊气象、编程、航天等话题 | 2,015 | 46人在线 |
 
-<details><summary><b>展开其余 62 个</b></summary>
+<details><summary><b>展开其余 60 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -1401,95 +1378,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **菠萝包刺猬猫轻小说交流** | 频道 | [@boluobaohezuqun](https://t.me/boluobaohezuqun) | 分享菠萝包、刺猬猫等平台的轻小说合书信息，适合想一起凑钱买书的轻小说读者。 | 8.7万 | 今天更新 |
 | **Project 25** | 频道 | [@qna25](https://t.me/qna25) | 每周二、五分享三个来自灵感买家俱乐部会员的思考问题，适合爱琢磨人生与社会话题的读者。 | 476 | 今天更新 |
 | **老葉的科普天地** | 频道 | [@yehpopsci](https://t.me/yehpopsci) | 以乾隆继后那拉氏的口吻写清代宫廷日常的连载短文，适合喜欢清史和历史故事的人。 | 385 | 昨天更新 |
-| **硬核英语/Hardcore English** | 群组 | [@hardcoreng](https://t.me/hardcoreng) | 讨论英语学习方法、词典和 Anki 等工具，适合想扩大词汇量、看剧少依赖字幕的学习者。 | 937 | 不活跃（近7天无人发言） |
-| **wikinews-zh** | 群组 | [@wikinews_zh_n](https://t.me/wikinews_zh_n) | 中文维基新闻的编者交流群，讨论新闻条目的撰写和编辑，不做普通问答。 | 449 | 不活跃（近7天无人发言） |
-
-</details>
-
-[↑ 回到目录](#目录)
-
-<a id="币圈Web3"></a>
-
-## 💰 币圈Web3
-
-| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
-| :--- | :---: | :---: | :--- | ---: | :---: |
-| **欧易OKX公告** | 频道 | [@OKXAnnouncements_CN](https://t.me/OKXAnnouncements_CN) | 欧易 OKX 官方中文公告频道，发布平台动态，并附每日币市与宏观热点早报。 | 4.5万 | 今天更新 |
-| **币安公告** | 频道 | [@binance_cn](https://t.me/binance_cn) | 币安官方中文公告频道，发布上新币种、交易对、活动和规则变更等平台通知。 | 3万 | 今天更新 |
-| **吴说区块链 新闻与深度** | 频道 | [@wublock](https://t.me/wublock) | 吴说区块链官方中文频道，报道加密行业新闻与监管动态，附深度分析和播客入口。 | 1.6万 | 今天更新 |
-| **Gate.io的小伙伴們** | 群组 | [@gate_io](https://t.me/gate_io) | Gate.io 华语官方交流群，讨论交易所产品、活动与生态，适合在用或想了解 Gate 的用户。 | 1.1万 | 144人在线 |
-| **链捕手 ChainCatcher** | 频道 | [@chaincatcher](https://t.me/chaincatcher) | 区块链媒体链捕手的快讯频道，推送加密市场、项目和宏观消息，适合币圈从业者 | 9,594 | 今天更新 |
-| **币圈动态** | 频道 | [@biquan321](https://t.me/biquan321) | 转载币圈热点与市场动态，包括预测市场、大户持仓和山寨币行情，适合想快速看消息的投资者。 | 1.1万 | 9天前更新 |
-| **Crypto Market Aggregator｜币圈新闻汇总** | 频道 | [@cryptomarketaggregator](https://t.me/cryptomarketaggregator) | 每天三次推送AI整理的币圈和传统金融新闻汇总，适合想快速了解行情的人 | 8,669 | 今天更新 |
-| **Fragment Monitor 👁‍🗨** | 频道 | [@Fragment_Monitor](https://t.me/Fragment_Monitor) | 实时推送Fragment上TG用户名的新铸造和竞价，适合关注靓号交易的TON玩家 | 7,076 | 今天更新 |
-| **币圈快讯** | 频道 | [@btcnewsdaily](https://t.me/btcnewsdaily) | 实时推送加密货币快讯，涵盖币价涨跌、链上大户动向和机构消息，适合盯盘和跟踪行情的人。 | 5,184 | 今天更新 |
-| **MoonPulse 月律 ｜ Moontok.io** | 频道 | [@MoonPulse_Channel](https://t.me/MoonPulse_Channel) | Moontok 旗下的 Web3 快讯频道，推送监管、交易所和稳定币等行业动态，适合关注行业变化的人。 | 4,226 | 今天更新 |
-
-<details><summary><b>展开其余 61 个</b></summary>
-
-| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
-| :--- | :---: | :---: | :--- | ---: | :---: |
-| **PANews 编辑部Web3资讯严选** | 频道 | [@PANewsSelected](https://t.me/PANewsSelected) | PANews 编辑部每日精选 Web3 要闻，附融资周报和月度大事日历，适合想快速掌握行业重点的读者。 | 4,588 | 今天更新 |
-| **撸空投💰币圈💰Web3💰财务自由** | 频道 | [@tglukongtou](https://t.me/tglukongtou) | 分享空投资讯，并解读各国加密监管与安全事件，适合关注空投机会和合规风险的用户。 | 3,197 | 10天前更新 |
-| **MugglePay 麻瓜宝💰crypto only** | 群组 | [@mugglepay](https://t.me/mugglepay) | MugglePay 麻瓜宝的中文交流群，围绕加密货币收款、商家后台和钱包产品答疑反馈，适合商家和开发者。 | 2,692 | 51人在线 |
-| **实盘监控** | 频道 | [@jiankongshipan](https://t.me/jiankongshipan) | 实时推送几位知名合约交易员的开平仓动态，适合想参考大户实盘的币圈玩家 | 472 | 今天更新 |
-| **BlockBeats Chat** | 群组 | [@BlockBeats_App](https://t.me/BlockBeats_App) | 加密媒体律动 BlockBeats 的读者交流群，适合关注区块链行业新闻的人 | 6,697 | 37人在线 |
-| **欧易OKX官方中文群** | 群组 | [@OKXGroup_CN](https://t.me/OKXGroup_CN) | 欧易交易所官方中文交流群，适合 OKX 用户咨询问题、了解平台动态 | 26.6万 | 825人在线 |
-| **Backpack中文官方社群** | 群组 | [@BackpackExchangeSupportChinese](https://t.me/BackpackExchangeSupportChinese) | Backpack 交易所的中文官方社群，适合用户交流和咨询使用问题 | 1.5万 | 97人在线 |
-| **Bybit 华语交流群** | 群组 | [@BybitZH](https://t.me/BybitZH) | Bybit 交易所的华语用户交流群，适合交流交易和平台使用问题 | 2.7万 | 153人在线 |
-| **ZENTRITA Official** | 频道 | [@zttofficial](https://t.me/zttofficial) | 币圈从业者的个人日常，聊数字游民、电子居民、游戏和影视观感 | 461 | 4天前更新 |
-| **PANews 加密货币冲锋队** | 群组 | [@panewslab](https://t.me/panewslab) | PANews 官方交流群，聊加密货币行情、行业新闻和区块链动态 | 9,464 | 36人在线 |
-| **BabyDogeCoin官方中文社区** | 群组 | [@babydogechina](https://t.me/babydogechina) | BabyDoge代币的中文社区群，讨论项目动态和交易，适合关注该币的持有者 | 6.4万 | 124人在线 |
-| **Bitget海外华语社区** | 群组 | [@Bitget_CNOfficial](https://t.me/Bitget_CNOfficial) | Bitget交易平台的华语用户群，适合该平台用户交流和咨询问题。 | 6.7万 | 197人在线 |
-| **Ai 姨** | 频道 | [@ai_9684xtpa](https://t.me/ai_9684xtpa) | 追踪链上大户和黑客地址的买卖动向，适合关注加密行情的人 | 8,276 | 今天更新 |
-| **BITWU精选频道｜Bitwu Community** | 群组 | [@bitewu](https://t.me/bitewu) | 每日推送BITWU整理的投研信息和观点，群内禁言，适合只看干货 | 5,258 | 51人在线 |
-| **Biteye中文电报群** | 群组 | [@biteyecn](https://t.me/biteyecn) | Biteye的中文交流群，适合关注加密项目与投研的用户 | 5,339 | 55人在线 |
-| **Bitget官方公告** | 频道 | [@bitgetcn_announcement](https://t.me/bitgetcn_announcement) | Bitget交易所中文公告频道，发布活动、理财和安全通知 | 3,403 | 今天更新 |
-| **BlockTempo 官方討論群 - 動區動趨，由社群而生的區塊鏈媒體** | 群组 | [@blocktempo](https://t.me/blocktempo) | 区块链媒体动区动趋的官方讨论群，适合交流币圈资讯的读者 | 1.7万 | 43人在线 |
-| **BNB Chain 官方華語社群** | 群组 | [@bnbchainzh](https://t.me/bnbchainzh) | BNB Chain 官方华语社群，适合关注该公链生态的用户和开发者 | 9,196 | 68人在线 |
-| **币圈大世界｜全球加密快讯** | 频道 | [@btc888app1](https://t.me/btc888app1) | 中文加密快讯与市场简报，覆盖比特币、ETF和交易所上下币动态 | 3,773 | 今天更新 |
-| **大宇投资频道** | 频道 | [@btcdayu2](https://t.me/btcdayu2) | 每日整理投资必读文章并附个人观点，适合关注币圈和美股的投资者 | 2.9万 | 18天前更新 |
-| **方程式新闻 EquationNews** | 频道 | [@bwenews](https://t.me/bwenews) | 主打速度的加密市场实时快讯，中英文消息兼有，适合交易者盯盘 | 7.3万 | 4天前更新 |
-| **PANews Web3丨加密货币丨区块链新闻频道** | 频道 | [@channelpanews](https://t.me/channelpanews) | 提供加密货币与Web3快讯和深度报道，适合关注行业动向的读者 | 2.4万 | 今天更新 |
-| **gemhai 大海老 💎 room** | 群组 | [@gemhaiwai](https://t.me/gemhaiwai) | 交流早期加密项目的讨论群，适合关注链上新币的人 | 2.7万 | 553人在线 |
-| **DeJob—Web3招聘求职频道📮** | 频道 | [@dejob_official](https://t.me/dejob_official) | 发布Web3和AI行业招聘信息，适合找远程或币圈工作的人。 | 4.9万 | 今天更新 |
-| **DeJob求职交流群** | 群组 | [@dejob_official_group](https://t.me/dejob_official_group) | Web3与AI行业求职招聘交流群，适合找工作或招人的从业者 | 4,303 | 15人在线 |
-| **DeJob｜求职频道 Job Seekers🔍** | 频道 | [@dejob_talent](https://t.me/dejob_talent) | 发布Web3与AI从业者的求职简历，适合招聘方挑选技术人才 | 2,879 | 今天更新 |
-| **实话频道** | 频道 | [@dollcall](https://t.me/dollcall) | 博主分享代币套保、持仓调整和风险提醒，适合币圈投资者参考 | 8,938 | 30天前更新 |
-| **Foresight News** | 频道 | [@foresightnews](https://t.me/foresightnews) | 加密与Web3行业快讯，涵盖监管、项目和市场动态 | 1.8万 | 今天更新 |
-| **Foresight News Official** | 群组 | [@foresightnewstalk](https://t.me/foresightnewstalk) | Foresight News官方交流群，适合聊加密行业话题 | 1,732 | 23人在线 |
-| **金色财经新闻频道** | 频道 | [@jinse2017](https://t.me/jinse2017) | 金色财经的快讯频道，推送区块链行业动态和市场行情消息 | 2.3万 | 今天更新 |
-| **金色财经交流群** | 群组 | [@jinse2022](https://t.me/jinse2022) | 金色财经的官方交流群，适合讨论区块链行情和行业话题 | 4,269 | 21人在线 |
-| **Jcoin秘密花園** | 群组 | [@kjbkjb123321](https://t.me/kjbkjb123321) | 交流零成本空投和被动收入玩法的群组，适合喜欢薅币圈福利的人。 | 2,613 | 35人在线 |
-| **Knto 福利社 ｜ Web3空投·零撸测试网·币圈前沿研报** | 频道 | [@knto_alpha](https://t.me/knto_alpha) | 整理空投教程、测试网任务、行业动态和远程岗位，适合 Web3 玩家。 | 426 | 今天更新 |
-| **區塊先生 📕圖書館📘** | 频道 | [@mrblock_info](https://t.me/mrblock_info) | 區塊先生的资讯图书馆，每天整理币圈与市场快讯、工具和 alpha，繁体中文。 | 4,176 | 4天前更新 |
-| **區塊先生 Mrblock (DeFi Asia)** | 群组 | [@mrblocktw](https://t.me/mrblocktw) | 區塊先生与 DeFi 亚洲社群的讨论群，繁体中文，适合关注加密市场的人交流。 | 1.1万 | 154人在线 |
-| **财经新闻🧿虚拟币新闻-区块链中文消息 @new123** | 频道 | [@new123](https://t.me/new123) | 中文财经与虚拟币快讯频道，实时推送美联储和区块链消息，也有东南亚新闻。 | 8,546 | 今天更新 |
-| **6551News** | 频道 | [@news6551](https://t.me/news6551) | 币圈新闻推送频道，中英对照播报交易所上币、合约调整等公告，适合盯盘的人。 | 1.1万 | 今天更新 |
-| **Odaily资讯速递** | 频道 | [@odaily_news](https://t.me/odaily_news) | Odaily星球日报的加密快讯频道，推送行业要闻与宏观消息，适合币圈从业者和投资者。 | 1.8万 | 今天更新 |
-| **PolyBeats** | 频道 | [@polybeats_bot](https://t.me/polybeats_bot) | 聚焦 Polymarket 预测市场的快讯频道，追踪热门事件概率和新账户大额押注。 | 4,933 | 今天更新 |
-| **东南亚华人｜币圈新闻热搜曝光** | 频道 | [@dogokillers](https://t.me/dogokillers) | 推送比特币基金资金进出、地缘局势等币圈快讯，适合关注加密市场行情的读者 | 3.9万 | 8天前更新 |
-| **Ave新币监控Solana** | 频道 | [@avesolanatokenscanner_cn](https://t.me/avesolanatokenscanner_cn) | 自动推送 Solana 链上新币开盘的合约、市值和交易池信息，适合链上打新玩家 | 1,545 | 今天更新 |
-| **TechFlow 深潮 ｜ Crypto & 股市AI 新闻** | 频道 | [@techflowdaily](https://t.me/techflowdaily) | 深潮快讯频道，持续推送加密行业、稳定币和美股 AI 相关新闻，适合币圈从业者 | 1.9万 | 今天更新 |
-| **TRON China** | 群组 | [@tronnetworkcn](https://t.me/tronnetworkcn) | 波场 TRON 官方中文交流群，讨论项目动态，并提醒防范冒充官方的骗局。 | 8,250 | 23人在线 |
-| **TRON China 03** | 群组 | [@tronnetworkcn03](https://t.me/tronnetworkcn03) | 波场 TRON 官方中文社群第三群，有积分任务和周边兑换，适合波场用户。 | 1.5万 | 23人在线 |
-| **U盾｜USDT冻结预警** | 频道 | [@ushield1](https://t.me/ushield1) | 链上 USDT 冻结预警，每日推送早报和 U 价，适合经常收付 USDT 的人。 | 2,008 | 今天更新 |
-| **⚡️Followin 闪电快讯｜聚合全球币圈大小事** | 频道 | [@followin_zh](https://t.me/followin_zh) | 实时推送币价异动、爆仓数据和全球加密市场快讯，适合需要盯盘、关注行情的币圈用户。 | 4,410 | 今天更新 |
-| **BlockBeats** | 频道 | [@theblockbeats](https://t.me/theblockbeats) | BlockBeats区块链快讯频道，推送行情数据、链上异动和行业动态，适合币圈从业者 | 3.9万 | 今天更新 |
-| **免费能量/查U群 @hu520** | 群组 | [@hu520](https://t.me/hu520) | 每日赠送免费能量，也可在群里发送TRC-20地址查询监控，适合常用波场转账的用户。 | 2,426 | 9人在线 |
-| **TRX能量兑换七喜公群-03 -24小时自动兑换-已押3000u** | 群组 | [@trx11](https://t.me/trx11) | TRX 自动兑换群，转入 USDT 后系统自动返还 TRX，适合需要补手续费的波场用户。 | 587 | 6人在线 |
-| **TRX能量兑换群-24H服务** | 群组 | [@trx333](https://t.me/trx333) | 24小时 TRX 自动兑换群，通过机器人转入即返 TRX，适合波场链上转账用户。 | 457 | 6人在线 |
-| **🌍Ave 中文社群** | 群组 | [@ave_community_cn](https://t.me/ave_community_cn) | Ave.ai 的中文用户社群，交流这个链上数据工具的使用，群内禁止炒币和吵架。 | 2.6万 | 424人在线 |
-| **BTS中文交流群** | 群组 | [@btsjys](https://t.me/btsjys) | 新区块联盟旗下的中文币圈交流群，适合关注加密货币行情和项目的玩家。 | 4,003 | 3人在线 |
-| **Celestial中文粉丝群** | 群组 | [@celt_game_world](https://t.me/celt_game_world) | 区块链太空星战游戏Celestial的中文粉丝群，非官方，适合关注链游和NFT的玩家。 | 3,423 | 2人在线 |
-| **台灣區塊鏈遊戲社群** | 群组 | [@GBGATW](https://t.me/GBGATW) | 台湾区块链游戏社群，适合关注链游开发与行业合作的人。 | 1,746 | 4人在线 |
-| **Aptos官方中文社区** | 群组 | [@aptos_cn_official](https://t.me/aptos_cn_official) | Aptos公链的官方中文社区，可了解项目动态、生态进展并与中文用户交流。 | 1.1万 | 72人在线 |
-| **TiFi Token 中文社区** | 群组 | [@tifi_token_cn](https://t.me/tifi_token_cn) | TiFi Token项目的中文社区，提供合约地址和官方渠道，适合想了解该代币的用户。 | 5,574 | 14人在线 |
-| **Lighter 中文社區** | 群组 | [@lighter_asia](https://t.me/lighter_asia) | 去中心化永续合约协议 Lighter 的中文社区，适合链上合约用户。 | 2,026 | 不活跃（近7天无人发言） |
-| **PEPE BOOST Solana工具箱🧰** | 群组 | [@pepeboost168](https://t.me/pepeboost168) | Solana 打新交流群，可查合约、讨论新币，配套交易机器人，适合链上短线玩家 | 9,868 | 不活跃（近7天无人发言） |
-| **etherfi 中文社區** | 群组 | [@etherfi_asia](https://t.me/etherfi_asia) | etherfi中文社区,围绕以太坊质押与再质押产品交流,适合关注该项目的中文用户。 | 1,311 | 不活跃（近7天无人发言） |
-| **[CN] Ezil.me** | 群组 | [@ezil_me_cn](https://t.me/ezil_me_cn) | Ezil矿池中文群，说明ETC、ETHW、ZIL等币种的矿池接入流程，适合挖矿矿工查阅和交流 | 1,934 | 不活跃（近7天无人发言） |
-| **Polygon官方中文社群** | 群组 | [@maticnetwork_china](https://t.me/maticnetwork_china) | Polygon（Matic）官方中文社群，围绕以太坊扩容与生态项目交流，适合关注该链的用户。 | 3,266 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1572,6 +1460,88 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **美食外卖 菲律宾** | 群组 | [@waimai99](https://t.me/waimai99) | 菲律宾华人的美食外卖群，商家可发早餐、午餐、烧烤等广告，另有房源、二手群入口。 | 3,863 | 8人在线 |
 | **全球新闻播报-曝光-头条** | 频道 | [@cgxwqs](https://t.me/cgxwqs) | 翻译转发柬埔寨本地新闻的频道，涉及政务、土地、企业动态，适合关注柬埔寨的人。 | 12.1万 | 今天更新 |
 | **西港日记** | 频道 | [@tgbg86](https://t.me/tgbg86) | 全天滚动更新柬埔寨、西港、缅甸等东南亚新闻和华人圈动态,适合关注当地消息的人。 | 6.6万 | 今天更新 |
+
+</details>
+
+[↑ 回到目录](#目录)
+
+<a id="币圈Web3"></a>
+
+## 💰 币圈Web3
+
+| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
+| :--- | :---: | :---: | :--- | ---: | :---: |
+| **欧易OKX公告** | 频道 | [@OKXAnnouncements_CN](https://t.me/OKXAnnouncements_CN) | 欧易 OKX 官方中文公告频道，发布平台动态，并附每日币市与宏观热点早报。 | 4.5万 | 今天更新 |
+| **币安公告** | 频道 | [@binance_cn](https://t.me/binance_cn) | 币安官方中文公告频道，发布上新币种、交易对、活动和规则变更等平台通知。 | 3万 | 今天更新 |
+| **吴说区块链 新闻与深度** | 频道 | [@wublock](https://t.me/wublock) | 吴说区块链官方中文频道，报道加密行业新闻与监管动态，附深度分析和播客入口。 | 1.6万 | 今天更新 |
+| **Gate.io的小伙伴們** | 群组 | [@gate_io](https://t.me/gate_io) | Gate.io 华语官方交流群，讨论交易所产品、活动与生态，适合在用或想了解 Gate 的用户。 | 1.1万 | 144人在线 |
+| **链捕手 ChainCatcher** | 频道 | [@chaincatcher](https://t.me/chaincatcher) | 区块链媒体链捕手的快讯频道，推送加密市场、项目和宏观消息，适合币圈从业者 | 9,594 | 今天更新 |
+| **币圈动态** | 频道 | [@biquan321](https://t.me/biquan321) | 转载币圈热点与市场动态，包括预测市场、大户持仓和山寨币行情，适合想快速看消息的投资者。 | 1.1万 | 9天前更新 |
+| **Crypto Market Aggregator｜币圈新闻汇总** | 频道 | [@cryptomarketaggregator](https://t.me/cryptomarketaggregator) | 每天三次推送AI整理的币圈和传统金融新闻汇总，适合想快速了解行情的人 | 8,669 | 今天更新 |
+| **Fragment Monitor 👁‍🗨** | 频道 | [@Fragment_Monitor](https://t.me/Fragment_Monitor) | 实时推送Fragment上TG用户名的新铸造和竞价，适合关注靓号交易的TON玩家 | 7,076 | 今天更新 |
+| **币圈快讯** | 频道 | [@btcnewsdaily](https://t.me/btcnewsdaily) | 实时推送加密货币快讯，涵盖币价涨跌、链上大户动向和机构消息，适合盯盘和跟踪行情的人。 | 5,184 | 今天更新 |
+| **MoonPulse 月律 ｜ Moontok.io** | 频道 | [@MoonPulse_Channel](https://t.me/MoonPulse_Channel) | Moontok 旗下的 Web3 快讯频道，推送监管、交易所和稳定币等行业动态，适合关注行业变化的人。 | 4,226 | 今天更新 |
+
+<details><summary><b>展开其余 56 个</b></summary>
+
+| 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
+| :--- | :---: | :---: | :--- | ---: | :---: |
+| **PANews 编辑部Web3资讯严选** | 频道 | [@PANewsSelected](https://t.me/PANewsSelected) | PANews 编辑部每日精选 Web3 要闻，附融资周报和月度大事日历，适合想快速掌握行业重点的读者。 | 4,588 | 今天更新 |
+| **撸空投💰币圈💰Web3💰财务自由** | 频道 | [@tglukongtou](https://t.me/tglukongtou) | 分享空投资讯，并解读各国加密监管与安全事件，适合关注空投机会和合规风险的用户。 | 3,197 | 10天前更新 |
+| **MugglePay 麻瓜宝💰crypto only** | 群组 | [@mugglepay](https://t.me/mugglepay) | MugglePay 麻瓜宝的中文交流群，围绕加密货币收款、商家后台和钱包产品答疑反馈，适合商家和开发者。 | 2,692 | 51人在线 |
+| **实盘监控** | 频道 | [@jiankongshipan](https://t.me/jiankongshipan) | 实时推送几位知名合约交易员的开平仓动态，适合想参考大户实盘的币圈玩家 | 472 | 今天更新 |
+| **BlockBeats Chat** | 群组 | [@BlockBeats_App](https://t.me/BlockBeats_App) | 加密媒体律动 BlockBeats 的读者交流群，适合关注区块链行业新闻的人 | 6,697 | 37人在线 |
+| **欧易OKX官方中文群** | 群组 | [@OKXGroup_CN](https://t.me/OKXGroup_CN) | 欧易交易所官方中文交流群，适合 OKX 用户咨询问题、了解平台动态 | 26.6万 | 825人在线 |
+| **Backpack中文官方社群** | 群组 | [@BackpackExchangeSupportChinese](https://t.me/BackpackExchangeSupportChinese) | Backpack 交易所的中文官方社群，适合用户交流和咨询使用问题 | 1.5万 | 97人在线 |
+| **Bybit 华语交流群** | 群组 | [@BybitZH](https://t.me/BybitZH) | Bybit 交易所的华语用户交流群，适合交流交易和平台使用问题 | 2.7万 | 153人在线 |
+| **ZENTRITA Official** | 频道 | [@zttofficial](https://t.me/zttofficial) | 币圈从业者的个人日常，聊数字游民、电子居民、游戏和影视观感 | 461 | 4天前更新 |
+| **PANews 加密货币冲锋队** | 群组 | [@panewslab](https://t.me/panewslab) | PANews 官方交流群，聊加密货币行情、行业新闻和区块链动态 | 9,464 | 36人在线 |
+| **BabyDogeCoin官方中文社区** | 群组 | [@babydogechina](https://t.me/babydogechina) | BabyDoge代币的中文社区群，讨论项目动态和交易，适合关注该币的持有者 | 6.4万 | 124人在线 |
+| **Bitget海外华语社区** | 群组 | [@Bitget_CNOfficial](https://t.me/Bitget_CNOfficial) | Bitget交易平台的华语用户群，适合该平台用户交流和咨询问题。 | 6.7万 | 197人在线 |
+| **Ai 姨** | 频道 | [@ai_9684xtpa](https://t.me/ai_9684xtpa) | 追踪链上大户和黑客地址的买卖动向，适合关注加密行情的人 | 8,276 | 今天更新 |
+| **BITWU精选频道｜Bitwu Community** | 群组 | [@bitewu](https://t.me/bitewu) | 每日推送BITWU整理的投研信息和观点，群内禁言，适合只看干货 | 5,258 | 51人在线 |
+| **Biteye中文电报群** | 群组 | [@biteyecn](https://t.me/biteyecn) | Biteye的中文交流群，适合关注加密项目与投研的用户 | 5,339 | 55人在线 |
+| **Bitget官方公告** | 频道 | [@bitgetcn_announcement](https://t.me/bitgetcn_announcement) | Bitget交易所中文公告频道，发布活动、理财和安全通知 | 3,403 | 今天更新 |
+| **BlockTempo 官方討論群 - 動區動趨，由社群而生的區塊鏈媒體** | 群组 | [@blocktempo](https://t.me/blocktempo) | 区块链媒体动区动趋的官方讨论群，适合交流币圈资讯的读者 | 1.7万 | 43人在线 |
+| **BNB Chain 官方華語社群** | 群组 | [@bnbchainzh](https://t.me/bnbchainzh) | BNB Chain 官方华语社群，适合关注该公链生态的用户和开发者 | 9,196 | 68人在线 |
+| **币圈大世界｜全球加密快讯** | 频道 | [@btc888app1](https://t.me/btc888app1) | 中文加密快讯与市场简报，覆盖比特币、ETF和交易所上下币动态 | 3,773 | 今天更新 |
+| **大宇投资频道** | 频道 | [@btcdayu2](https://t.me/btcdayu2) | 每日整理投资必读文章并附个人观点，适合关注币圈和美股的投资者 | 2.9万 | 18天前更新 |
+| **方程式新闻 EquationNews** | 频道 | [@bwenews](https://t.me/bwenews) | 主打速度的加密市场实时快讯，中英文消息兼有，适合交易者盯盘 | 7.3万 | 4天前更新 |
+| **PANews Web3丨加密货币丨区块链新闻频道** | 频道 | [@channelpanews](https://t.me/channelpanews) | 提供加密货币与Web3快讯和深度报道，适合关注行业动向的读者 | 2.4万 | 今天更新 |
+| **gemhai 大海老 💎 room** | 群组 | [@gemhaiwai](https://t.me/gemhaiwai) | 交流早期加密项目的讨论群，适合关注链上新币的人 | 2.7万 | 553人在线 |
+| **DeJob—Web3招聘求职频道📮** | 频道 | [@dejob_official](https://t.me/dejob_official) | 发布Web3和AI行业招聘信息，适合找远程或币圈工作的人。 | 4.9万 | 今天更新 |
+| **DeJob求职交流群** | 群组 | [@dejob_official_group](https://t.me/dejob_official_group) | Web3与AI行业求职招聘交流群，适合找工作或招人的从业者 | 4,303 | 15人在线 |
+| **DeJob｜求职频道 Job Seekers🔍** | 频道 | [@dejob_talent](https://t.me/dejob_talent) | 发布Web3与AI从业者的求职简历，适合招聘方挑选技术人才 | 2,879 | 今天更新 |
+| **实话频道** | 频道 | [@dollcall](https://t.me/dollcall) | 博主分享代币套保、持仓调整和风险提醒，适合币圈投资者参考 | 8,938 | 30天前更新 |
+| **Foresight News** | 频道 | [@foresightnews](https://t.me/foresightnews) | 加密与Web3行业快讯，涵盖监管、项目和市场动态 | 1.8万 | 今天更新 |
+| **Foresight News Official** | 群组 | [@foresightnewstalk](https://t.me/foresightnewstalk) | Foresight News官方交流群，适合聊加密行业话题 | 1,732 | 23人在线 |
+| **金色财经新闻频道** | 频道 | [@jinse2017](https://t.me/jinse2017) | 金色财经的快讯频道，推送区块链行业动态和市场行情消息 | 2.3万 | 今天更新 |
+| **金色财经交流群** | 群组 | [@jinse2022](https://t.me/jinse2022) | 金色财经的官方交流群，适合讨论区块链行情和行业话题 | 4,269 | 21人在线 |
+| **Jcoin秘密花園** | 群组 | [@kjbkjb123321](https://t.me/kjbkjb123321) | 交流零成本空投和被动收入玩法的群组，适合喜欢薅币圈福利的人。 | 2,613 | 35人在线 |
+| **Knto 福利社 ｜ Web3空投·零撸测试网·币圈前沿研报** | 频道 | [@knto_alpha](https://t.me/knto_alpha) | 整理空投教程、测试网任务、行业动态和远程岗位，适合 Web3 玩家。 | 426 | 今天更新 |
+| **區塊先生 📕圖書館📘** | 频道 | [@mrblock_info](https://t.me/mrblock_info) | 區塊先生的资讯图书馆，每天整理币圈与市场快讯、工具和 alpha，繁体中文。 | 4,176 | 4天前更新 |
+| **區塊先生 Mrblock (DeFi Asia)** | 群组 | [@mrblocktw](https://t.me/mrblocktw) | 區塊先生与 DeFi 亚洲社群的讨论群，繁体中文，适合关注加密市场的人交流。 | 1.1万 | 154人在线 |
+| **财经新闻🧿虚拟币新闻-区块链中文消息 @new123** | 频道 | [@new123](https://t.me/new123) | 中文财经与虚拟币快讯频道，实时推送美联储和区块链消息，也有东南亚新闻。 | 8,546 | 今天更新 |
+| **6551News** | 频道 | [@news6551](https://t.me/news6551) | 币圈新闻推送频道，中英对照播报交易所上币、合约调整等公告，适合盯盘的人。 | 1.1万 | 今天更新 |
+| **Odaily资讯速递** | 频道 | [@odaily_news](https://t.me/odaily_news) | Odaily星球日报的加密快讯频道，推送行业要闻与宏观消息，适合币圈从业者和投资者。 | 1.8万 | 今天更新 |
+| **PolyBeats** | 频道 | [@polybeats_bot](https://t.me/polybeats_bot) | 聚焦 Polymarket 预测市场的快讯频道，追踪热门事件概率和新账户大额押注。 | 4,933 | 今天更新 |
+| **东南亚华人｜币圈新闻热搜曝光** | 频道 | [@dogokillers](https://t.me/dogokillers) | 推送比特币基金资金进出、地缘局势等币圈快讯，适合关注加密市场行情的读者 | 3.9万 | 8天前更新 |
+| **Ave新币监控Solana** | 频道 | [@avesolanatokenscanner_cn](https://t.me/avesolanatokenscanner_cn) | 自动推送 Solana 链上新币开盘的合约、市值和交易池信息，适合链上打新玩家 | 1,545 | 今天更新 |
+| **TechFlow 深潮 ｜ Crypto & 股市AI 新闻** | 频道 | [@techflowdaily](https://t.me/techflowdaily) | 深潮快讯频道，持续推送加密行业、稳定币和美股 AI 相关新闻，适合币圈从业者 | 1.9万 | 今天更新 |
+| **TRON China** | 群组 | [@tronnetworkcn](https://t.me/tronnetworkcn) | 波场 TRON 官方中文交流群，讨论项目动态，并提醒防范冒充官方的骗局。 | 8,250 | 23人在线 |
+| **TRON China 03** | 群组 | [@tronnetworkcn03](https://t.me/tronnetworkcn03) | 波场 TRON 官方中文社群第三群，有积分任务和周边兑换，适合波场用户。 | 1.5万 | 23人在线 |
+| **U盾｜USDT冻结预警** | 频道 | [@ushield1](https://t.me/ushield1) | 链上 USDT 冻结预警，每日推送早报和 U 价，适合经常收付 USDT 的人。 | 2,008 | 今天更新 |
+| **⚡️Followin 闪电快讯｜聚合全球币圈大小事** | 频道 | [@followin_zh](https://t.me/followin_zh) | 实时推送币价异动、爆仓数据和全球加密市场快讯，适合需要盯盘、关注行情的币圈用户。 | 4,410 | 今天更新 |
+| **BlockBeats** | 频道 | [@theblockbeats](https://t.me/theblockbeats) | BlockBeats区块链快讯频道，推送行情数据、链上异动和行业动态，适合币圈从业者 | 3.9万 | 今天更新 |
+| **免费能量/查U群 @hu520** | 群组 | [@hu520](https://t.me/hu520) | 每日赠送免费能量，也可在群里发送TRC-20地址查询监控，适合常用波场转账的用户。 | 2,426 | 9人在线 |
+| **TRX能量兑换七喜公群-03 -24小时自动兑换-已押3000u** | 群组 | [@trx11](https://t.me/trx11) | TRX 自动兑换群，转入 USDT 后系统自动返还 TRX，适合需要补手续费的波场用户。 | 587 | 6人在线 |
+| **TRX能量兑换群-24H服务** | 群组 | [@trx333](https://t.me/trx333) | 24小时 TRX 自动兑换群，通过机器人转入即返 TRX，适合波场链上转账用户。 | 457 | 6人在线 |
+| **🌍Ave 中文社群** | 群组 | [@ave_community_cn](https://t.me/ave_community_cn) | Ave.ai 的中文用户社群，交流这个链上数据工具的使用，群内禁止炒币和吵架。 | 2.6万 | 424人在线 |
+| **BTS中文交流群** | 群组 | [@btsjys](https://t.me/btsjys) | 新区块联盟旗下的中文币圈交流群，适合关注加密货币行情和项目的玩家。 | 4,003 | 3人在线 |
+| **Celestial中文粉丝群** | 群组 | [@celt_game_world](https://t.me/celt_game_world) | 区块链太空星战游戏Celestial的中文粉丝群，非官方，适合关注链游和NFT的玩家。 | 3,423 | 2人在线 |
+| **台灣區塊鏈遊戲社群** | 群组 | [@GBGATW](https://t.me/GBGATW) | 台湾区块链游戏社群，适合关注链游开发与行业合作的人。 | 1,746 | 4人在线 |
+| **Aptos官方中文社区** | 群组 | [@aptos_cn_official](https://t.me/aptos_cn_official) | Aptos公链的官方中文社区，可了解项目动态、生态进展并与中文用户交流。 | 1.1万 | 72人在线 |
+| **TiFi Token 中文社区** | 群组 | [@tifi_token_cn](https://t.me/tifi_token_cn) | TiFi Token项目的中文社区，提供合约地址和官方渠道，适合想了解该代币的用户。 | 5,574 | 14人在线 |
 
 </details>
 
@@ -1776,7 +1746,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **V2EX后花园 v2.0** | 群组 | [@goV2EX](https://t.me/goV2EX) | V2EX 网友的闲聊群，以技术交流和日常吹水为主，不谈政治，会清理不活跃成员。 | 516 | 18人在线 |
 | **层叠 - The Cascading** | 频道 | [@outvivid](https://t.me/outvivid) | 开源圈新闻速递，覆盖浏览器、安全事件和开源项目动态，适合关注开源的开发者 | 9,468 | 3天前更新 |
 
-<details><summary><b>展开其余 28 个</b></summary>
+<details><summary><b>展开其余 27 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -1807,7 +1777,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **AOSC 社区频道** | 群组 | [@aosc_main](https://t.me/aosc_main) | AOSC OS 用户反馈与开发讨论群，适合使用或参与该发行版的人交流技术问题 | 987 | 86人在线 |
 | **wordpress网站搭建** | 群组 | [@wordpress21](https://t.me/wordpress21) | 交流 WordPress 建站、主题插件合租和独立站出海经验，适合做外贸站的人 | 5,349 | 22人在线 |
 | **厘米碎碎念** | 频道 | [@limisay](https://t.me/limisay) | 个人碎碎念频道，主要转发 GitHub 项目和 YouTube 视频链接，偏编程与 AI 工具。 | 3,710 | 今天更新 |
-| **Kubernetes CN** | 群组 | [@kubernetes_cn](https://t.me/kubernetes_cn) | Kubernetes 中文技术交流群，适合运维和开发讨论落地实践。 | 1,519 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1830,7 +1799,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **PT风向旗** | 频道 | [@ptfxq](https://t.me/ptfxq) | 汇总各家PT站开放注册、站点动态和NAS安全消息，适合PT玩家 | 1.8万 | 17天前更新 |
 | **网盘资源交流群** | 群组 | [@yunpangroup](https://t.me/yunpangroup) | 夸克、百度、阿里等各家网盘资源的互助交流群，适合找片找资料的人 | 3.5万 | 232人在线 |
 
-<details><summary><b>展开其余 25 个</b></summary>
+<details><summary><b>展开其余 23 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -1857,8 +1826,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **百度网盘资源分享** | 频道 | [@baidu_tv](https://t.me/baidu_tv) | 分享百度网盘影视综艺资源，带4K标注和提取码，并附阿里、夸克等其他网盘频道入口。 | 406 | 今天更新 |
 | **热门游戏资源** | 频道 | [@aipojujlb](https://t.me/aipojujlb) | 分享热门PC游戏的网盘资源，附大小和百度、夸克链接，适合找单机游戏的玩家。 | 1.4万 | 15天前更新 |
 | **豆包资源分享｜网课资源｜学习资料｜考研资源｜考公资源｜百度网盘｜阿里云盘｜夸克网盘｜同步更新** | 频道 | [@doubaopojie](https://t.me/doubaopojie) | 分享考研考公、编程课程等网盘学习资料，适合备考和自学的人。 | 2.1万 | 18天前更新 |
-| **🎬 阿里云盘交流群 💾** | 群组 | [@yppshare](https://t.me/yppshare) | 阿里云盘用户交流群，可以聊网盘使用和资源分享，适合常用阿里云盘的人 | 1.2万 | 不活跃（近7天无人发言） |
-| **PikPak 资源分享群** | 群组 | [@pikpak_share_group](https://t.me/pikpak_share_group) | 网友投稿能用 PikPak 秒存的磁力链接，适合用 PikPak 找资源的人 | 6,304 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -1881,7 +1848,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **内涵段子之闲聊群** | 群组 | [@OverseasChinese](https://t.me/OverseasChinese) | 以分享段子、轻松闲聊为主的华人聊天群，适合想找人聊天解闷的人 | 2,543 | 17人在线 |
 | **莫迪 Google Voice 谷歌保号.交流灌水群** | 群组 | [@qunz00228](https://t.me/qunz00228) | Google Voice 号码保号经验交流群，适合用谷歌语音号的海外用户闲聊互助 | 8,590 | 31人在线 |
 
-<details><summary><b>展开其余 20 个</b></summary>
+<details><summary><b>展开其余 18 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -1903,8 +1870,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **小红薯抽象观察** | 频道 | [@rednote_ob](https://t.me/rednote_ob) | 搬运小红书和网上的离谱帖子并吐槽的频道，内容偏抽象整活，适合爱看乐子的人。 | 3,207 | 今天更新 |
 | **万事屋🗳️有问必答** | 频道 | [@wantanswer](https://t.me/wantanswer) | 群友投稿提问、大家一起解答的问答频道，涉及资源查找、工作和电脑使用等杂问题。 | 7.7万 | 今天更新 |
 | **吃瓜群众请就位** | 频道 | [@yichuan62](https://t.me/yichuan62) | 转载国内外社会热点和网络吃瓜内容，评论区话题多，适合爱看热门事件的人。 | 2万 | 今天更新 |
-| **乙烷日报读者群** | 群组 | [@overdailychat](https://t.me/overdailychat) | 乙烷日报读者的交流群，读者可以在这里聊日报内容和日常话题。 | 1,498 | 不活跃（近7天无人发言） |
-| **Telegram Premium** | 群组 | [@prem_user](https://t.me/prem_user) | 面向已订阅 Telegram Premium 的用户交流群，需通过官方机器人验证后加入，适合 Premium 用户聊功能。 | 922 | 不活跃（近7天无人发言） |
 
 </details>
 
@@ -2021,4 +1986,4 @@ TG 活群导航、AliveTG、Telegram 群组、Telegram 频道、电报群、电�
 
 ## 推广投放
 
-首页推广横幅、精选推荐、分类页推广位，统一标注“推广”，与自然收录分开：[咨询投放](https://alivetg.com/contact/#ads)。部分机器人链接带有本站推广参数，不影响收录和排名。
+精选推荐里是本站自营产品，标注“自营”；首页推广横幅、分类页推广位统一标注“推广”，都与自然收录分开：[咨询投放](https://alivetg.com/contact/#ads)。部分机器人链接带有本站推广参数，不影响收录和排名。
