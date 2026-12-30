@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2026-12-30）
+## 📊 最新数据（2026-12-29）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-30 实测：在 470 个公开中文 Telegram 群里，近 24 小时有人说话的占 88%，近 7 天没有任何发言的占 6%；22 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 792 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-29 实测：在 473 个公开中文 Telegram 群里，近 24 小时有人说话的占 88%，近 7 天没有任何发言的占 6%；22 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 792 个中文频道中，85% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -70,8 +70,8 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 <table>
 <tr><td align="center" width="25%"><a href="#搜索机器人"><b>🔍 搜索机器人</b></a><br><sub>13 个</sub></td><td align="center" width="25%"><a href="#新手教程"><b>📖 新手教程</b></a><br><sub>4 篇</sub></td><td align="center" width="25%"><a href="#常用机器人"><b>🤖 常用机器人</b></a><br><sub>296 个</sub></td><td align="center" width="25%"><a href="#软件工具"><b>🧰 软件工具</b></a><br><sub>191 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>169 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>135 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>112 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>75 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#生活娱乐"><b>😄 生活娱乐</b></a><br><sub>75 个</sub></td><td align="center" width="25%"><a href="#读书学习"><b>📚 读书学习</b></a><br><sub>70 个</sub></td><td align="center" width="25%"><a href="#币圈Web3"><b>💰 币圈Web3</b></a><br><sub>66 个</sub></td><td align="center" width="25%"><a href="#东南亚华人"><b>🌏 东南亚华人</b></a><br><sub>65 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>170 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>135 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>112 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>75 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#生活娱乐"><b>😄 生活娱乐</b></a><br><sub>75 个</sub></td><td align="center" width="25%"><a href="#读书学习"><b>📚 读书学习</b></a><br><sub>70 个</sub></td><td align="center" width="25%"><a href="#币圈Web3"><b>💰 币圈Web3</b></a><br><sub>67 个</sub></td><td align="center" width="25%"><a href="#东南亚华人"><b>🌏 东南亚华人</b></a><br><sub>65 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#游戏动漫"><b>🎮 游戏动漫</b></a><br><sub>56 个</sub></td><td align="center" width="25%"><a href="#财经股票"><b>📈 财经股票</b></a><br><sub>42 个</sub></td><td align="center" width="25%"><a href="#AI人工智能"><b>🧠 AI人工智能</b></a><br><sub>40 个</sub></td><td align="center" width="25%"><a href="#编程开发"><b>👨‍💻 编程开发</b></a><br><sub>36 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#网盘资源"><b>☁️ 网盘资源</b></a><br><sub>33 个</sub></td><td align="center" width="25%"><a href="#闲聊交友"><b>💬 闲聊交友</b></a><br><sub>28 个</sub></td><td align="center" width="25%"><a href="#音乐音频"><b>🎵 音乐音频</b></a><br><sub>22 个</sub></td><td align="center" width="25%"><a href="#地区生活"><b>🏠 地区生活</b></a><br><sub>21 个</sub></td></tr>
 </table>
@@ -80,7 +80,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-29 检测可用。
+想找什么直接搜。以下机器人 2026-12-30 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -675,7 +675,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **轩辕节点分享吧** | 频道 | [@fq521](https://t.me/fq521) | 定期分享免费公益节点和小火箭教程，适合想找免费备用线路的人 | 2.4万 | 今天更新 |
 | **长风分享频道** | 频道 | [@changfengchannel](https://t.me/changfengchannel) | 每天定时发布免费节点汇总，列出协议数量和平均延迟，适合想找免费线路的用户。 | 2.6万 | 今天更新 |
 
-<details><summary><b>展开其余 159 个</b></summary>
+<details><summary><b>展开其余 160 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -692,6 +692,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **#v2fly** | 群组 | [@v2fly_chat](https://t.me/v2fly_chat) | V2Fly项目的官方讨论群，交流V2Ray核心的部署配置和使用问题，适合技术用户 | 6,689 | 114人在线 |
 | **Pharos Pro For Apple** | 群组 | [@Shadow_x_user_support](https://t.me/Shadow_x_user_support) | 苹果端代理工具 Pharos Pro 的用户支持群，提供通知频道、规则库和使用文档入口。 | 3,431 | 36人在线 |
 | **Clash for Windows 汉化公告板** | 频道 | [@ClashR_for_Windows_Channel](https://t.me/ClashR_for_Windows_Channel) | Clash for Windows 汉化补丁的公告频道，也转发 FlClash 等更新，帖子夹有 API 推广链接。 | 1.9万 | 今天更新 |
+| **HaloCloud 羡慕隔壁外号狮子头｜Just避雷halocloud｜HaloAI 推广中** | 群组 | [@halocloud](https://t.me/halocloud) | HaloCloud 云服务的用户讨论群，聊产品使用、售后和踩坑经验 | 3,028 | 71人在线 |
 | **Churros & Breze ｜ 稳 + 摆烂~~** | 群组 | [@churroscloud](https://t.me/churroscloud) | Churros 机场的用户交流群，主打大带宽和流媒体解锁，适合找便宜梯子的人 | 2,089 | 43人在线 |
 | **FxTransit 奶爸冲击！** | 群组 | [@FxTransit_Chat](https://t.me/FxTransit_Chat) | FxTransit 网络中转服务的用户交流群，提供测速页面，适合用户交流线路质量 | 1,290 | 38人在线 |
 | **Air-Universe 开源后端交流群** | 群组 | [@Air_Universe](https://t.me/Air_Universe) | Air-Universe 开源代理后端的开发和使用交流群，适合自建节点的人请教问题 | 952 | 20人在线 |
@@ -1407,7 +1408,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **币圈快讯** | 频道 | [@btcnewsdaily](https://t.me/btcnewsdaily) | 实时推送加密货币快讯，涵盖币价涨跌、链上大户动向和机构消息，适合盯盘和跟踪行情的人。 | 5,188 | 今天更新 |
 | **MoonPulse 月律 ｜ Moontok.io** | 频道 | [@MoonPulse_Channel](https://t.me/MoonPulse_Channel) | Moontok 旗下的 Web3 快讯频道，推送监管、交易所和稳定币等行业动态，适合关注行业变化的人。 | 4,228 | 今天更新 |
 
-<details><summary><b>展开其余 56 个</b></summary>
+<details><summary><b>展开其余 57 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -1458,6 +1459,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **U盾｜USDT冻结预警** | 频道 | [@ushield1](https://t.me/ushield1) | 链上 USDT 冻结预警，每日推送早报和 U 价，适合经常收付 USDT 的人。 | 2,007 | 今天更新 |
 | **⚡️Followin 闪电快讯｜聚合全球币圈大小事** | 频道 | [@followin_zh](https://t.me/followin_zh) | 实时推送币价异动、爆仓数据和全球加密市场快讯，适合需要盯盘、关注行情的币圈用户。 | 4,406 | 今天更新 |
 | **BlockBeats** | 频道 | [@theblockbeats](https://t.me/theblockbeats) | BlockBeats区块链快讯频道，推送行情数据、链上异动和行业动态，适合币圈从业者 | 3.9万 | 今天更新 |
+| **etherfi 中文社區** | 群组 | [@etherfi_asia](https://t.me/etherfi_asia) | etherfi中文社区,围绕以太坊质押与再质押产品交流,适合关注该项目的中文用户。 | 1,315 | 5人在线 |
 | **免费能量/查U群 @hu520** | 群组 | [@hu520](https://t.me/hu520) | 每日赠送免费能量，也可在群里发送TRC-20地址查询监控，适合常用波场转账的用户。 | 2,426 | 14人在线 |
 | **TRX能量兑换七喜公群-03 -24小时自动兑换-已押3000u** | 群组 | [@trx11](https://t.me/trx11) | TRX 自动兑换群，转入 USDT 后系统自动返还 TRX，适合需要补手续费的波场用户。 | 587 | 12人在线 |
 | **TRX能量兑换群-24H服务** | 群组 | [@trx333](https://t.me/trx333) | 24小时 TRX 自动兑换群，通过机器人转入即返 TRX，适合波场链上转账用户。 | 454 | 7人在线 |
