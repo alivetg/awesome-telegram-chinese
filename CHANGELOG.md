@@ -2,6 +2,32 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2026-12-31
+
+- 复查：1598 个
+- 新增：14 个
+  - [免费翻墙VPN机场软件群](https://alivetg.com/t/fqvpn/)
+  - [苏小苏 @aa144（投稿请提供证据）](https://alivetg.com/t/ab123/)
+  - [TMBot](https://alivetg.com/t/edhubot/)
+  - [777文宣傳播稿件大合集](https://alivetg.com/t/hkposter777/)
+  - [prprCloud 公告板](https://alivetg.com/t/prprclouds/)
+  - [百度网盘SVIP 共享账号](https://alivetg.com/t/share_baiduyun_svip/)
+  - [TellyMedia](https://alivetg.com/t/telly_media/)
+  - [Telly Media](https://alivetg.com/t/telly_media1/)
+  - [TestFlight News](https://alivetg.com/t/testflights/)
+  - [JTPlayer-交流群](https://alivetg.com/t/tvappdev/)
+  - [稳健115小喇叭](https://alivetg.com/t/wenjian115laba/)
+  - [考公考研自习室](https://alivetg.com/t/wpzyk/)
+  - [zcr521环境](https://alivetg.com/t/xiaogu_zcr520/)
+  - [zcr521环境](https://alivetg.com/t/xiaogu_zcr521/)
+- 下架：6 个
+  - 会员表情🔥Emoji表情😘贴纸包（@emoji_set）：超过 30 天没有更新
+  - 阿里云盘资源 Bot（@AliYunPanBot）：名称和内容已改变：已变为TA搜备用入口，非原阿里云盘Bot
+  - AI 工具情报局（@aigongjuqbj）：名称和内容已改变：名称简介清空，原内容已无法确认
+  - QuickQ VPN 官方公告群📣高速节点 梯子 翻墙 加速器（@vpnquickq_quickq）：群里连续 3 周以上没人发言（最后一条发言 2026-12-09）
+  - 菲龙网头条新闻资讯（@flwph66）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 菲龙网海外华人新闻资讯（@flwph99）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+
 ## 2026-12-30
 
 - 复查：1594 个
