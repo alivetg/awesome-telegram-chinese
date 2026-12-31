@@ -2,6 +2,47 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2027-01-01
+
+- 复查：1606 个
+- 新增：19 个
+  - [🌏全球曝光新闻【大事件】52.com](https://alivetg.com/t/s9aaa/)
+  - [东南亚曝光](https://alivetg.com/t/ssr688/)
+  - [西港日记｜柬埔寨大事件](https://alivetg.com/t/xgrj0/)
+  - [加密货币 全球华人交流群🇨🇳](https://alivetg.com/t/btc520_cn/)
+  - [金边日记|西港|暹粒|吴哥|木牌](https://alivetg.com/t/jinbian818/)
+  - [海外大事件（猎奇-吃瓜）](https://alivetg.com/t/aa133/)
+  - [吃瓜群众🍉](https://alivetg.com/t/chigua_e/)
+  - [饭饭云机场 通知频道](https://alivetg.com/t/fanfanyun234/)
+  - [肥羊影音数码综合分享](https://alivetg.com/t/feiyangofficalchannel/)
+  - [HSL 科学上网 | 资源 | 福利分享](https://alivetg.com/t/haoshangle/)
+  - [404 Information](https://alivetg.com/t/info404/)
+  - [NookReel](https://alivetg.com/t/nookreelbot/)
+  - [NookReel Updates｜星幕公告](https://alivetg.com/t/nookreelupdates/)
+  - [TFTV](https://alivetg.com/t/tftv123/)
+  - [CloudMusicDownloader](https://alivetg.com/t/tuneweave_app/)
+  - [一之濑琴美的电视台](https://alivetg.com/t/wwwwwwwwsssas/)
+  - [小柚子高速VPN代理云服务](https://alivetg.com/t/xyznodebot/)
+  - [AI 雷达站](https://alivetg.com/t/airedazhan/)
+  - [开源宝库](https://alivetg.com/t/kaiyuanbaoku/)
+- 下架：16 个
+  - 中文社科讲座资讯（@chwebinars）：超过 30 天没有更新
+  - 诗歌舍（@poetry3456）：超过 30 天没有更新
+  - Classical Music（@exploreclassical）：超过 30 天没有更新
+  - 科技玩家-更新啦👻（@kejiwanjiarss）：超过 30 天没有更新
+  - DevelopLab发布频道（@developlabrelease）：超过 30 天没有更新
+  - BieCuiLe & 抱走漫画-频道（@biecuileapp）：超过 30 天没有更新
+  - deb+dylib插件收集（@deb_dylib）：超过 30 天没有更新
+  - 🎬 阿里云盘交流群 💾（@yppshare）：群里连续 3 周以上没人发言（最后一条发言 2026-08-08）
+  - 瞬搜索引功能 爆料（@shsoudq）：群里连续 3 周以上没人发言（最后一条发言 2026-12-05）
+  - 跑路机场难民收容所（@jcplnanmin）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚大事件曝光（吃瓜）（@dny9888）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 亚太时报（@vipxw）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 东南亚曝光（@ssr688）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 4 条）
+  - 西港日记｜柬埔寨大事件（@xgrj0）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+  - 金边日记|西港|暹粒|吴哥|木牌（@jinbian818）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 海外大事件（猎奇-吃瓜）（@aa133）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 2 条）
+
 ## 2026-12-31
 
 - 复查：1598 个
