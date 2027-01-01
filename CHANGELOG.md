@@ -2,6 +2,45 @@
 
 每天自动检测全部收录条目：连续两天打不开、频道一个月不更新、群组连续 3 周没人发言或只剩一两个号刷广告、被改成别的内容或在发赌博色情诈骗内容的会下架，并写明原因。网站版：https://alivetg.com
 
+## 2027-01-02
+
+- 复查：1609 个
+- 新增：24 个
+  - [老毛子Padavan固件IOS自助交流群](https://alivetg.com/t/pdcn3/)
+  - [sirpdboy-openwrt固件分享频道](https://alivetg.com/t/sirpdboy_openwrt/)
+  - [HomeLede交流群](https://alivetg.com/t/t_homelede/)
+  - [缅北大事件曝光](https://alivetg.com/t/mbdashijian/)
+  - [东南亚新闻资讯 - 聚焦时事](https://alivetg.com/t/tgxw777/)
+  - [东南亚热点话题 | 博闻资讯](https://alivetg.com/t/bgc555/)
+  - [币圈财经新闻](https://alivetg.com/t/dog181/)
+  - [【柬埔寨】新闻吃瓜](https://alivetg.com/t/xshang8/)
+  - [ACG~青春动漫画廊 REBORN！二次元美壁纸、美图～](https://alivetg.com/t/acg_arts/)
+  - [那些好看的Tg主题](https://alivetg.com/t/beautifultgtheme/)
+  - [词云机器人](https://alivetg.com/t/ciyuntgbot/)
+  - [橙星云 VPN 官方频道](https://alivetg.com/t/cxaiulove/)
+  - [橙星云 VPN](https://alivetg.com/t/cxvpn1/)
+  - [橙星云小助手](https://alivetg.com/t/cxyvpn_bot/)
+  - [doubon🍿](https://alivetg.com/t/doubon/)
+  - [🌏全球曝光新闻【大事件】52.com](https://alivetg.com/t/svipdsj/)
+  - [TRX兑换/能量笔数/飞机会员机器人（建议置顶）](https://alivetg.com/t/usdt5555bot/)
+  - [网盘机器人](https://alivetg.com/t/wangpantgbot/)
+  - [星辰VPN官方频道｜代理机场·VPN节点·小火箭订阅·公益免费·Clash节点/5元超低月付](https://alivetg.com/t/xxccvpn/)
+  - [逸云 VPN｜网络加速 · 官方频道](https://alivetg.com/t/yiyunchannel/)
+  - [万象索引🔍@WXSY](https://alivetg.com/t/wxsy_bot/)
+  - [机场精选 · 交流搜索群](https://alivetg.com/t/jichangsousuo/)
+  - [机场精选 · 登机不踩坑](https://alivetg.com/t/jichangjingxuan/)
+  - [中文引擎/资源搜索/群组索引/频道搜索神器](https://alivetg.com/t/soso_index_cn/)
+- 下架：9 个
+  - TvxEmby（@tvxemby）：超过 30 天没有更新
+  - QAuxiliary CI Builds（@qauxiliary_ci）：超过 30 天没有更新
+  - 蘑菇Emby（@mooguu_group1）：名称和内容已改变：名称变为用户名，简介清空，无法确认仍是原群
+  - 美工设计/ui设计/网站设计/美工ps/做图软件（@shejimeigong1）：群里只剩 1 个号在刷广告链接（近 24 小时 34 条，100% 带链接）
+  - PikPak 资源分享群（@pikpak_share_group）：群里连续 3 周以上没人发言（最后一条发言 2026-11-19）
+  - Onyra（@embycat）：群里连续 3 周以上没人发言（最后一条发言 2026-11-18）
+  - 78.com冠名柬埔寨头条·新闻媒体曝光（@hjklnf778）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 1 条）
+  - 缅北大事件曝光（@MBdashijian）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 3 条）
+  - 【柬埔寨】新闻吃瓜（@xshang8）：最近内容涉及赌博、色情或诈骗（近 8 条帖子中 4 条）
+
 ## 2027-01-01
 
 - 复查：1606 个
