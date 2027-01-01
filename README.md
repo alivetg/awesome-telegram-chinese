@@ -18,9 +18,9 @@ Telegram 中文群组、频道、机器人导航。电报群、飞机群、纸�
 
 </div>
 
-## 📊 最新数据（2027-01-01）
+## 📊 最新数据（2026-12-31）
 
-AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2027-01-01 实测：在 473 个公开中文 Telegram 群里，近 24 小时有人说话的占 88%，近 7 天没有任何发言的占 6%；27 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 792 个中文频道中，87% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
+AliveTG（活群导航，[alivetg.com](https://alivetg.com)）2026-12-31 实测：在 476 个公开中文 Telegram 群里，近 24 小时有人说话的占 89%，近 7 天没有任何发言的占 5%；27 个群显示在线 100 人以上，近 24 小时却只有 0～2 个人说话。收录的 792 个中文频道中，87% 近 7 天仍在更新。完整数据见 [Telegram 中文群组活跃度报告](https://alivetg.com/report/)。
 
 ## ❓ 常见问答
 
@@ -70,7 +70,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 <table>
 <tr><td align="center" width="25%"><a href="#搜索机器人"><b>🔍 搜索机器人</b></a><br><sub>13 个</sub></td><td align="center" width="25%"><a href="#新手教程"><b>📖 新手教程</b></a><br><sub>4 篇</sub></td><td align="center" width="25%"><a href="#常用机器人"><b>🤖 常用机器人</b></a><br><sub>299 个</sub></td><td align="center" width="25%"><a href="#软件工具"><b>🧰 软件工具</b></a><br><sub>192 个</sub></td></tr>
-<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>168 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>135 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>115 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>77 个</sub></td></tr>
+<tr><td align="center" width="25%"><a href="#科学上网"><b>🚀 科学上网</b></a><br><sub>168 个</sub></td><td align="center" width="25%"><a href="#科技数码"><b>📱 科技数码</b></a><br><sub>136 个</sub></td><td align="center" width="25%"><a href="#影视剧集"><b>🎬 影视剧集</b></a><br><sub>115 个</sub></td><td align="center" width="25%"><a href="#新闻资讯"><b>📰 新闻资讯</b></a><br><sub>77 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#生活娱乐"><b>😄 生活娱乐</b></a><br><sub>76 个</sub></td><td align="center" width="25%"><a href="#读书学习"><b>📚 读书学习</b></a><br><sub>70 个</sub></td><td align="center" width="25%"><a href="#币圈Web3"><b>💰 币圈Web3</b></a><br><sub>69 个</sub></td><td align="center" width="25%"><a href="#东南亚华人"><b>🌏 东南亚华人</b></a><br><sub>62 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#游戏动漫"><b>🎮 游戏动漫</b></a><br><sub>56 个</sub></td><td align="center" width="25%"><a href="#财经股票"><b>📈 财经股票</b></a><br><sub>42 个</sub></td><td align="center" width="25%"><a href="#AI人工智能"><b>🧠 AI人工智能</b></a><br><sub>39 个</sub></td><td align="center" width="25%"><a href="#编程开发"><b>👨‍💻 编程开发</b></a><br><sub>37 个</sub></td></tr>
 <tr><td align="center" width="25%"><a href="#网盘资源"><b>☁️ 网盘资源</b></a><br><sub>34 个</sub></td><td align="center" width="25%"><a href="#闲聊交友"><b>💬 闲聊交友</b></a><br><sub>27 个</sub></td><td align="center" width="25%"><a href="#地区生活"><b>🏠 地区生活</b></a><br><sub>21 个</sub></td><td align="center" width="25%"><a href="#音乐音频"><b>🎵 音乐音频</b></a><br><sub>21 个</sub></td></tr>
@@ -80,7 +80,7 @@ claude mcp add --transport http alivetg https://alivetg.com/mcp
 
 ## 🔍 搜索机器人
 
-想找什么直接搜。以下机器人 2026-12-31 检测可用。
+想找什么直接搜。以下机器人 2027-01-01 检测可用。
 
 | 名称 | 链接 | 功能 |
 | :--- | :---: | :--- |
@@ -744,7 +744,6 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **一个朋友 ｜ 免费机场 VPN 推荐** | 频道 | [@ygpy_net](https://t.me/ygpy_net) | 持续收集免费试用机场和VPN套餐，列出节点地区与协议，适合找梯子试用的人。 | 4.5万 | 今天更新 |
 | **Yunoc VPN 官方频道** | 频道 | [@yunfans](https://t.me/yunfans) | Yunoc跨境加速服务官方频道，发布线路、试用和邀请活动，适合想找VPN的人。 | 9,885 | 今天更新 |
 | **小牛VPN官方频道—Official** | 频道 | [@aoxvpnchannel](https://t.me/aoxvpnchannel) | 小牛VPN官方频道，发布套餐优惠和使用信息，适合想选购梯子服务的人。 | 806 | 6天前更新 |
-| **小牛VPN官方群—Official** | 群组 | [@aoxvpnofficial](https://t.me/aoxvpnofficial) | 小牛VPN官方交流群，可获取官方消息、反馈问题，适合小牛VPN用户。 | 6,496 | 112人在线 |
 | **快乐柠檬精 ｜ 快柠檬用户群** | 群组 | [@falemon_group](https://t.me/falemon_group) | 快柠檬节点服务的用户交流群，讨论节点使用与网络问题，适合该服务的用户互助答疑。 | 7,077 | 31人在线 |
 | **翻翻墙 ｜ 机场评测** | 频道 | [@ffqchannel](https://t.me/ffqchannel) | 持续发布各家机场的评分、价格和协议评测，涵盖稳定性、速度与性价比，适合挑选机场的用户参考。 | 7.4万 | 今天更新 |
 | **海豚机场测评｜用户侧体验｜行业观察** | 频道 | [@haitun_channel](https://t.me/haitun_channel) | 由用户自发组成的机场测速社区，评测延迟、稳定性和线路表现，也转载科技与网络相关时事，适合选机场的人。 | 4万 | 昨天更新 |
@@ -831,6 +830,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Zouter.io Chat** | 群组 | [@zouter_chat](https://t.me/zouter_chat) | Zouter.io 用户交流群，聊线路使用和日常问题，售后需走工单，适合该服务的用户。 | 6,696 | 305人在线 |
 | **莫妮卡·云加速** | 频道 | [@mnkcloud](https://t.me/mnkcloud) | 莫妮卡机场的官方频道，发布节点故障、恢复和使用提示，适合现有用户。 | 1,924 | 7天前更新 |
 | **Murss频道** | 频道 | [@mursspd](https://t.me/mursspd) | Murss机场官方频道，通报节点与域名变动，也发布邀请奖励活动。 | 1,048 | 18天前更新 |
+| **Murss群组｜诚招Aff** | 群组 | [@murssqz](https://t.me/murssqz) | Murss机场的用户群，兼招代理，可交流节点使用问题。 | 531 | 13人在线 |
 | **❖ NIVA Network** | 频道 | [@shioloom](https://t.me/shioloom) | NIVA官方频道，发布Clash等代理客户端的更新与使用提醒。 | 3,684 | 今天更新 |
 | **Stymei全网综合分享** | 频道 | [@stymei1](https://t.me/stymei1) | 综合分享机场推荐和折腾资源，含机场试用与广告位，适合找梯子的人。 | 5.9万 | 今天更新 |
 | **安心加速器官方交流群** | 群组 | [@anxinjsq](https://t.me/anxinjsq) | 安心加速器官方交流群，提供免费加速器下载和节点使用交流，适合电脑和安卓用户。 | 6,460 | 20人在线 |
@@ -863,7 +863,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **科技&趣闻&杂记** | 频道 | [@kejiqu](https://t.me/kejiqu) | 分享科技新闻、知识与趣闻杂记，内容涵盖AI、互联网和航天等，适合想快速了解科技动态的人。 | 3.7万 | 今天更新 |
 | **如有乐享** | 频道 | [@ruyoblog](https://t.me/ruyoblog) | 同步博客更新，分享云服务器优惠、羊毛活动和软件动态，适合爱薅羊毛的站长 | 2.5万 | 今天更新 |
 
-<details><summary><b>展开其余 125 个</b></summary>
+<details><summary><b>展开其余 126 个</b></summary>
 
 | 名称 | 类型 | 链接 | 介绍 | 人数 | 活跃 |
 | :--- | :---: | :---: | :--- | ---: | :---: |
@@ -886,6 +886,7 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **NodeSeek新帖推送** | 频道 | [@hostloc2tg](https://t.me/hostloc2tg) | 实时搬运NodeSeek论坛新帖，主机交易和站长日常一手可见，适合VPS玩家。 | 4,664 | 今天更新 |
 | **优秀設計分享** | 频道 | [@jiaohusheji](https://t.me/jiaohusheji) | 分享界面设计、交互设计和运营干货，适合设计师和互联网从业者充电。 | 5,616 | 今天更新 |
 | **CoolApk World** | 群组 | [@Riocoolapk](https://t.me/Riocoolapk) | 非官方的酷安玩家群，聊安卓手机、刷机和应用，适合安卓用户。 | 3,910 | 60人在线 |
+| **腾讯云VS阿里云** | 群组 | [@TencentAliyun](https://t.me/TencentAliyun) | 交流腾讯云、阿里云服务器使用和优惠的群组，适合买云主机的站长。 | 3,361 | 50人在线 |
 | **TeslaShare｜特斯拉 FSD 与 AI** | 频道 | [@Tesla_share](https://t.me/Tesla_share) | 中文特斯拉资讯，追踪自动驾驶、机器人、星链和 AI 行业动态 | 3,476 | 今天更新 |
 | **今天abc看了啥🤔** | 频道 | [@abcthoughts](https://t.me/abcthoughts) | 博主转发自己看到的科技新闻、视频和生活资讯，内容杂但常有干货 | 7,445 | 今天更新 |
 | **56IDC.Net ｜ 无聊云-群组 🌏** | 群组 | [@Chat_56IDC_Net](https://t.me/Chat_56IDC_Net) | 56IDC 无聊云的用户交流群，可咨询云服务器购买与使用问题 | 3,343 | 15人在线 |
@@ -1772,10 +1773,10 @@ Telegram 2026 年起官方内置了简体中文和繁体中文：设置 → 语�
 | **Arch Linux Chinese Messages** | 频道 | [@archlinuxcn](https://t.me/archlinuxcn) | Arch Linux 中文社区频道，翻译官方新闻并提醒升级踩坑和安全更新 | 1.1万 | 6天前更新 |
 | **MATLAB TIPS** | 频道 | [@matlab_tips](https://t.me/matlab_tips) | 收集MATLAB脚本、技巧、教程和官方视频，适合理工科学生与工程师。 | 2,587 | 今天更新 |
 | **币安API中文群** | 群组 | [@binance_api_chinese](https://t.me/binance_api_chinese) | 专门讨论币安API与相关程序开发的中文群，适合量化开发者 | 2.1万 | 62人在线 |
+| **DevOps CN** | 群组 | [@devops_cn](https://t.me/devops_cn) | 中文运维与开发技术讨论群，各种语言和平台问题都能聊 | 1,306 | 15人在线 |
 | **独角Next <Dujiao-Next>** | 频道 | [@dujiaoshuka](https://t.me/dujiaoshuka) | 开源发卡系统独角Next的更新日志与漏洞通知，适合自建站长 | 1.5万 | 今天更新 |
 | **iGitHub** | 频道 | [@igithub](https://t.me/igithub) | 推荐实用的GitHub开源项目和插件，适合开发者和爱折腾的人 | 7,443 | 14天前更新 |
 | **K4YT3X's Channel** | 频道 | [@k3yt4x](https://t.me/k3yt4x) | 开发者 K4YT3X 的个人频道，聊服务器运维、加密配置和技术见闻。 | 2,546 | 昨天更新 |
-| **Kubernetes CN** | 群组 | [@kubernetes_cn](https://t.me/kubernetes_cn) | Kubernetes 中文技术交流群，适合运维和开发讨论落地实践。 | 1,521 | 6人在线 |
 | **NixOS 中文** | 群组 | [@nixos_zhcn](https://t.me/nixos_zhcn) | NixOS 中文交流群，讨论这个声明式 Linux 发行版的配置与使用，入群先看置顶须知。 | 1,899 | 64人在线 |
 | **希特乐乐** | 频道 | [@nyarimew](https://t.me/nyarimew) | 个人频道，分享网络技术、编程与 AI 开发的见解和翻译文档，也夹杂日常吐槽。 | 6,320 | 今天更新 |
 | **V2EX 最热主题** | 频道 | [@v2ex_hot](https://t.me/v2ex_hot) | 推送 V2EX 社区最热主题和每日热帖汇总，适合关注开发者圈动态的人。 | 5,859 | 今天更新 |
